@@ -1,0 +1,406 @@
+{
+  "bookSlug": "targhib",
+  "chapterNum": 1,
+  "title": "Al-Targhib wal-Tarhib Book of the Sunnah, Sincerity, truthfulness, and good intentions",
+  "topic": "Book of the Sunnah",
+  "topicAr": "كتاب السنة",
+  "chapterTitles": [
+    "Al-Targhib wal-Tarhib",
+    "Chapter 1: Sincerity, truthfulness, and good intentions"
+  ],
+  "hadithCount": 16,
+  "hadiths": [
+    {
+      "number": 1,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 1.1",
+      "narration": "Al-Mundhiri recorded the following chapter in his book Al-Targhib wal-Tarhib:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "الترغيب في الإخلاص والصدق والنية الصالحة"
+        },
+        {
+          "lang": "en",
+          "text": "Encouragement of sincerity, truthfulness, and righteous intention."
+        }
+      ],
+      "english": "Encouragement of sincerity, truthfulness, and righteous intention.",
+      "arabic": "الترغيب في الإخلاص والصدق والنية الصالحة",
+      "grade": "",
+      "reference": "Source: al-Targhīb wal-Tarhīb 1/51"
+    },
+    {
+      "number": 2,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 1.2",
+      "narration": "Umar ibn al-Khattab reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ وَإِنَّمَا لِامْرِئٍ مَا نَوَى فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوْ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, deeds are only by intentions. Verily, every person will have only what they intended. Whoever emigrated to Allah and his messenger, his emigration is for Allah and his messenger. Whoever emigrated to get something in the world or to marry a woman, his emigration is for that to which he emigrated."
+        }
+      ],
+      "english": "Verily, deeds are only by intentions. Verily, every person will have only what they intended. Whoever emigrated to Allah and his messenger, his emigration is for Allah and his messenger. Whoever emigrated to get something in the world or to marry a woman, his emigration is for that to which he emigrated.",
+      "arabic": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّةِ وَإِنَّمَا لِامْرِئٍ مَا نَوَى فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ فَهِجْرَتُهُ إِلَى اللَّهِ وَرَسُولِهِ وَمَنْ كَانَتْ هِجْرَتُهُ لِدُنْيَا يُصِيبُهَا أَوْ امْرَأَةٍ يَتَزَوَّجُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 54"
+    },
+    {
+      "number": 3,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 1.3",
+      "narration": "Abu Firas reported: A man called out, “O Messenger of Allah, what is Islam?” The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِقَامُ الصَّلاةِ وَإِيتَاءُ الزَّكَاةِ"
+        },
+        {
+          "lang": "en",
+          "text": "To perform prayer and give charity."
+        },
+        {
+          "lang": "en",
+          "text": "The man said, “What is faith?” The Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "الإِخْلاصُ"
+        },
+        {
+          "lang": "en",
+          "text": "Sincerity."
+        },
+        {
+          "lang": "en",
+          "text": "The man said, “What is conviction?” The Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "التَّصْدِيقُ بالْقيامةِ"
+        },
+        {
+          "lang": "en",
+          "text": "Certainty in the truth of the Resurrection."
+        }
+      ],
+      "english": "To perform prayer and give charity. The man said, “What is faith?” The Prophet said: Sincerity. The man said, “What is conviction?” The Prophet said: Certainty in the truth of the Resurrection.",
+      "arabic": "إِقَامُ الصَّلاةِ وَإِيتَاءُ الزَّكَاةِ الإِخْلاصُ التَّصْدِيقُ بالْقيامةِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Shu’ab al-Imān 6356"
+    },
+    {
+      "number": 4,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 1.4",
+      "narration": "Abu Sa’id al-Khudri reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "ثَلاثٌ لا يُغِلُّ عَلَيْهِنَّ الْمُؤْمِنُ إِخْلاصُ الْعَمَلِ لِلَّهِ وَمُنَاصَحَةُ الْمُسْلِمِينَ وَلُزُومُ جَمَاعَتِهِمْ"
+        },
+        {
+          "lang": "en",
+          "text": "There are three by which a believer will not be deceived: sincerity in deeds for Allah, good will to the Muslims, and keeping to their community."
+        }
+      ],
+      "english": "There are three by which a believer will not be deceived: sincerity in deeds for Allah, good will to the Muslims, and keeping to their community.",
+      "arabic": "ثَلاثٌ لا يُغِلُّ عَلَيْهِنَّ الْمُؤْمِنُ إِخْلاصُ الْعَمَلِ لِلَّهِ وَمُنَاصَحَةُ الْمُسْلِمِينَ وَلُزُومُ جَمَاعَتِهِمْ",
+      "grade": "Grade: Sahih li ghayri",
+      "reference": "Source: Musnad al-Shāmiyyīn 1279"
+    },
+    {
+      "number": 5,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 1.5",
+      "narration": "Abdullah ibn Mas’ud reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "نَضَّرَ اللَّهُ امْرَأً سَمِعَ مَقَالَتِي فَوَعَاهَا وَحَفِظَهَا وَبَلَّغَهَا فَرُبَّ حَامِلِ فِقْهٍ إِلَى مَنْ هُوَ أَفْقَهُ مِنْهُ ثَلَاثٌ لَا يُغِلُّ عَلَيْهِنَّ قَلْبُ مُسْلِمٍ إِخْلَاصُ الْعَمَلِ لِلَّهِ وَمُنَاصَحَةُ أَئِمَّةِ الْمُسْلِمِينَ وَلُزُومُ جَمَاعَتِهِمْ فَإِنَّ الدَّعْوَةَ تُحِيطُ مِنْ وَرَائِهِمْ"
+        },
+        {
+          "lang": "en",
+          "text": "May Allah bring happiness to one who hears my words, such that he understands it, memorizes it, and conveys it. Perhaps he will carry understanding to one who has more understanding than he does. Three traits never deceive the heart of a Muslim: sincere deeds for Allah, good will to the leaders of the Muslims, and keeping to their community. Verily, the call to Islam is protected behind them."
+        }
+      ],
+      "english": "May Allah bring happiness to one who hears my words, such that he understands it, memorizes it, and conveys it. Perhaps he will carry understanding to one who has more understanding than he does. Three traits never deceive the heart of a Muslim: sincere deeds for Allah, good will to the leaders of the Muslims, and keeping to their community. Verily, the call to Islam is protected behind them.",
+      "arabic": "نَضَّرَ اللَّهُ امْرَأً سَمِعَ مَقَالَتِي فَوَعَاهَا وَحَفِظَهَا وَبَلَّغَهَا فَرُبَّ حَامِلِ فِقْهٍ إِلَى مَنْ هُوَ أَفْقَهُ مِنْهُ ثَلَاثٌ لَا يُغِلُّ عَلَيْهِنَّ قَلْبُ مُسْلِمٍ إِخْلَاصُ الْعَمَلِ لِلَّهِ وَمُنَاصَحَةُ أَئِمَّةِ الْمُسْلِمِينَ وَلُزُومُ جَمَاعَتِهِمْ فَإِنَّ الدَّعْوَةَ تُحِيطُ مِنْ وَرَائِهِمْ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 2658"
+    },
+    {
+      "number": 6,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 1.6",
+      "narration": "Sa’d ibn Abi Waqqas reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّمَا يَنْصُرُ اللَّهُ هَذِهِ الْأُمَّةَ بِضَعِيفِهَا بِدَعْوَتِهِمْ وَصَلَاتِهِمْ وَإِخْلَاصِهِمْ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, Allah only supports this nation because of their weak and poor, their supplications, their prayers, and their sincerity."
+        }
+      ],
+      "english": "Verily, Allah only supports this nation because of their weak and poor, their supplications, their prayers, and their sincerity.",
+      "arabic": "إِنَّمَا يَنْصُرُ اللَّهُ هَذِهِ الْأُمَّةَ بِضَعِيفِهَا بِدَعْوَتِهِمْ وَصَلَاتِهِمْ وَإِخْلَاصِهِمْ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Nasā’ī 3178"
+    },
+    {
+      "number": 7,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 1.7",
+      "narration": "Al-Dahhak reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ اللَّهَ عَزَّ وَجَلَّ يَقُولُ أَنَا خَيْرُ شَرِيكٍ فَمَنْ أَشْرَكَ مَعِيَ شَرِيكًا فَهُوَ لِشَرِيكِي"
+        },
+        {
+          "lang": "en",
+          "text": "Allah Almighty says: I am the best partner. Whoever associates another partner with me, it is only done for the sake of my partner."
+        },
+        {
+          "lang": "en",
+          "text": "Then, the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "يَا أَيُّهَا النَّاسُ أَخْلِصُوا أَعْمَالَكُمْ لِلَّهِ عَزَّ وَجَلَّ فَإِنَّ اللَّهَ لا يَقْبَلُ إِلا مَا أُخْلِصَ لَهُ وَلا تَقُولُوا هَذَا لِلَّهِ وَلِلرَّحِمِ فَإِنَّهَا لِلرَّحِمِ وَلَيْسَ لِلَّهِ مِنْهَا شَيْءٌ وَلا تَقُولُوا هَذَا لِلَّهِ وَلِوُجُوهِكُمْ فَإِنَّهَا لِوُجُوهِكُمْ وَلَيْسَ لِلَّهِ مِنْهَا شَيْءٌ"
+        },
+        {
+          "lang": "en",
+          "text": "O people, make your deeds sincere for Allah Almighty. Verily, Allah does not accept any deed unless it is sincerely for him. Do not say: This is for the sake of Allah, and this is for the sake of my relatives. Verily, it was done for your relatives and none of it was for Allah. Do not say: This is for the sake of Allah and for your sake. Verily, it was done for their sake and none of it was for Allah."
+        }
+      ],
+      "english": "Allah Almighty says: I am the best partner. Whoever associates another partner with me, it is only done for the sake of my partner. Then, the Prophet said: O people, make your deeds sincere for Allah Almighty. Verily, Allah does not accept any deed unless it is sincerely for him. Do not say: This is for the sake of Allah, and this is for the sake of my relatives. Verily, it was done for your relatives and none of it was for Allah. Do not say: This is for the sake of Allah and for your sake. Verily, it was done for their sake and none of it was for Allah.",
+      "arabic": "إِنَّ اللَّهَ عَزَّ وَجَلَّ يَقُولُ أَنَا خَيْرُ شَرِيكٍ فَمَنْ أَشْرَكَ مَعِيَ شَرِيكًا فَهُوَ لِشَرِيكِي يَا أَيُّهَا النَّاسُ أَخْلِصُوا أَعْمَالَكُمْ لِلَّهِ عَزَّ وَجَلَّ فَإِنَّ اللَّهَ لا يَقْبَلُ إِلا مَا أُخْلِصَ لَهُ وَلا تَقُولُوا هَذَا لِلَّهِ وَلِلرَّحِمِ فَإِنَّهَا لِلرَّحِمِ وَلَيْسَ لِلَّهِ مِنْهَا شَيْءٌ وَلا تَقُولُوا هَذَا لِلَّهِ وَلِوُجُوهِكُمْ فَإِنَّهَا لِوُجُوهِكُمْ وَلَيْسَ لِلَّهِ مِنْهَا شَيْءٌ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Dāraquṭnī 111"
+    },
+    {
+      "number": 8,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 1.8",
+      "narration": "Abu Umamah reported: A man came to the Prophet, peace and blessings be upon him, and he said, “If a man battles for the sake of reward and fame, what do you think he has?” The Prophet said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لَا شَيْءَ لَهُ"
+        },
+        {
+          "lang": "en",
+          "text": "He has nothing."
+        },
+        {
+          "lang": "en",
+          "text": "The man repeated his question three times and the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "لَا شَيْءَ لَهُ"
+        },
+        {
+          "lang": "en",
+          "text": "He has nothing."
+        },
+        {
+          "lang": "en",
+          "text": "Then, the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "إِنَّ اللَّهَ لَا يَقْبَلُ مِنْ الْعَمَلِ إِلَّا مَا كَانَ لَهُ خَالِصًا وَابْتُغِيَ بِهِ وَجْهُهُ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, Allah does not accept any good deeds unless they are done sincerely and in pursuit of his countenance."
+        }
+      ],
+      "english": "He has nothing. The man repeated his question three times and the Prophet said: He has nothing. Then, the Prophet said: Verily, Allah does not accept any good deeds unless they are done sincerely and in pursuit of his countenance.",
+      "arabic": "لَا شَيْءَ لَهُ لَا شَيْءَ لَهُ إِنَّ اللَّهَ لَا يَقْبَلُ مِنْ الْعَمَلِ إِلَّا مَا كَانَ لَهُ خَالِصًا وَابْتُغِيَ بِهِ وَجْهُهُ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Nasā’ī 3140"
+    },
+    {
+      "number": 9,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 1.9",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ اللَّهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, Allah does not look at your appearance or wealth, but rather he looks at your hearts and actions."
+        }
+      ],
+      "english": "Verily, Allah does not look at your appearance or wealth, but rather he looks at your hearts and actions.",
+      "arabic": "إِنَّ اللَّهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Muslim 2564"
+    },
+    {
+      "number": 10,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 1.10",
+      "narration": "Abu Darda reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "الدُّنْيَا مَلْعُونَةُ مَلْعُونٌ مَا فِيهَا إِلا مَا ابْتُغِيَ بِهِ وَجْهُ اللَّهِ عَزَّ وَجَلَّ"
+        },
+        {
+          "lang": "en",
+          "text": "The world is cursed and everything in it is cursed, except whatever seeks the countenance of Allah Almighty."
+        }
+      ],
+      "english": "The world is cursed and everything in it is cursed, except whatever seeks the countenance of Allah Almighty.",
+      "arabic": "الدُّنْيَا مَلْعُونَةُ مَلْعُونٌ مَا فِيهَا إِلا مَا ابْتُغِيَ بِهِ وَجْهُ اللَّهِ عَزَّ وَجَلَّ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Musnad al-Shāmiyyīn 602"
+    },
+    {
+      "number": 11,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 1.11",
+      "narration": "Aisha reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "يَغْزُو جَيْشٌ الْكَعْبَةَ فَإِذَا كَانُوا بِبَيْدَاءَ مِنْ الْأَرْضِ يُخْسَفُ بِأَوَّلِهِمْ وَآخِرِهِمْ"
+        },
+        {
+          "lang": "en",
+          "text": "An army will raid the Ka’bah but when they reach a desert land, all of them will be swallowed by the earth."
+        },
+        {
+          "lang": "en",
+          "text": "I asked, “O Messenger of Allah, how will all of them be swallowed by the earth while among them are their markets and unrelated people?” The Prophet said"
+        },
+        {
+          "lang": "ar",
+          "text": "يُخْسَفُ بِأَوَّلِهِمْ وَآخِرِهِمْ ثُمَّ يُبْعَثُونَ عَلَى نِيَّاتِهِمْ"
+        },
+        {
+          "lang": "en",
+          "text": "They will all be swallowed up. Then, they will be resurrected for judgment upon their intentions."
+        }
+      ],
+      "english": "An army will raid the Ka’bah but when they reach a desert land, all of them will be swallowed by the earth. I asked, “O Messenger of Allah, how will all of them be swallowed by the earth while among them are their markets and unrelated people?” The Prophet said They will all be swallowed up. Then, they will be resurrected for judgment upon their intentions.",
+      "arabic": "يَغْزُو جَيْشٌ الْكَعْبَةَ فَإِذَا كَانُوا بِبَيْدَاءَ مِنْ الْأَرْضِ يُخْسَفُ بِأَوَّلِهِمْ وَآخِرِهِمْ يُخْسَفُ بِأَوَّلِهِمْ وَآخِرِهِمْ ثُمَّ يُبْعَثُونَ عَلَى نِيَّاتِهِمْ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 2012"
+    },
+    {
+      "number": 12,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 1.12",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّمَا يُبْعَثُ النَّاسُ عَلَى نِيَّاتِهِمْ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, the people will only be raised for judgment based on their intentions."
+        }
+      ],
+      "english": "Verily, the people will only be raised for judgment based on their intentions.",
+      "arabic": "إِنَّمَا يُبْعَثُ النَّاسُ عَلَى نِيَّاتِهِمْ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan Ibn Mājah 4229"
+    },
+    {
+      "number": 13,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 1.13",
+      "narration": "Jabir reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "يُحْشَرُ النَّاسُ عَلَى نِيَّاتِهِمْ"
+        },
+        {
+          "lang": "en",
+          "text": "People will be gathered for judgment based on their intentions."
+        }
+      ],
+      "english": "People will be gathered for judgment based on their intentions.",
+      "arabic": "يُحْشَرُ النَّاسُ عَلَى نِيَّاتِهِمْ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan Ibn Mājah 4230"
+    },
+    {
+      "number": 14,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 1.14",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "يَقُولُ اللَّهُ يعنى إلى الملائكة إِذَا أَرَادَ عَبْدِي أَنْ يَعْمَلَ سَيِّئَةً فَلَا تَكْتُبُوهَا عَلَيْهِ حَتَّى يَعْمَلَهَا فَإِنْ عَمِلَهَا فَاكْتُبُوهَا بِمِثْلِهَا وَإِنْ تَرَكَهَا مِنْ أَجْلِي فَاكْتُبُوهَا لَهُ حَسَنَةً وَإِذَا أَرَادَ أَنْ يَعْمَلَ حَسَنَةً فَلَمْ يَعْمَلْهَا فَاكْتُبُوهَا لَهُ حَسَنَةً فَإِنْ عَمِلَهَا فَاكْتُبُوهَا لَهُ بِعَشْرِ أَمْثَالِهَا إِلَى سَبْعِ مِائَةِ ضِعْفٍ"
+        },
+        {
+          "lang": "en",
+          "text": "Allah says to the angels: If my servant intends a bad deed, do not record it unless he does it. If he does it, record it as one bad deed. If he leaves it for my sake, record for him one good deed. If he intends to do a good deed and he does not do it, record for him one good deed. If he does it, record for him ten good deeds like it up to seven-hundred times as much."
+        }
+      ],
+      "english": "Allah says to the angels: If my servant intends a bad deed, do not record it unless he does it. If he does it, record it as one bad deed. If he leaves it for my sake, record for him one good deed. If he intends to do a good deed and he does not do it, record for him one good deed. If he does it, record for him ten good deeds like it up to seven-hundred times as much.",
+      "arabic": "يَقُولُ اللَّهُ يعنى إلى الملائكة إِذَا أَرَادَ عَبْدِي أَنْ يَعْمَلَ سَيِّئَةً فَلَا تَكْتُبُوهَا عَلَيْهِ حَتَّى يَعْمَلَهَا فَإِنْ عَمِلَهَا فَاكْتُبُوهَا بِمِثْلِهَا وَإِنْ تَرَكَهَا مِنْ أَجْلِي فَاكْتُبُوهَا لَهُ حَسَنَةً وَإِذَا أَرَادَ أَنْ يَعْمَلَ حَسَنَةً فَلَمْ يَعْمَلْهَا فَاكْتُبُوهَا لَهُ حَسَنَةً فَإِنْ عَمِلَهَا فَاكْتُبُوهَا لَهُ بِعَشْرِ أَمْثَالِهَا إِلَى سَبْعِ مِائَةِ ضِعْفٍ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 7062"
+    },
+    {
+      "number": 15,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 1.15",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "رَجُلٌ لَأَتَصَدَّقَنَّ بِصَدَقَةٍ فَخَرَجَ بِصَدَقَتِهِ فَوَضَعَهَا فِي يَدِ سَارِقٍ فَأَصْبَحُوا يَتَحَدَّثُونَ تُصُدِّقَ عَلَى سَارِقٍ فَقَالَ اللَّهُمَّ لَكَ الْحَمْدُ لَأَتَصَدَّقَنَّ بِصَدَقَةٍ فَخَرَجَ بِصَدَقَتِهِ فَوَضَعَهَا فِي يَدَيْ زَانِيَةٍ فَأَصْبَحُوا يَتَحَدَّثُونَ تُصُدِّقَ اللَّيْلَةَ عَلَى زَانِيَةٍ فَقَالَ اللَّهُمَّ لَكَ الْحَمْدُ عَلَى زَانِيَةٍ لَأَتَصَدَّقَنَّ بِصَدَقَةٍ فَخَرَجَ بِصَدَقَتِهِ فَوَضَعَهَا فِي يَدَيْ غَنِيٍّ فَأَصْبَحُوا يَتَحَدَّثُونَ تُصُدِّقَ عَلَى غَنِيٍّ فَقَالَ اللَّهُمَّ لَكَ الْحَمْدُ عَلَى سَارِقٍ وَعَلَى زَانِيَةٍ وَعَلَى غَنِيٍّ فَأُتِيَ فَقِيلَ لَهُ أَمَّا صَدَقَتُكَ عَلَى سَارِقٍ فَلَعَلَّهُ أَنْ يَسْتَعِفَّ عَنْ سَرِقَتِهِ وَأَمَّا الزَّانِيَةُ فَلَعَلَّهَا أَنْ تَسْتَعِفَّ عَنْ زِنَاهَا وَأَمَّا الْغَنِيُّ فَلَعَلَّهُ يَعْتَبِرُ فَيُنْفِقُ مِمَّا أَعْطَاهُ اللَّهُ"
+        },
+        {
+          "lang": "en",
+          "text": "A man intended to give charity, so he went out with his charity and placed it in the hands of a thief. In the morning, people were saying: Charity was given to a thief! The man said: O Allah, praise be to you! The man again intended to give charity, so he went out with his charity and placed it in the hands of an adulteress. In the morning, people were saying: Charity was given to an adulteress in the night! The man said: O Allah, praise be to you for the adulteress! The man again intended to give charity, so he went out with his charity and placed it in the hands of a wealthy person. In the morning, people were saying: Charity was given to a wealthy person! The man said: O Allah, praise be to you for the thief, the adulteress, and the wealthy person! Then, it came to him in a dream and it was said: As for your charity to the thief, perhaps it will cause him to give up stealing. As for the adulteress, perhaps it will cause her to give up adultery. As for the wealthy person, perhaps he will learn a lesson and spend in charity from what Allah has given him."
+        }
+      ],
+      "english": "A man intended to give charity, so he went out with his charity and placed it in the hands of a thief. In the morning, people were saying: Charity was given to a thief! The man said: O Allah, praise be to you! The man again intended to give charity, so he went out with his charity and placed it in the hands of an adulteress. In the morning, people were saying: Charity was given to an adulteress in the night! The man said: O Allah, praise be to you for the adulteress! The man again intended to give charity, so he went out with his charity and placed it in the hands of a wealthy person. In the morning, people were saying: Charity was given to a wealthy person! The man said: O Allah, praise be to you for the thief, the adulteress, and the wealthy person! Then, it came to him in a dream and it was said: As for your charity to the thief, perhaps it will cause him to give up stealing. As for the adulteress, perhaps it will cause her to give up adultery. As for the wealthy person, perhaps he will learn a lesson and spend in charity from what Allah has given him.",
+      "arabic": "رَجُلٌ لَأَتَصَدَّقَنَّ بِصَدَقَةٍ فَخَرَجَ بِصَدَقَتِهِ فَوَضَعَهَا فِي يَدِ سَارِقٍ فَأَصْبَحُوا يَتَحَدَّثُونَ تُصُدِّقَ عَلَى سَارِقٍ فَقَالَ اللَّهُمَّ لَكَ الْحَمْدُ لَأَتَصَدَّقَنَّ بِصَدَقَةٍ فَخَرَجَ بِصَدَقَتِهِ فَوَضَعَهَا فِي يَدَيْ زَانِيَةٍ فَأَصْبَحُوا يَتَحَدَّثُونَ تُصُدِّقَ اللَّيْلَةَ عَلَى زَانِيَةٍ فَقَالَ اللَّهُمَّ لَكَ الْحَمْدُ عَلَى زَانِيَةٍ لَأَتَصَدَّقَنَّ بِصَدَقَةٍ فَخَرَجَ بِصَدَقَتِهِ فَوَضَعَهَا فِي يَدَيْ غَنِيٍّ فَأَصْبَحُوا يَتَحَدَّثُونَ تُصُدِّقَ عَلَى غَنِيٍّ فَقَالَ اللَّهُمَّ لَكَ الْحَمْدُ عَلَى سَارِقٍ وَعَلَى زَانِيَةٍ وَعَلَى غَنِيٍّ فَأُتِيَ فَقِيلَ لَهُ أَمَّا صَدَقَتُكَ عَلَى سَارِقٍ فَلَعَلَّهُ أَنْ يَسْتَعِفَّ عَنْ سَرِقَتِهِ وَأَمَّا الزَّانِيَةُ فَلَعَلَّهَا أَنْ تَسْتَعِفَّ عَنْ زِنَاهَا وَأَمَّا الْغَنِيُّ فَلَعَلَّهُ يَعْتَبِرُ فَيُنْفِقُ مِمَّا أَعْطَاهُ اللَّهُ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 1355"
+    },
+    {
+      "number": 16,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 1.16",
+      "narration": "Abu Kabshah reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّمَا الدُّنْيَا لِأَرْبَعَةِ نَفَرٍ عَبْدٍ رَزَقَهُ اللَّهُ مَالًا وَعِلْمًا فَهُوَ يَتَّقِي فِيهِ رَبَّهُ وَيَصِلُ فِيهِ رَحِمَهُ وَيَعْلَمُ لِلَّهِ فِيهِ حَقًّا فَهَذَا بِأَفْضَلِ الْمَنَازِلِ وَعَبْدٍ رَزَقَهُ اللَّهُ عِلْمًا وَلَمْ يَرْزُقْهُ مَالًا فَهُوَ صَادِقُ النِّيَّةِ يَقُولُ لَوْ أَنَّ لِي مَالًا لَعَمِلْتُ بِعَمَلِ فُلَانٍ فَهُوَ بِنِيَّتِهِ فَأَجْرُهُمَا سَوَاءٌ وَعَبْدٍ رَزَقَهُ اللَّهُ مَالًا وَلَمْ يَرْزُقْهُ عِلْمًا فَهُوَ يَخْبِطُ فِي مَالِهِ بِغَيْرِ عِلْمٍ لَا يَتَّقِي فِيهِ رَبَّهُ وَلَا يَصِلُ فِيهِ رَحِمَهُ وَلَا يَعْلَمُ لِلَّهِ فِيهِ حَقًّا فَهَذَا بِأَخْبَثِ الْمَنَازِلِ وَعَبْدٍ لَمْ يَرْزُقْهُ اللَّهُ مَالًا وَلَا عِلْمًا فَهُوَ يَقُولُ لَوْ أَنَّ لِي مَالًا لَعَمِلْتُ فِيهِ بِعَمَلِ فُلَانٍ فَهُوَ بِنِيَّتِهِ فَوِزْرُهُمَا سَوَاءٌ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, the world is only has four kinds of people. There is one whom Allah has granted wealth and knowledge, so he fears his Lord in them, upholds family ties, and fulfills the rights of Allah over him. He is be in the best position. There is one whom Allah has granted knowledge without wealth. He has a sincere intention, and he says: If I had wealth, I would have acted like this person. If that is his intention, he will have the same reward as the other. There is one whom Allah has granted wealth without knowledge. He squanders his wealth in ignorance, he does not fear Allah in it, he does not fulfill his duties to his family, and he does not fulfill the rights of Allah over him. He will be in the worst position. There is one whom Allah has granted neither wealth nor knowledge, and he says: If I had wealth, I would have acted like this person. If that is his intention, he will have the same sin as the other."
+        }
+      ],
+      "english": "Verily, the world is only has four kinds of people. There is one whom Allah has granted wealth and knowledge, so he fears his Lord in them, upholds family ties, and fulfills the rights of Allah over him. He is be in the best position. There is one whom Allah has granted knowledge without wealth. He has a sincere intention, and he says: If I had wealth, I would have acted like this person. If that is his intention, he will have the same reward as the other. There is one whom Allah has granted wealth without knowledge. He squanders his wealth in ignorance, he does not fear Allah in it, he does not fulfill his duties to his family, and he does not fulfill the rights of Allah over him. He will be in the worst position. There is one whom Allah has granted neither wealth nor knowledge, and he says: If I had wealth, I would have acted like this person. If that is his intention, he will have the same sin as the other.",
+      "arabic": "إِنَّمَا الدُّنْيَا لِأَرْبَعَةِ نَفَرٍ عَبْدٍ رَزَقَهُ اللَّهُ مَالًا وَعِلْمًا فَهُوَ يَتَّقِي فِيهِ رَبَّهُ وَيَصِلُ فِيهِ رَحِمَهُ وَيَعْلَمُ لِلَّهِ فِيهِ حَقًّا فَهَذَا بِأَفْضَلِ الْمَنَازِلِ وَعَبْدٍ رَزَقَهُ اللَّهُ عِلْمًا وَلَمْ يَرْزُقْهُ مَالًا فَهُوَ صَادِقُ النِّيَّةِ يَقُولُ لَوْ أَنَّ لِي مَالًا لَعَمِلْتُ بِعَمَلِ فُلَانٍ فَهُوَ بِنِيَّتِهِ فَأَجْرُهُمَا سَوَاءٌ وَعَبْدٍ رَزَقَهُ اللَّهُ مَالًا وَلَمْ يَرْزُقْهُ عِلْمًا فَهُوَ يَخْبِطُ فِي مَالِهِ بِغَيْرِ عِلْمٍ لَا يَتَّقِي فِيهِ رَبَّهُ وَلَا يَصِلُ فِيهِ رَحِمَهُ وَلَا يَعْلَمُ لِلَّهِ فِيهِ حَقًّا فَهَذَا بِأَخْبَثِ الْمَنَازِلِ وَعَبْدٍ لَمْ يَرْزُقْهُ اللَّهُ مَالًا وَلَا عِلْمًا فَهُوَ يَقُولُ لَوْ أَنَّ لِي مَالًا لَعَمِلْتُ فِيهِ بِعَمَلِ فُلَانٍ فَهُوَ بِنِيَّتِهِ فَوِزْرُهُمَا سَوَاءٌ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 2325"
+    }
+  ]
+}

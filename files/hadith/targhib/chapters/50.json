@@ -1,0 +1,250 @@
+{
+  "bookSlug": "targhib",
+  "chapterNum": 50,
+  "title": "Al-Targhib wal-Tarhib Book of Manners, Gossip, rumors, and talebearing",
+  "topic": "Book of Manners",
+  "topicAr": "كتاب الأدب",
+  "chapterTitles": [
+    "Al-Targhib wal-Tarhib",
+    "Chapter 50: Gossip, rumors, and talebearing"
+  ],
+  "hadithCount": 7,
+  "hadiths": [
+    {
+      "number": 1,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 50.1",
+      "narration": "Al-Mundhiri recorded the following chapter in his book Al-Targhib wal-Tarhib:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "الترهيب من النميمة"
+        },
+        {
+          "lang": "en",
+          "text": "Discouragement of gossiping, talebearing."
+        }
+      ],
+      "english": "Discouragement of gossiping, talebearing.",
+      "arabic": "الترهيب من النميمة",
+      "grade": "",
+      "reference": "Source: al-Targhīb wal-Tarhīb 3/495"
+    },
+    {
+      "number": 2,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 50.2",
+      "narration": "Hudhayfah reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لَا يَدْخُلُ الْجَنَّةَ قَتَّاتٌ"
+        },
+        {
+          "lang": "en",
+          "text": "The talebearer will not enter Paradise."
+        },
+        {
+          "lang": "en",
+          "text": "In another narration, the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "لاَ يَدْخُلُ الْجَنَّةَ نَمَّامٌ"
+        },
+        {
+          "lang": "en",
+          "text": "The gossip-monger will not enter Paradise."
+        }
+      ],
+      "english": "The talebearer will not enter Paradise. In another narration, the Prophet said: The gossip-monger will not enter Paradise.",
+      "arabic": "لَا يَدْخُلُ الْجَنَّةَ قَتَّاتٌ لاَ يَدْخُلُ الْجَنَّةَ نَمَّامٌ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 5709"
+    },
+    {
+      "number": 3,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 50.3",
+      "narration": "Ibn Abbas reported: The Messenger of Allah, peace and blessings be upon him, passed by two graves and he said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّهُمَا لَيُعَذَّبَانِ وَمَا يُعَذَّبَانِ فِي كَبِيرٍ أَمَّا هَذَا فَكَانَ لَا يَسْتَتِرُ مِنْ بَوْلِهِ وَأَمَّا هَذَا فَكَانَ يَمْشِي بِالنَّمِيمَةِ"
+        },
+        {
+          "lang": "en",
+          "text": "Both of them are being punished, but not by a major sin. As for this man, he did not prevent his urine from soiling him. And as for this man, he would spread gossip."
+        }
+      ],
+      "english": "Both of them are being punished, but not by a major sin. As for this man, he did not prevent his urine from soiling him. And as for this man, he would spread gossip.",
+      "arabic": "إِنَّهُمَا لَيُعَذَّبَانِ وَمَا يُعَذَّبَانِ فِي كَبِيرٍ أَمَّا هَذَا فَكَانَ لَا يَسْتَتِرُ مِنْ بَوْلِهِ وَأَمَّا هَذَا فَكَانَ يَمْشِي بِالنَّمِيمَةِ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 5705"
+    },
+    {
+      "number": 4,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 50.4",
+      "narration": "Abu Huraira reported: We were walking with the Messenger of Allah, peace and blessings be upon him, when we passed by two graves. The Prophet said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "مَا تَسْمَعُونَ مَا أَسْمَعُ"
+        },
+        {
+          "lang": "en",
+          "text": "You cannot hear what I hear."
+        },
+        {
+          "lang": "en",
+          "text": "We said, “What is that, O Prophet of Allah?” The Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "هَذَانِ رَجُلانِ يُعَذَّبَانِ فِي قُبُورِهِمَا عَذَابًا شَدِيدًا فِي ذَنْبٍ هَيِّنٍ"
+        },
+        {
+          "lang": "en",
+          "text": "These two men are being severely punished in their graves for a trivial matter."
+        },
+        {
+          "lang": "en",
+          "text": "We said, “What is that, O Prophet of Allah?” The Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "كَانَ أَحَدُهُمَا لا يَسْتَنْزِهُ مِنَ الْبَوْلِ وَكَانَ الآخَرُ يُؤْذِي النَّاسَ بِلِسَانِهِ وَيَمْشِي بَيْنَهُمْ بِالنَّمِيمَةِ"
+        },
+        {
+          "lang": "en",
+          "text": "One of them did not take care to keep his garments clean of urine. The other harmed people with his tongue, carrying gossip between them."
+        }
+      ],
+      "english": "You cannot hear what I hear. We said, “What is that, O Prophet of Allah?” The Prophet said: These two men are being severely punished in their graves for a trivial matter. We said, “What is that, O Prophet of Allah?” The Prophet said: One of them did not take care to keep his garments clean of urine. The other harmed people with his tongue, carrying gossip between them.",
+      "arabic": "مَا تَسْمَعُونَ مَا أَسْمَعُ هَذَانِ رَجُلانِ يُعَذَّبَانِ فِي قُبُورِهِمَا عَذَابًا شَدِيدًا فِي ذَنْبٍ هَيِّنٍ كَانَ أَحَدُهُمَا لا يَسْتَنْزِهُ مِنَ الْبَوْلِ وَكَانَ الآخَرُ يُؤْذِي النَّاسَ بِلِسَانِهِ وَيَمْشِي بَيْنَهُمْ بِالنَّمِيمَةِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Ibn Ḥibbān 831"
+    },
+    {
+      "number": 5,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 50.5",
+      "narration": "Abu Darda reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "أَلَا أُخْبِرُكُمْ بِأَفْضَلَ مِنْ دَرَجَةِ الصِّيَامِ وَالصَّلَاةِ وَالصَّدَقَةِ"
+        },
+        {
+          "lang": "en",
+          "text": "Shall I not tell you of what is better in degree than extra fasting, prayer, and charity?"
+        },
+        {
+          "lang": "en",
+          "text": "They said, “Of course!” The Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "صَلَاحُ ذَاتِ الْبَيْنِ فَإِنَّ فَسَادَ ذَاتِ الْبَيْنِ هِيَ الْحَالِقَةُ"
+        },
+        {
+          "lang": "en",
+          "text": "Reconciliation between people. Verily, corrupted relations between people is the razor."
+        },
+        {
+          "lang": "en",
+          "text": "In another narration, the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "الحَسَدُ وَالبَغْضَاءُ هِيَ الحَالِقَةُ لاَ أَقُولُ تَحْلِقُ الشَّعَرَ وَلَكِنْ تَحْلِقُ الدِّينَ"
+        },
+        {
+          "lang": "en",
+          "text": "Envy and hatred are the razor. I do not say they shave hair. Rather, they shave away the religion."
+        }
+      ],
+      "english": "Shall I not tell you of what is better in degree than extra fasting, prayer, and charity? They said, “Of course!” The Prophet said: Reconciliation between people. Verily, corrupted relations between people is the razor. In another narration, the Prophet said: Envy and hatred are the razor. I do not say they shave hair. Rather, they shave away the religion.",
+      "arabic": "أَلَا أُخْبِرُكُمْ بِأَفْضَلَ مِنْ دَرَجَةِ الصِّيَامِ وَالصَّلَاةِ وَالصَّدَقَةِ صَلَاحُ ذَاتِ الْبَيْنِ فَإِنَّ فَسَادَ ذَاتِ الْبَيْنِ هِيَ الْحَالِقَةُ الحَسَدُ وَالبَغْضَاءُ هِيَ الحَالِقَةُ لاَ أَقُولُ تَحْلِقُ الشَّعَرَ وَلَكِنْ تَحْلِقُ الدِّينَ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 2509"
+    },
+    {
+      "number": 6,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 50.6",
+      "narration": "Asma’ bint Yazid reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "أَلا أُخْبِرُكُمْ بِخِيَارِكُمْ"
+        },
+        {
+          "lang": "en",
+          "text": "Shall I not tell you about the best of you?"
+        },
+        {
+          "lang": "en",
+          "text": "They said, “Of course.” The Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "إِذَا رُءُوا ذُكِرَ اللَّهُ أَفَلا أُخْبِرُكُمْ بِشِرَارِكُمْ"
+        },
+        {
+          "lang": "en",
+          "text": "Those who, if they are seen, they remind you of Allah. Shall I not tell you about the worst of you?"
+        },
+        {
+          "lang": "en",
+          "text": "They said, “Of course.” The Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "الْمَشَّاؤُونَ بِالنَّمِيمَةِ الْمُفْسِدُونَ بَيْنَ الأَحِبَّةِ الْبَاغُونَ الْبُرَآءَ الْعَنَتَ"
+        },
+        {
+          "lang": "en",
+          "text": "Those who carry gossip and ruin relations between loves ones, seeking misery for the innocent."
+        }
+      ],
+      "english": "Shall I not tell you about the best of you? They said, “Of course.” The Prophet said: Those who, if they are seen, they remind you of Allah. Shall I not tell you about the worst of you? They said, “Of course.” The Prophet said: Those who carry gossip and ruin relations between loves ones, seeking misery for the innocent.",
+      "arabic": "أَلا أُخْبِرُكُمْ بِخِيَارِكُمْ إِذَا رُءُوا ذُكِرَ اللَّهُ أَفَلا أُخْبِرُكُمْ بِشِرَارِكُمْ الْمَشَّاؤُونَ بِالنَّمِيمَةِ الْمُفْسِدُونَ بَيْنَ الأَحِبَّةِ الْبَاغُونَ الْبُرَآءَ الْعَنَتَ",
+      "grade": "Grade: Hasan",
+      "reference": "Source: al-Adab al-Mufrad 321"
+    },
+    {
+      "number": 7,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 50.7",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ أَحَبَّكُمْ إِلَيَّ أَحْسَنُكُمْ أَخْلَاقًا الْمُوَطَّئُونَ أَكْنَافًا الَّذِينَ يَأْلَفُونَ وَيُؤْلَفُونَ وَأَبْغَضَكُمْ إِلَى اللَّهِ الْمَشَّاءُونَ بِالنَّمِيمَةِ الْمُفَرِّقُونَ بَيْنَ الْأَحِبَّةِ الْمُلْتَمِسُونَ لِلْبُرَآءِ الْعَنَتَ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, the most beloved to me are those of you with the best character, soft in nature, friendly and befriended. The most hateful of you to Allah are those who spread gossip, who cause discord between loved ones and seek misery for the innocent."
+        },
+        {
+          "lang": "en",
+          "text": "In another narration, the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "الْمُلْتَمِسُونَ لِلْبُرَآءِ الْعَنَتَ الْعَيْبَ"
+        },
+        {
+          "lang": "en",
+          "text": "Seeking misery and finding faults with the innocent."
+        }
+      ],
+      "english": "Verily, the most beloved to me are those of you with the best character, soft in nature, friendly and befriended. The most hateful of you to Allah are those who spread gossip, who cause discord between loved ones and seek misery for the innocent. In another narration, the Prophet said: Seeking misery and finding faults with the innocent.",
+      "arabic": "إِنَّ أَحَبَّكُمْ إِلَيَّ أَحْسَنُكُمْ أَخْلَاقًا الْمُوَطَّئُونَ أَكْنَافًا الَّذِينَ يَأْلَفُونَ وَيُؤْلَفُونَ وَأَبْغَضَكُمْ إِلَى اللَّهِ الْمَشَّاءُونَ بِالنَّمِيمَةِ الْمُفَرِّقُونَ بَيْنَ الْأَحِبَّةِ الْمُلْتَمِسُونَ لِلْبُرَآءِ الْعَنَتَ الْمُلْتَمِسُونَ لِلْبُرَآءِ الْعَنَتَ الْعَيْبَ",
+      "grade": "Grade: Hasan li ghayrihi",
+      "reference": "Source: al-Mu’jam al-Awsaṭ 7693"
+    }
+  ]
+}

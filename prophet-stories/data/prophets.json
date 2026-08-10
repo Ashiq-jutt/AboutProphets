@@ -1,0 +1,31 @@
+{
+  "note": "The 25 prophets named in the Qur'an, in the traditional order. Names only — story content is added by scripts/ingest.mjs and stored separately in data/stories/.",
+  "count": 25,
+  "prophets": [
+    { "slug": "adam", "order": 1, "en": "Adam", "ar": "آدم", "translit": "Ādam", "alsoKnownAs": "Adam" },
+    { "slug": "idris", "order": 2, "en": "Idris", "ar": "إدريس", "translit": "Idrīs", "alsoKnownAs": "Enoch" },
+    { "slug": "nuh", "order": 3, "en": "Nuh", "ar": "نوح", "translit": "Nūḥ", "alsoKnownAs": "Noah" },
+    { "slug": "hud", "order": 4, "en": "Hud", "ar": "هود", "translit": "Hūd", "alsoKnownAs": "" },
+    { "slug": "salih", "order": 5, "en": "Salih", "ar": "صالح", "translit": "Ṣāliḥ", "alsoKnownAs": "" },
+    { "slug": "ibrahim", "order": 6, "en": "Ibrahim", "ar": "إبراهيم", "translit": "Ibrāhīm", "alsoKnownAs": "Abraham" },
+    { "slug": "lut", "order": 7, "en": "Lut", "ar": "لوط", "translit": "Lūṭ", "alsoKnownAs": "Lot" },
+    { "slug": "ismail", "order": 8, "en": "Ismail", "ar": "إسماعيل", "translit": "Ismāʿīl", "alsoKnownAs": "Ishmael" },
+    { "slug": "ishaq", "order": 9, "en": "Ishaq", "ar": "إسحاق", "translit": "Isḥāq", "alsoKnownAs": "Isaac" },
+    { "slug": "yaqub", "order": 10, "en": "Yaqub", "ar": "يعقوب", "translit": "Yaʿqūb", "alsoKnownAs": "Jacob" },
+    { "slug": "yusuf", "order": 11, "en": "Yusuf", "ar": "يوسف", "translit": "Yūsuf", "alsoKnownAs": "Joseph" },
+    { "slug": "ayyub", "order": 12, "en": "Ayyub", "ar": "أيوب", "translit": "Ayyūb", "alsoKnownAs": "Job" },
+    { "slug": "shuayb", "order": 13, "en": "Shuayb", "ar": "شعيب", "translit": "Shuʿayb", "alsoKnownAs": "Jethro" },
+    { "slug": "musa", "order": 14, "en": "Musa", "ar": "موسى", "translit": "Mūsā", "alsoKnownAs": "Moses" },
+    { "slug": "harun", "order": 15, "en": "Harun", "ar": "هارون", "translit": "Hārūn", "alsoKnownAs": "Aaron" },
+    { "slug": "dhul-kifl", "order": 16, "en": "Dhul-Kifl", "ar": "ذو الكفل", "translit": "Dhū al-Kifl", "alsoKnownAs": "Ezekiel" },
+    { "slug": "dawud", "order": 17, "en": "Dawud", "ar": "داود", "translit": "Dāwūd", "alsoKnownAs": "David" },
+    { "slug": "sulayman", "order": 18, "en": "Sulayman", "ar": "سليمان", "translit": "Sulaymān", "alsoKnownAs": "Solomon" },
+    { "slug": "ilyas", "order": 19, "en": "Ilyas", "ar": "إلياس", "translit": "Ilyās", "alsoKnownAs": "Elijah" },
+    { "slug": "al-yasa", "order": 20, "en": "Al-Yasa", "ar": "اليسع", "translit": "Al-Yasaʿ", "alsoKnownAs": "Elisha" },
+    { "slug": "yunus", "order": 21, "en": "Yunus", "ar": "يونس", "translit": "Yūnus", "alsoKnownAs": "Jonah" },
+    { "slug": "zakariya", "order": 22, "en": "Zakariya", "ar": "زكريا", "translit": "Zakariyyā", "alsoKnownAs": "Zechariah" },
+    { "slug": "yahya", "order": 23, "en": "Yahya", "ar": "يحيى", "translit": "Yaḥyā", "alsoKnownAs": "John the Baptist" },
+    { "slug": "isa", "order": 24, "en": "Isa", "ar": "عيسى", "translit": "ʿĪsā", "alsoKnownAs": "Jesus" },
+    { "slug": "muhammad", "order": 25, "en": "Muhammad", "ar": "محمد", "translit": "Muḥammad", "alsoKnownAs": "" }
+  ]
+}

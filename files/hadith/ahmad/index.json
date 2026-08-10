@@ -1,0 +1,165 @@
+{
+  "slug": "ahmad",
+  "name": "Musnad Ahmad",
+  "nameAr": "مسند أحمد",
+  "count": 853,
+  "chapterCount": 7,
+  "chapters": [
+    "/ahmad/chapters/1",
+    "/ahmad/chapters/2",
+    "/ahmad/chapters/3",
+    "/ahmad/chapters/4",
+    "/ahmad/chapters/5",
+    "/ahmad/chapters/6",
+    "/ahmad/chapters/7"
+  ],
+  "heading": "Musnad Ahmad",
+  "headingAr": "مسند أحمد",
+  "topicsHeading": "Musnad Ahmad list of books",
+  "introHtml": "<h2><strong>Musnad Imam Ibn Hanbal</strong></h2>\r\n<p>Islamic books are identified by their author's standard or position, which shows their truthfulness. Most of the hadith in Musnad e Ahmed are related to jurisprudence.</p>\r\n<p>Sanad means chain of narration and Musnad means a <strong>hadith</strong> whose traceable transmission is loop uninterrupted<strong>. </strong><strong>&nbsp;</strong>Ibn Hajar Asqalani says that <strong>Ibn Hanbal</strong> had memorised at least 750,000 hadith during his lifetime.</p>\r\n<p><strong>Imam Ahmad</strong> sorted out 28199 hadith from 1277 narrators from those collections. It is considered to be among the nine books of hadith of the Sunnah of the Prophet ﷺ.&nbsp;</p><p><strong>Testimonies of scholars about the author of Musnad e Ahmed</strong></p>\r\n<p>Imam ash-Shafi'i said, \"I left Baghdad and did not leave behind me anyone more virtuous, more learned, more knowledgeable than <strong>Ahmad ibn Hanbal</strong>.&rdquo; While compiling Musnad, Imam Ahmed ran short of money so he stitched caps and sold them to meet his expenses.</p>\r\n<p><strong>Ibn al-Jawzi</strong> relates that Imam Ahmed was the foremost in collecting the Prophetic way and adhering to it.</p>\r\n<p><strong>Imam Dhahabi</strong> says, \"The true shaykh of Islam and imam of the Muslims in his time; the traditionalist and proof of the religion.&rdquo;</p>\r\n<p><strong>Is Musnad Ahmad, an authentic hadith book with Sahih Hadith?</strong></p>\r\n<p>Musnad e Ahmed may not be counted among the seven books of Hadith known as Siha Sitta, but it is a treasure of <strong>authentic Hadith</strong>.</p>\r\n<p><strong>Are there any Fabricated Hadith in the Musnad of Ahmed?</strong></p>\r\n<p>There are differences of opinion among the scholars as to whether the Musnad of Imam Ahmad ibn Hanbal contains fabricated hadiths. Some scholars affirmed that and others denied it, but in reality, the difference between the two views has to do with the definition of what a mawdoo&lsquo; or fabricated hadith is.</p>\r\n<p>Shaykh al-Islam Ibn Taymiyah said: Those narrators who may make mistakes in hadith but do not deliberately tell lies about the <strong>Prophet ﷺ</strong> are the ones from whom you will find reports narrated in the Sunans, the Musnad of Imam Ahmad. This is in contrast to those who deliberately tell lies.</p>\r\n<p><strong>Ahmad did not narrate from any deliberate liar in his entire Musnad</strong>.<br>(Majmu-Al-Fatawa, 1/248)</p>\r\n<p><strong>Imam Ahmed was Fondly Known as&nbsp; &lsquo;Ameerul Mu&rsquo;minun of Hadith-</strong></p>\r\n<p>Imam Dhahabi, one of the most major Islamic biographers, notes in his masterpiece <em>Siyar A'lam Nubala</em> that Ibn Hanbal's status in jurisprudence is alike Al-Layth ibn Sa'd, Malik ibn Anas, Al-Shafi'i, and Abu Yusuf.</p>\r\n<p><strong>Imam Ahmed ibn Hanbal</strong> passed away in Hijri 214.</p>",
+  "introBlocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Musnad Imam Ibn Hanbal"
+    },
+    {
+      "type": "p",
+      "text": "Islamic books are identified by their author's standard or position, which shows their truthfulness. Most of the hadith in Musnad e Ahmed are related to jurisprudence.",
+      "html": "Islamic books are identified by their author's standard or position, which shows their truthfulness. Most of the hadith in Musnad e Ahmed are related to jurisprudence."
+    },
+    {
+      "type": "p",
+      "text": "Sanad means chain of narration and Musnad means a hadith whose traceable transmission is loop uninterrupted. Ibn Hajar Asqalani says that Ibn Hanbal had memorised at least 750,000 hadith during his lifetime.",
+      "html": "Sanad means chain of narration and Musnad means a <strong>hadith</strong> whose traceable transmission is loop uninterrupted<strong>. </strong><strong>&nbsp;</strong>Ibn Hajar Asqalani says that <strong>Ibn Hanbal</strong> had memorised at least 750,000 hadith during his lifetime."
+    },
+    {
+      "type": "p",
+      "text": "Imam Ahmad sorted out 28199 hadith from 1277 narrators from those collections. It is considered to be among the nine books of hadith of the Sunnah of the Prophet ﷺ.",
+      "html": "<strong>Imam Ahmad</strong> sorted out 28199 hadith from 1277 narrators from those collections. It is considered to be among the nine books of hadith of the Sunnah of the Prophet ﷺ.&nbsp;"
+    },
+    {
+      "type": "p",
+      "text": "Testimonies of scholars about the author of Musnad e Ahmed",
+      "html": "<strong>Testimonies of scholars about the author of Musnad e Ahmed</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Imam ash-Shafi'i said, \"I left Baghdad and did not leave behind me anyone more virtuous, more learned, more knowledgeable than Ahmad ibn Hanbal.” While compiling Musnad, Imam Ahmed ran short of money so he stitched caps and sold them to meet his expenses.",
+      "html": "Imam ash-Shafi'i said, \"I left Baghdad and did not leave behind me anyone more virtuous, more learned, more knowledgeable than <strong>Ahmad ibn Hanbal</strong>.&rdquo; While compiling Musnad, Imam Ahmed ran short of money so he stitched caps and sold them to meet his expenses."
+    },
+    {
+      "type": "p",
+      "text": "Ibn al-Jawzi relates that Imam Ahmed was the foremost in collecting the Prophetic way and adhering to it.",
+      "html": "<strong>Ibn al-Jawzi</strong> relates that Imam Ahmed was the foremost in collecting the Prophetic way and adhering to it."
+    },
+    {
+      "type": "p",
+      "text": "Imam Dhahabi says, \"The true shaykh of Islam and imam of the Muslims in his time; the traditionalist and proof of the religion.”",
+      "html": "<strong>Imam Dhahabi</strong> says, \"The true shaykh of Islam and imam of the Muslims in his time; the traditionalist and proof of the religion.&rdquo;"
+    },
+    {
+      "type": "p",
+      "text": "Is Musnad Ahmad, an authentic hadith book with Sahih Hadith?",
+      "html": "<strong>Is Musnad Ahmad, an authentic hadith book with Sahih Hadith?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Musnad e Ahmed may not be counted among the seven books of Hadith known as Siha Sitta, but it is a treasure of authentic Hadith.",
+      "html": "Musnad e Ahmed may not be counted among the seven books of Hadith known as Siha Sitta, but it is a treasure of <strong>authentic Hadith</strong>."
+    },
+    {
+      "type": "p",
+      "text": "Are there any Fabricated Hadith in the Musnad of Ahmed?",
+      "html": "<strong>Are there any Fabricated Hadith in the Musnad of Ahmed?</strong>"
+    },
+    {
+      "type": "p",
+      "text": "There are differences of opinion among the scholars as to whether the Musnad of Imam Ahmad ibn Hanbal contains fabricated hadiths. Some scholars affirmed that and others denied it, but in reality, the difference between the two views has to do with the definition of what a mawdoo‘ or fabricated hadith is.",
+      "html": "There are differences of opinion among the scholars as to whether the Musnad of Imam Ahmad ibn Hanbal contains fabricated hadiths. Some scholars affirmed that and others denied it, but in reality, the difference between the two views has to do with the definition of what a mawdoo&lsquo; or fabricated hadith is."
+    },
+    {
+      "type": "p",
+      "text": "Shaykh al-Islam Ibn Taymiyah said: Those narrators who may make mistakes in hadith but do not deliberately tell lies about the Prophet ﷺ are the ones from whom you will find reports narrated in the Sunans, the Musnad of Imam Ahmad. This is in contrast to those who deliberately tell lies.",
+      "html": "Shaykh al-Islam Ibn Taymiyah said: Those narrators who may make mistakes in hadith but do not deliberately tell lies about the <strong>Prophet ﷺ</strong> are the ones from whom you will find reports narrated in the Sunans, the Musnad of Imam Ahmad. This is in contrast to those who deliberately tell lies."
+    },
+    {
+      "type": "p",
+      "text": "Ahmad did not narrate from any deliberate liar in his entire Musnad. (Majmu-Al-Fatawa, 1/248)",
+      "html": "<strong>Ahmad did not narrate from any deliberate liar in his entire Musnad</strong>.<br>(Majmu-Al-Fatawa, 1/248)"
+    },
+    {
+      "type": "p",
+      "text": "Imam Ahmed was Fondly Known as ‘Ameerul Mu’minun of Hadith-",
+      "html": "<strong>Imam Ahmed was Fondly Known as&nbsp; &lsquo;Ameerul Mu&rsquo;minun of Hadith-</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Imam Dhahabi, one of the most major Islamic biographers, notes in his masterpiece Siyar A'lam Nubala that Ibn Hanbal's status in jurisprudence is alike Al-Layth ibn Sa'd, Malik ibn Anas, Al-Shafi'i, and Abu Yusuf.",
+      "html": "Imam Dhahabi, one of the most major Islamic biographers, notes in his masterpiece <em>Siyar A'lam Nubala</em> that Ibn Hanbal's status in jurisprudence is alike Al-Layth ibn Sa'd, Malik ibn Anas, Al-Shafi'i, and Abu Yusuf."
+    },
+    {
+      "type": "p",
+      "text": "Imam Ahmed ibn Hanbal passed away in Hijri 214.",
+      "html": "<strong>Imam Ahmed ibn Hanbal</strong> passed away in Hijri 214."
+    }
+  ],
+  "topics": [
+    {
+      "no": "01",
+      "chapterNum": 1,
+      "title": "Musnad Abu Bakr as-Siddiq (ra)",
+      "titleAr": "مُسْنَدُ أَبِي بَكْرٍ الصِّدِّيقِ رَضِيَ اللَّهُ عَنْهُ",
+      "range": "Ahadith 1 to 81",
+      "url": "/ahmad/chapters/1"
+    },
+    {
+      "no": "02",
+      "chapterNum": 2,
+      "title": "Musnad `Umar b. al-Khattab (ra)",
+      "titleAr": "مُسْنَدِ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ",
+      "range": "Ahadith 82 to 390",
+      "url": "/ahmad/chapters/2"
+    },
+    {
+      "no": "03",
+      "chapterNum": 3,
+      "title": "The Hadeeth of Saqeefah",
+      "titleAr": "حَدِيثُ السَّقِيفَةِ",
+      "range": "Ahadith 391 to 398",
+      "url": "/ahmad/chapters/3"
+    },
+    {
+      "no": "04",
+      "chapterNum": 4,
+      "title": "Musnad Uthman ibn Affan",
+      "titleAr": "مُسْنَدُ عُثْمَانَ بْنِ عَفَّانَ رَضِيَ اللَّهُ عَنْهُ",
+      "range": "Ahadith 399 to 561",
+      "url": "/ahmad/chapters/4"
+    },
+    {
+      "no": "05",
+      "chapterNum": 5,
+      "title": "Musnad 'Ali Ibn Abi Talib",
+      "titleAr": "وَمِنْ مُسْنَدِ عَلِيِّ بْنِ أَبِي طَالِبٍ رَضِيَ اللَّهُ عَنْهُ",
+      "range": "Ahadith 562 to 1380",
+      "url": "/ahmad/chapters/5"
+    },
+    {
+      "no": "06",
+      "chapterNum": 6,
+      "title": "Musnad of Abu Muhammad Talhah bin 'Ubaidullah",
+      "titleAr": "مُسْنَدُ أَبِي مُحَمَّدٍ طَلْحَةَ بْنِ عُبَيْدِ اللَّهِ رَضِيَ اللَّهُ تَعَالَى عَنْهُ",
+      "range": "Ahadith 1381 to 1404",
+      "url": "/ahmad/chapters/6"
+    },
+    {
+      "no": "07",
+      "chapterNum": 7,
+      "title": "The Musnad of az-Zubair bin al-'Awwam",
+      "titleAr": "مُسْنَدُ الزُّبَيْرِ بْنِ الْعَوَّامِ رَضِيَ اللَّهُ عَنْهُ",
+      "range": "Ahadith 1405 to 1438",
+      "url": "/ahmad/chapters/7"
+    }
+  ]
+}

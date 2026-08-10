@@ -1,0 +1,112 @@
+{
+  "slug": "bulugh",
+  "name": "Bulugh al-Maram",
+  "nameAr": "بلوغ المرام",
+  "count": 378,
+  "chapterCount": 5,
+  "chapters": [
+    "/bulugh/chapters/1",
+    "/bulugh/chapters/3",
+    "/bulugh/chapters/6",
+    "/bulugh/chapters/13",
+    "/bulugh/chapters/14"
+  ],
+  "heading": "Bulugh al-Maram",
+  "headingAr": "بلوغ المرام",
+  "topicsHeading": "Bulugh al-Maram list of books",
+  "introHtml": "<p><strong>Al-Bulugh al-Maram </strong>(بلوغ المرام)&nbsp;is a classic study of Islam by notable scholar <strong>Al-Imam Al-Hafiz Ahmed bin Ali bin Hajar al-Asqalani </strong>(ابن حجر العسقلاني). He is also the author of Islamic Masterpiece - <strong>Fat&rsquo;hul Bari</strong>, a detailed explanation of Sahih Bukhari.</p>\r\n<p><strong>Ibn Hajar al-Asqalani</strong> authored some 150 works on hadith, history, biography, exegesis and even poetry.</p>\r\n<p>He was honoured by the title, &lsquo;<strong>Hafiz Al Asr</strong>&rsquo;, <strong>The Hafiz of Time</strong> and &lsquo;<strong>Ameerul Mo&rsquo;mineen fil Hadith</strong>&rsquo; - <strong>The Leader of the Believers in Hadith</strong>. He had memorised the Qur&rsquo;an at a very young age and used to lead the Taraweeh prayers at the age of 12.</p>\r\n<p>Imam Suyuti has written about Ibn Hajar Asqalani:</p>\r\n<p>&ldquo;He had drank Zamzam water making dua to reach the stature of Imam Dhahabi in memory and it was fulfilled.&rdquo;</p>\r\n<p>&mdash; <strong>Tabbakatul Huffaz: page, 259</strong></p>\r\n<p><strong>Bulugh Al Maram</strong> means <strong>attainment of the Objective According to Evidence of the Ordinance</strong>. &nbsp;It can be explained as &ldquo;Reaching the goal by following the proof provided in the rules.&rdquo; This means achieving a certain aim or purpose by adhering to the guidance or instructions that have been laid out in a formal regulation or decree. In concisely it is called- <strong>Al Ahadeeth al-Ahkam</strong>.</p>\r\n<p><strong>Bulugh al-Maram</strong> is a compilation of 1358 hadiths of <a href=\"https://www.prophetmuhammad.com/\">Prophet Muhammad</a> ﷺ. At the end of each hadith narrated in Bulugh al-Maram, Ibn Ḥajar mentions who collected that <a href=\"https://www.prophetmuhammad.com/\">hadith</a> originally. <em>Bulugh al-Maram</em> includes hadith drawn from Sahih Bukhari, Sahih Muslim, Sunan Abu Dawud, Jami at Tirmidhi, Nasai, and Ibn Majah along with some from Musnad-e-Ahmed&nbsp;</p>\r\n<p>This book is popular for its authenticity and well-organised index of everyday <strong>Fiqh only through Hadith</strong>. It is comprehensible for even a common reader. The book runs into 15 chapters covering purification prayers, funerals, zakat, fasting business transactions etc.</p>\r\n<p>Students doing their Aalim course are mostly taught Bulugh al Maram as a compulsory subject in the syllabus. Studying this book enables the new scholars to teach the basic and essential fiqh through reference to Hadith.</p>",
+  "introBlocks": [
+    {
+      "type": "p",
+      "text": "Al-Bulugh al-Maram (بلوغ المرام) is a classic study of Islam by notable scholar Al-Imam Al-Hafiz Ahmed bin Ali bin Hajar al-Asqalani (ابن حجر العسقلاني). He is also the author of Islamic Masterpiece - Fat’hul Bari, a detailed explanation of Sahih Bukhari.",
+      "html": "<strong>Al-Bulugh al-Maram </strong>(بلوغ المرام)&nbsp;is a classic study of Islam by notable scholar <strong>Al-Imam Al-Hafiz Ahmed bin Ali bin Hajar al-Asqalani </strong>(ابن حجر العسقلاني). He is also the author of Islamic Masterpiece - <strong>Fat&rsquo;hul Bari</strong>, a detailed explanation of Sahih Bukhari."
+    },
+    {
+      "type": "p",
+      "text": "Ibn Hajar al-Asqalani authored some 150 works on hadith, history, biography, exegesis and even poetry.",
+      "html": "<strong>Ibn Hajar al-Asqalani</strong> authored some 150 works on hadith, history, biography, exegesis and even poetry."
+    },
+    {
+      "type": "p",
+      "text": "He was honoured by the title, ‘Hafiz Al Asr’, The Hafiz of Time and ‘Ameerul Mo’mineen fil Hadith’ - The Leader of the Believers in Hadith. He had memorised the Qur’an at a very young age and used to lead the Taraweeh prayers at the age of 12.",
+      "html": "He was honoured by the title, &lsquo;<strong>Hafiz Al Asr</strong>&rsquo;, <strong>The Hafiz of Time</strong> and &lsquo;<strong>Ameerul Mo&rsquo;mineen fil Hadith</strong>&rsquo; - <strong>The Leader of the Believers in Hadith</strong>. He had memorised the Qur&rsquo;an at a very young age and used to lead the Taraweeh prayers at the age of 12."
+    },
+    {
+      "type": "p",
+      "text": "Imam Suyuti has written about Ibn Hajar Asqalani:",
+      "html": "Imam Suyuti has written about Ibn Hajar Asqalani:"
+    },
+    {
+      "type": "p",
+      "text": "“He had drank Zamzam water making dua to reach the stature of Imam Dhahabi in memory and it was fulfilled.”",
+      "html": "&ldquo;He had drank Zamzam water making dua to reach the stature of Imam Dhahabi in memory and it was fulfilled.&rdquo;"
+    },
+    {
+      "type": "p",
+      "text": "— Tabbakatul Huffaz: page, 259",
+      "html": "&mdash; <strong>Tabbakatul Huffaz: page, 259</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Bulugh Al Maram means attainment of the Objective According to Evidence of the Ordinance. It can be explained as “Reaching the goal by following the proof provided in the rules.” This means achieving a certain aim or purpose by adhering to the guidance or instructions that have been laid out in a formal regulation or decree. In concisely it is called- Al Ahadeeth al-Ahkam.",
+      "html": "<strong>Bulugh Al Maram</strong> means <strong>attainment of the Objective According to Evidence of the Ordinance</strong>. &nbsp;It can be explained as &ldquo;Reaching the goal by following the proof provided in the rules.&rdquo; This means achieving a certain aim or purpose by adhering to the guidance or instructions that have been laid out in a formal regulation or decree. In concisely it is called- <strong>Al Ahadeeth al-Ahkam</strong>."
+    },
+    {
+      "type": "p",
+      "text": "Bulugh al-Maram is a compilation of 1358 hadiths of Prophet Muhammad ﷺ. At the end of each hadith narrated in Bulugh al-Maram, Ibn Ḥajar mentions who collected that hadith originally. Bulugh al-Maram includes hadith drawn from Sahih Bukhari, Sahih Muslim, Sunan Abu Dawud, Jami at Tirmidhi, Nasai, and Ibn Majah along with some from Musnad-e-Ahmed",
+      "html": "<strong>Bulugh al-Maram</strong> is a compilation of 1358 hadiths of <a href=\"https://www.prophetmuhammad.com/\">Prophet Muhammad</a> ﷺ. At the end of each hadith narrated in Bulugh al-Maram, Ibn Ḥajar mentions who collected that <a href=\"https://www.prophetmuhammad.com/\">hadith</a> originally. <em>Bulugh al-Maram</em> includes hadith drawn from Sahih Bukhari, Sahih Muslim, Sunan Abu Dawud, Jami at Tirmidhi, Nasai, and Ibn Majah along with some from Musnad-e-Ahmed&nbsp;"
+    },
+    {
+      "type": "p",
+      "text": "This book is popular for its authenticity and well-organised index of everyday Fiqh only through Hadith. It is comprehensible for even a common reader. The book runs into 15 chapters covering purification prayers, funerals, zakat, fasting business transactions etc.",
+      "html": "This book is popular for its authenticity and well-organised index of everyday <strong>Fiqh only through Hadith</strong>. It is comprehensible for even a common reader. The book runs into 15 chapters covering purification prayers, funerals, zakat, fasting business transactions etc."
+    },
+    {
+      "type": "p",
+      "text": "Students doing their Aalim course are mostly taught Bulugh al Maram as a compulsory subject in the syllabus. Studying this book enables the new scholars to teach the basic and essential fiqh through reference to Hadith.",
+      "html": "Students doing their Aalim course are mostly taught Bulugh al Maram as a compulsory subject in the syllabus. Studying this book enables the new scholars to teach the basic and essential fiqh through reference to Hadith."
+    }
+  ],
+  "topics": [
+    {
+      "no": "01",
+      "chapterNum": 1,
+      "title": "The Book of Purification",
+      "titleAr": "كتاب الطهارة",
+      "range": "Ahadith 1 to 150",
+      "url": "/bulugh/chapters/1"
+    },
+    {
+      "no": "03",
+      "chapterNum": 3,
+      "title": "Funerals",
+      "titleAr": "كتاب الجنائز",
+      "range": "Ahadith 532 to 597",
+      "url": "/bulugh/chapters/3"
+    },
+    {
+      "no": "06",
+      "chapterNum": 6,
+      "title": "Hajj",
+      "titleAr": "كتاب الحج",
+      "range": "Ahadith 708 to 782",
+      "url": "/bulugh/chapters/6"
+    },
+    {
+      "no": "13",
+      "chapterNum": 13,
+      "title": "Oaths and Vows",
+      "titleAr": "كتاب الأيمان والنذور",
+      "range": "Ahadith 1374 to 1396",
+      "url": "/bulugh/chapters/13"
+    },
+    {
+      "no": "14",
+      "chapterNum": 14,
+      "title": "Judgments",
+      "titleAr": "كتاب القضاء",
+      "range": "Ahadith 1397 to 1432",
+      "url": "/bulugh/chapters/14"
+    }
+  ]
+}

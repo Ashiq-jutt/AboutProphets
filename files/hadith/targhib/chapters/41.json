@@ -1,0 +1,418 @@
+{
+  "bookSlug": "targhib",
+  "chapterNum": 41,
+  "title": "Al-Targhib wal-Tarhib Book of Manners, Kindness, gentleness, and forbearance",
+  "topic": "Book of Manners",
+  "topicAr": "كتاب الأدب",
+  "chapterTitles": [
+    "Al-Targhib wal-Tarhib",
+    "Chapter 41: Kindness, gentleness, and forbearance"
+  ],
+  "hadithCount": 16,
+  "hadiths": [
+    {
+      "number": 1,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 41.1",
+      "narration": "Al-Mundhiri recorded the following chapter in his book Al-Targhib wal-Tarhib:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "الترغيب في الرفق والأناة والحلم"
+        },
+        {
+          "lang": "en",
+          "text": "Inspiration to gentleness, clemency, and forbearance."
+        }
+      ],
+      "english": "Inspiration to gentleness, clemency, and forbearance.",
+      "arabic": "الترغيب في الرفق والأناة والحلم",
+      "grade": "",
+      "reference": "Source: al-Targhīb wal-Tarhīb 3/414"
+    },
+    {
+      "number": 2,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 41.2",
+      "narration": "Aisha reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ اللَّهَ رَفِيقٌ يُحِبُّ الرِّفْقَ فِي الْأَمْرِ كُلِّهِ"
+        },
+        {
+          "lang": "en",
+          "text": "Allah is kind and he loves kindness in all matters."
+        },
+        {
+          "lang": "en",
+          "text": "In another narration, the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "إِنَّ اللَّهَ رَفِيقٌ يُحِبُّ الرِّفْقَ وَيُعْطِي عَلَى الرِّفْقِ مَا لَا يُعْطِي عَلَى الْعُنْفِ وَمَا لَا يُعْطِي عَلَى مَا سِوَاهُ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, Allah is kind and he loves kindness. He rewards for kindness what is not granted for harshness and he does not reward anything else like it."
+        }
+      ],
+      "english": "Allah is kind and he loves kindness in all matters. In another narration, the Prophet said: Verily, Allah is kind and he loves kindness. He rewards for kindness what is not granted for harshness and he does not reward anything else like it.",
+      "arabic": "إِنَّ اللَّهَ رَفِيقٌ يُحِبُّ الرِّفْقَ فِي الْأَمْرِ كُلِّهِ إِنَّ اللَّهَ رَفِيقٌ يُحِبُّ الرِّفْقَ وَيُعْطِي عَلَى الرِّفْقِ مَا لَا يُعْطِي عَلَى الْعُنْفِ وَمَا لَا يُعْطِي عَلَى مَا سِوَاهُ",
+      "grade": "",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 6528, Muttafaqun Alayhi"
+    },
+    {
+      "number": 3,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 41.3",
+      "narration": "Aisha reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ وَلَا يُنْزَعُ مِنْ شَيْءٍ إِلَّا شَانَهُ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, kindness is not found in anything but that it beautifies it, and it is not removed from anything but that it disgraces it."
+        }
+      ],
+      "english": "Verily, kindness is not found in anything but that it beautifies it, and it is not removed from anything but that it disgraces it.",
+      "arabic": "إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ وَلَا يُنْزَعُ مِنْ شَيْءٍ إِلَّا شَانَهُ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Muslim 2594"
+    },
+    {
+      "number": 4,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 41.4",
+      "narration": "Jarir reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "مَنْ يُحْرَمْ الرِّفْقَ يُحْرَمْ الْخَيْرَ"
+        },
+        {
+          "lang": "en",
+          "text": "Whoever is deprived of kindness is deprived of goodness."
+        },
+        {
+          "lang": "en",
+          "text": "In another narration, the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "إِنَّ اللَّهَ عَزَّ وَجَلَّ لَيُعْطِي عَلَى الرِّفْقِ مَا لَا يُعْطِي عَلَى الْخُرْقِ وَإِذَا أَحَبَّ اللَّهُ عَبْدًا أَعْطَاهُ الرِّفْقَ مَا مِنْ أَهْلِ بَيْتٍ يُحْرَمُونَ الرِّفْقَ إِلَّا قَدْ حُرِمُوا"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, Allah Almighty gives for gentleness what he does not give for foolishness. If Allah loves a servant, he gives him gentleness. The people of household are not deprived of gentleness but that they are truly deprived."
+        }
+      ],
+      "english": "Whoever is deprived of kindness is deprived of goodness. In another narration, the Prophet said: Verily, Allah Almighty gives for gentleness what he does not give for foolishness. If Allah loves a servant, he gives him gentleness. The people of household are not deprived of gentleness but that they are truly deprived.",
+      "arabic": "مَنْ يُحْرَمْ الرِّفْقَ يُحْرَمْ الْخَيْرَ إِنَّ اللَّهَ عَزَّ وَجَلَّ لَيُعْطِي عَلَى الرِّفْقِ مَا لَا يُعْطِي عَلَى الْخُرْقِ وَإِذَا أَحَبَّ اللَّهُ عَبْدًا أَعْطَاهُ الرِّفْقَ مَا مِنْ أَهْلِ بَيْتٍ يُحْرَمُونَ الرِّفْقَ إِلَّا قَدْ حُرِمُوا",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Muslim 2592"
+    },
+    {
+      "number": 5,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 41.5",
+      "narration": "Abu Darda reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "مَنْ أُعْطِيَ حَظَّهُ مِنْ الرِّفْقِ فَقَدْ أُعْطِيَ حَظَّهُ مِنْ الْخَيْرِ وَمَنْ حُرِمَ حَظَّهُ مِنْ الرِّفْقِ فَقَدْ حُرِمَ حَظَّهُ مِنْ الْخَيْرِ"
+        },
+        {
+          "lang": "en",
+          "text": "Whoever has the quality of kindness has been given his share of goodness. Whoever is deprived of the quality of kindness has been deprived of his share of goodness."
+        }
+      ],
+      "english": "Whoever has the quality of kindness has been given his share of goodness. Whoever is deprived of the quality of kindness has been deprived of his share of goodness.",
+      "arabic": "مَنْ أُعْطِيَ حَظَّهُ مِنْ الرِّفْقِ فَقَدْ أُعْطِيَ حَظَّهُ مِنْ الْخَيْرِ وَمَنْ حُرِمَ حَظَّهُ مِنْ الرِّفْقِ فَقَدْ حُرِمَ حَظَّهُ مِنْ الْخَيْرِ",
+      "grade": "",
+      "reference": "Grade: Sahih"
+    },
+    {
+      "number": 6,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 41.6",
+      "narration": "Abu Umamah reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ اللَّهَ عَزَّ وَجَلَّ يُحِبُّ الرِّفْقَ وَيَرْضَاهُ وَيُعِينُ عَلَيْهِ مَا لَا يُعِينُ عَلَى الْعُنْفِ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, Allah Almighty loves gentleness and is pleased with it. He lends support for in a way he does not support harshness."
+        }
+      ],
+      "english": "Verily, Allah Almighty loves gentleness and is pleased with it. He lends support for in a way he does not support harshness.",
+      "arabic": "إِنَّ اللَّهَ عَزَّ وَجَلَّ يُحِبُّ الرِّفْقَ وَيَرْضَاهُ وَيُعِينُ عَلَيْهِ مَا لَا يُعِينُ عَلَى الْعُنْفِ",
+      "grade": "Grade: Sahih li ghayrihi",
+      "reference": "Source: al-Mu’jam al-Kabīr 7477"
+    },
+    {
+      "number": 7,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 41.7",
+      "narration": "Aisha reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِذَا أَرَادَ اللَّهُ عَزَّ وَجَلَّ بِأَهْلِ بَيْتٍ خَيْرًا أَدْخَلَ عَلَيْهِمْ الرِّفْقَ"
+        },
+        {
+          "lang": "en",
+          "text": "If Allah Almighty intends good for a household, he lets gentleness enter their home."
+        }
+      ],
+      "english": "If Allah Almighty intends good for a household, he lets gentleness enter their home.",
+      "arabic": "إِذَا أَرَادَ اللَّهُ عَزَّ وَجَلَّ بِأَهْلِ بَيْتٍ خَيْرًا أَدْخَلَ عَلَيْهِمْ الرِّفْقَ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Musnad Aḥmad 23906"
+    },
+    {
+      "number": 8,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 41.8",
+      "narration": "Ibn Umar reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "مَا أُعْطِيَ أَهْلُ بَيْتٍ الرِّفْقَ إِلَّا نَفَعَهُمْ"
+        },
+        {
+          "lang": "en",
+          "text": "The people of a household are not granted kindness but that it will benefit them."
+        }
+      ],
+      "english": "The people of a household are not granted kindness but that it will benefit them.",
+      "arabic": "مَا أُعْطِيَ أَهْلُ بَيْتٍ الرِّفْقَ إِلَّا نَفَعَهُمْ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: al-Mu’jam al-Kabīr 13261"
+    },
+    {
+      "number": 9,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 41.9",
+      "narration": "Anas ibn Malik reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لا يَكُونُ الْخُرْقُ فِي شَيْءٍ إِلا شَانَهُ وَإِنَّ اللَّهَ رَفِيقٌ يُحِبُّ الرِّفْقَ"
+        },
+        {
+          "lang": "en",
+          "text": "Harshness is not found in anything but that it disgraces it. Verily, Allah is kind and he loves kindness."
+        }
+      ],
+      "english": "Harshness is not found in anything but that it disgraces it. Verily, Allah is kind and he loves kindness.",
+      "arabic": "لا يَكُونُ الْخُرْقُ فِي شَيْءٍ إِلا شَانَهُ وَإِنَّ اللَّهَ رَفِيقٌ يُحِبُّ الرِّفْقَ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: al-Adab al-Mufrad 462"
+    },
+    {
+      "number": 10,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 41.10",
+      "narration": "Abu Huraira reported: A bedouin entered the mosque of the Prophet, peace and blessings be upon him, while the Prophet was sitting. The man prayed and when finished he said, “O Allah, have mercy on me and Muhammad and no one else.” The Prophet turned to him and said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "تَحَجَّرْتَ وَاسِعًا"
+        },
+        {
+          "lang": "en",
+          "text": "You have restricted something that is vast."
+        },
+        {
+          "lang": "en",
+          "text": "It was not long before he was urinating in the mosque, so the people rushed to him, but the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "أَهْرِيقُوا عَلَيْهِ سَجْلًا مِنْ مَاءٍ أَوْ دَلْوًا مِنْ مَاءٍ"
+        },
+        {
+          "lang": "en",
+          "text": "Pour a bucket or a tumbler of water over it."
+        },
+        {
+          "lang": "en",
+          "text": "Then, the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "إِنَّمَا بُعِثْتُمْ مُيَسِّرِينَ وَلَمْ تُبْعَثُوا مُعَسِّرِينَ"
+        },
+        {
+          "lang": "en",
+          "text": "You have been sent to make things easy, and you were not sent to make things difficult."
+        },
+        {
+          "lang": "en",
+          "text": "In another narration, the man said:"
+        },
+        {
+          "lang": "ar",
+          "text": "بِأَبِي وَأُمِّي&rlm; فَلَمْ يُؤَنِّبْ وَلَمْ يَسُبَّ"
+        },
+        {
+          "lang": "en",
+          "text": "By my mother and father, the Prophet did not rebuke me or curse me."
+        }
+      ],
+      "english": "You have restricted something that is vast. It was not long before he was urinating in the mosque, so the people rushed to him, but the Prophet said: Pour a bucket or a tumbler of water over it. Then, the Prophet said: You have been sent to make things easy, and you were not sent to make things difficult. In another narration, the man said: By my mother and father, the Prophet did not rebuke me or curse me.",
+      "arabic": "تَحَجَّرْتَ وَاسِعًا أَهْرِيقُوا عَلَيْهِ سَجْلًا مِنْ مَاءٍ أَوْ دَلْوًا مِنْ مَاءٍ إِنَّمَا بُعِثْتُمْ مُيَسِّرِينَ وَلَمْ تُبْعَثُوا مُعَسِّرِينَ بِأَبِي وَأُمِّي&rlm; فَلَمْ يُؤَنِّبْ وَلَمْ يَسُبَّ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 147"
+    },
+    {
+      "number": 11,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 41.11",
+      "narration": "Anas ibn Malik reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "يَسِّرُوا وَلَا تُعَسِّرُوا وَبَشِّرُوا وَلَا تُنَفِّرُوا"
+        },
+        {
+          "lang": "en",
+          "text": "Make things easy and do not make things difficult. Give glad tidings and do not frighten them away."
+        },
+        {
+          "lang": "en",
+          "text": "In another narration, the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "وسكِّنوا ولا تُنفِّروا"
+        },
+        {
+          "lang": "en",
+          "text": "Make people calm and do not frighten them away."
+        }
+      ],
+      "english": "Make things easy and do not make things difficult. Give glad tidings and do not frighten them away. In another narration, the Prophet said: Make people calm and do not frighten them away.",
+      "arabic": "يَسِّرُوا وَلَا تُعَسِّرُوا وَبَشِّرُوا وَلَا تُنَفِّرُوا وسكِّنوا ولا تُنفِّروا",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 69"
+    },
+    {
+      "number": 12,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 41.12",
+      "narration": "Aisha, may Allah be pleased with her, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "مَا خُيِّرَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بَيْنَ أَمْرَيْنِ إِلَّا أَخَذَ أَيْسَرَهُمَا مَا لَمْ يَكُنْ إِثْمًا فَإِنْ كَانَ إِثْمًا كَانَ أَبْعَدَ النَّاسِ مِنْهُ وَمَا انْتَقَمَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لِنَفْسِهِ إِلَّا أَنْ تُنْتَهَكَ حُرْمَةُ اللَّهِ فَيَنْتَقِمَ لِلَّهِ بِهَا"
+        },
+        {
+          "lang": "en",
+          "text": "The Messenger of Allah, peace and blessings be upon him, was not presented with two matters but that he would choose the easier of them, as long as it was not sinful. If it was sinful, he would be the furthest of people from it. The Prophet did not take revenge for himself, unless the sacred limits of Allah were violated, for then he would retaliate for the sake of Allah."
+        }
+      ],
+      "english": "The Messenger of Allah, peace and blessings be upon him, was not presented with two matters but that he would choose the easier of them, as long as it was not sinful. If it was sinful, he would be the furthest of people from it. The Prophet did not take revenge for himself, unless the sacred limits of Allah were violated, for then he would retaliate for the sake of Allah.",
+      "arabic": "مَا خُيِّرَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بَيْنَ أَمْرَيْنِ إِلَّا أَخَذَ أَيْسَرَهُمَا مَا لَمْ يَكُنْ إِثْمًا فَإِنْ كَانَ إِثْمًا كَانَ أَبْعَدَ النَّاسِ مِنْهُ وَمَا انْتَقَمَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لِنَفْسِهِ إِلَّا أَنْ تُنْتَهَكَ حُرْمَةُ اللَّهِ فَيَنْتَقِمَ لِلَّهِ بِهَا",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 3367"
+    },
+    {
+      "number": 13,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 41.13",
+      "narration": "Ibn Mas’ud reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "أَلَا أُخْبِرُكُمْ بِمَنْ يَحْرُمُ عَلَى النَّارِ أَوْ بِمَنْ تَحْرُمُ عَلَيْهِ النَّارُ عَلَى كُلِّ قَرِيبٍ هَيِّنٍ سَهْلٍ"
+        },
+        {
+          "lang": "en",
+          "text": "Shall I not tell you for whom the Hellfire is forbidden? It is every person accessible, polite, and mild."
+        }
+      ],
+      "english": "Shall I not tell you for whom the Hellfire is forbidden? It is every person accessible, polite, and mild.",
+      "arabic": "أَلَا أُخْبِرُكُمْ بِمَنْ يَحْرُمُ عَلَى النَّارِ أَوْ بِمَنْ تَحْرُمُ عَلَيْهِ النَّارُ عَلَى كُلِّ قَرِيبٍ هَيِّنٍ سَهْلٍ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 2488"
+    },
+    {
+      "number": 14,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 41.14",
+      "narration": "Anas ibn Malik reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "التَّأَنِّي مِنَ اللَّهِ وَالْعَجَلَةُ مِنَ الشَّيْطَانِ"
+        },
+        {
+          "lang": "en",
+          "text": "Calmness is from Allah, and recklessness is from Satan."
+        }
+      ],
+      "english": "Calmness is from Allah, and recklessness is from Satan.",
+      "arabic": "التَّأَنِّي مِنَ اللَّهِ وَالْعَجَلَةُ مِنَ الشَّيْطَانِ",
+      "grade": "Grade: Hasan",
+      "reference": "Source: al-Sunan al-Kubrá 18651"
+    },
+    {
+      "number": 15,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 41.15",
+      "narration": "Ibn Abbas reported: The Messenger of Allah, peace and blessings be upon him, said to Al-Ashajj ‘Abdul al-Qays:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ فِيكَ خَصْلَتَيْنِ يُحِبُّهُمَا اللَّهُ الْحِلْمُ وَالْأَنَاةُ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, you have two qualities beloved to Allah. They are forbearance and clemency."
+        },
+        {
+          "lang": "en",
+          "text": "In another narration, the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "الْحِلْمُ وَالْحَيَاءُ"
+        },
+        {
+          "lang": "en",
+          "text": "They are forbearance and modesty."
+        }
+      ],
+      "english": "Verily, you have two qualities beloved to Allah. They are forbearance and clemency. In another narration, the Prophet said: They are forbearance and modesty.",
+      "arabic": "إِنَّ فِيكَ خَصْلَتَيْنِ يُحِبُّهُمَا اللَّهُ الْحِلْمُ وَالْأَنَاةُ الْحِلْمُ وَالْحَيَاءُ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Muslim 17"
+    },
+    {
+      "number": 16,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 41.16",
+      "narration": "Anas ibn Malik, may Allah be pleased with him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "كُنْتُ أَمْشِي مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَعَلَيْهِ بُرْدٌ نَجْرَانِيٌّ غَلِيظُ الْحَاشِيَةِ فَأَدْرَكَهُ أَعْرَابِيٌّ فَجَبَذَ بِرِدَائِهِ جَبْذَةً شَدِيدَةً قَالَ أَنَسٌ فَنَظَرْتُ إِلَى صَفْحَةِ عَاتِقِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَقَدْ أَثَّرَتْ بِهَا حَاشِيَةُ الرِّدَاءِ مِنْ شِدَّةِ جَبْذَتِهِ ثُمَّ قَالَ يَا مُحَمَّدُ مُرْ لِي مِنْ مَالِ اللَّهِ الَّذِي عِنْدَكَ فَالْتَفَتَ إِلَيْهِ فَضَحِكَ ثُمَّ أَمَرَ لَهُ بِعَطَاءٍ"
+        },
+        {
+          "lang": "en",
+          "text": "I was walking with the Messenger of Allah, peace and blessings be upon him, while he was wearing a Najrani sheet with a thick border. A bedouin Arab overtook the Prophet and forcibly pulled his clothes. I looked at the shoulder of the Prophet and I saw that the edge of his shirt had left a mark because of the strength of his pull. The man said, “O Muhammad! Order them to give me something from Allah’s wealth which you have!” The Prophet turned and he smiled, then he ordered that the man be given charity."
+        }
+      ],
+      "english": "I was walking with the Messenger of Allah, peace and blessings be upon him, while he was wearing a Najrani sheet with a thick border. A bedouin Arab overtook the Prophet and forcibly pulled his clothes. I looked at the shoulder of the Prophet and I saw that the edge of his shirt had left a mark because of the strength of his pull. The man said, “O Muhammad! Order them to give me something from Allah’s wealth which you have!” The Prophet turned and he smiled, then he ordered that the man be given charity.",
+      "arabic": "كُنْتُ أَمْشِي مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَعَلَيْهِ بُرْدٌ نَجْرَانِيٌّ غَلِيظُ الْحَاشِيَةِ فَأَدْرَكَهُ أَعْرَابِيٌّ فَجَبَذَ بِرِدَائِهِ جَبْذَةً شَدِيدَةً قَالَ أَنَسٌ فَنَظَرْتُ إِلَى صَفْحَةِ عَاتِقِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَقَدْ أَثَّرَتْ بِهَا حَاشِيَةُ الرِّدَاءِ مِنْ شِدَّةِ جَبْذَتِهِ ثُمَّ قَالَ يَا مُحَمَّدُ مُرْ لِي مِنْ مَالِ اللَّهِ الَّذِي عِنْدَكَ فَالْتَفَتَ إِلَيْهِ فَضَحِكَ ثُمَّ أَمَرَ لَهُ بِعَطَاءٍ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 5738"
+    }
+  ]
+}

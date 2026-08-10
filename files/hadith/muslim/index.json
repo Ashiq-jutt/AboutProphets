@@ -1,0 +1,551 @@
+{
+  "slug": "muslim",
+  "name": "Sahih Muslim",
+  "nameAr": "صحيح مسلم",
+  "count": 7368,
+  "chapterCount": 56,
+  "chapters": [
+    "/muslim/chapters/1",
+    "/muslim/chapters/2",
+    "/muslim/chapters/3",
+    "/muslim/chapters/4",
+    "/muslim/chapters/5",
+    "/muslim/chapters/6",
+    "/muslim/chapters/7",
+    "/muslim/chapters/8",
+    "/muslim/chapters/9",
+    "/muslim/chapters/10",
+    "/muslim/chapters/11",
+    "/muslim/chapters/12",
+    "/muslim/chapters/13",
+    "/muslim/chapters/14",
+    "/muslim/chapters/15",
+    "/muslim/chapters/16",
+    "/muslim/chapters/17",
+    "/muslim/chapters/18",
+    "/muslim/chapters/19",
+    "/muslim/chapters/20",
+    "/muslim/chapters/21",
+    "/muslim/chapters/22",
+    "/muslim/chapters/23",
+    "/muslim/chapters/24",
+    "/muslim/chapters/25",
+    "/muslim/chapters/26",
+    "/muslim/chapters/27",
+    "/muslim/chapters/28",
+    "/muslim/chapters/29",
+    "/muslim/chapters/30",
+    "/muslim/chapters/31",
+    "/muslim/chapters/32",
+    "/muslim/chapters/33",
+    "/muslim/chapters/34",
+    "/muslim/chapters/35",
+    "/muslim/chapters/36",
+    "/muslim/chapters/37",
+    "/muslim/chapters/38",
+    "/muslim/chapters/39",
+    "/muslim/chapters/40",
+    "/muslim/chapters/41",
+    "/muslim/chapters/42",
+    "/muslim/chapters/43",
+    "/muslim/chapters/44",
+    "/muslim/chapters/45",
+    "/muslim/chapters/46",
+    "/muslim/chapters/47",
+    "/muslim/chapters/48",
+    "/muslim/chapters/49",
+    "/muslim/chapters/50",
+    "/muslim/chapters/51",
+    "/muslim/chapters/52",
+    "/muslim/chapters/53",
+    "/muslim/chapters/54",
+    "/muslim/chapters/55",
+    "/muslim/chapters/56"
+  ],
+  "heading": "Sahih Muslim",
+  "headingAr": "صحيح مسلم",
+  "topicsHeading": "Sahih Muslim list of books",
+  "introHtml": "<p>Besides Bukhari, <strong>Sahih Muslim</strong> is considered to be the most authentic book of Hadith. Between Sahih Bukhari and Sahih Muslim, there are around 2000 Hadith which are common in both the collection and any hadith found in both the books is considered to be Saheehayn.</p>\r\n<p>Imam Muslim was born in Naysabur (Nishapur, that is present day Iran) in Hijri 206. But He was attributed to the Kushayri Arab Tribe. <strong>He had travelled the entire Arab Peninsula</strong> before in quest of knowledge before he settled in Nishapur. At his very early age started seeking knowledge similar to his shaykh (teacher) Imam Bukhari.</p>\r\n<p>He was highly influenced by the comprehension skills and authority over Hadith of Imam Bukhari after he met him, he then joined him as his student. He compiled Sahih Muslim as a response to questions from one of his students. <strong>He had a collection of 300 thousand Hadith from which he selected around 4000 for his Sahih Muslim</strong>. He has recorded only those hadith which, at least, two reliable tabi&rsquo;een (successors of sahaba) had heard from two sahaba and he stuck to this principle throughout the subsequent chain of narrators.</p>\r\n<p>Abu Isa Tirmidhi, Ibn Khuzaimā and Ad Dhahābi were his three extremely popular students. He stood by Imam Bukhari, during the infamous political controversy that met Imam Bukhari during his visit in Nishapur during his last years of life. When Yahya ibn Yahya al-Nishaburi al-Tamimi, announced in his gathering, that who ever considered Imam Bukhari to be his teacher should get up and leave his gathering, Imam Muslim got up and left the gathering thus showing his solidarity with his Ustaad, the great Muhaddith Imam Bukhari. When Imam Bukhari left the city, Imam Muslim was the only person present for farewell.<br>Both of these Muhadditheen put a close observation over the isnaad to maintain its Authenticity from any false propagations and weaknesses.</p>\r\n<p><strong>The popular Sharah (commentary) of Sahih Muslim is by Imam Nawawi- &lsquo;Sharah Sahih Muslim&rsquo;.</strong></p>\r\n<p><strong>Imam Muslim died at the age of 54 in Hijri 261 and buried in Nasarabad, a suburb of Nishapur.</strong></p>",
+  "introBlocks": [
+    {
+      "type": "p",
+      "text": "Besides Bukhari, Sahih Muslim is considered to be the most authentic book of Hadith. Between Sahih Bukhari and Sahih Muslim, there are around 2000 Hadith which are common in both the collection and any hadith found in both the books is considered to be Saheehayn.",
+      "html": "Besides Bukhari, <strong>Sahih Muslim</strong> is considered to be the most authentic book of Hadith. Between Sahih Bukhari and Sahih Muslim, there are around 2000 Hadith which are common in both the collection and any hadith found in both the books is considered to be Saheehayn."
+    },
+    {
+      "type": "p",
+      "text": "Imam Muslim was born in Naysabur (Nishapur, that is present day Iran) in Hijri 206. But He was attributed to the Kushayri Arab Tribe. He had travelled the entire Arab Peninsula before in quest of knowledge before he settled in Nishapur. At his very early age started seeking knowledge similar to his shaykh (teacher) Imam Bukhari.",
+      "html": "Imam Muslim was born in Naysabur (Nishapur, that is present day Iran) in Hijri 206. But He was attributed to the Kushayri Arab Tribe. <strong>He had travelled the entire Arab Peninsula</strong> before in quest of knowledge before he settled in Nishapur. At his very early age started seeking knowledge similar to his shaykh (teacher) Imam Bukhari."
+    },
+    {
+      "type": "p",
+      "text": "He was highly influenced by the comprehension skills and authority over Hadith of Imam Bukhari after he met him, he then joined him as his student. He compiled Sahih Muslim as a response to questions from one of his students. He had a collection of 300 thousand Hadith from which he selected around 4000 for his Sahih Muslim. He has recorded only those hadith which, at least, two reliable tabi’een (successors of sahaba) had heard from two sahaba and he stuck to this principle throughout the subsequent chain of narrators.",
+      "html": "He was highly influenced by the comprehension skills and authority over Hadith of Imam Bukhari after he met him, he then joined him as his student. He compiled Sahih Muslim as a response to questions from one of his students. <strong>He had a collection of 300 thousand Hadith from which he selected around 4000 for his Sahih Muslim</strong>. He has recorded only those hadith which, at least, two reliable tabi&rsquo;een (successors of sahaba) had heard from two sahaba and he stuck to this principle throughout the subsequent chain of narrators."
+    },
+    {
+      "type": "p",
+      "text": "Abu Isa Tirmidhi, Ibn Khuzaimā and Ad Dhahābi were his three extremely popular students. He stood by Imam Bukhari, during the infamous political controversy that met Imam Bukhari during his visit in Nishapur during his last years of life. When Yahya ibn Yahya al-Nishaburi al-Tamimi, announced in his gathering, that who ever considered Imam Bukhari to be his teacher should get up and leave his gathering, Imam Muslim got up and left the gathering thus showing his solidarity with his Ustaad, the great Muhaddith Imam Bukhari. When Imam Bukhari left the city, Imam Muslim was the only person present for farewell. Both of these Muhadditheen put a close observation over the isnaad to maintain its Authenticity from any false propagations and weaknesses.",
+      "html": "Abu Isa Tirmidhi, Ibn Khuzaimā and Ad Dhahābi were his three extremely popular students. He stood by Imam Bukhari, during the infamous political controversy that met Imam Bukhari during his visit in Nishapur during his last years of life. When Yahya ibn Yahya al-Nishaburi al-Tamimi, announced in his gathering, that who ever considered Imam Bukhari to be his teacher should get up and leave his gathering, Imam Muslim got up and left the gathering thus showing his solidarity with his Ustaad, the great Muhaddith Imam Bukhari. When Imam Bukhari left the city, Imam Muslim was the only person present for farewell.<br>Both of these Muhadditheen put a close observation over the isnaad to maintain its Authenticity from any false propagations and weaknesses."
+    },
+    {
+      "type": "p",
+      "text": "The popular Sharah (commentary) of Sahih Muslim is by Imam Nawawi- ‘Sharah Sahih Muslim’.",
+      "html": "<strong>The popular Sharah (commentary) of Sahih Muslim is by Imam Nawawi- &lsquo;Sharah Sahih Muslim&rsquo;.</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Imam Muslim died at the age of 54 in Hijri 261 and buried in Nasarabad, a suburb of Nishapur.",
+      "html": "<strong>Imam Muslim died at the age of 54 in Hijri 261 and buried in Nasarabad, a suburb of Nishapur.</strong>"
+    }
+  ],
+  "topics": [
+    {
+      "no": "01",
+      "chapterNum": 1,
+      "title": "The Book of Faith",
+      "titleAr": "كتاب الإيمان",
+      "range": "Ahadith 8 to 222",
+      "url": "/muslim/chapters/1"
+    },
+    {
+      "no": "02",
+      "chapterNum": 2,
+      "title": "The Book of Purification",
+      "titleAr": "كتاب الطهارة",
+      "range": "Ahadith 223 to 292",
+      "url": "/muslim/chapters/2"
+    },
+    {
+      "no": "03",
+      "chapterNum": 3,
+      "title": "The Book of Menstruation",
+      "titleAr": "كتاب الحيض",
+      "range": "Ahadith 293 to 376",
+      "url": "/muslim/chapters/3"
+    },
+    {
+      "no": "04",
+      "chapterNum": 4,
+      "title": "The Book of Prayers",
+      "titleAr": "كتاب الصلاة",
+      "range": "Ahadith 377 to 519",
+      "url": "/muslim/chapters/4"
+    },
+    {
+      "no": "05",
+      "chapterNum": 5,
+      "title": "The Book of Mosques and Places of Prayer",
+      "titleAr": "كتاب الْمَسَاجِدِ وَمَوَاضِعِ الصَّلاَةِ",
+      "range": "Ahadith 520 to 684",
+      "url": "/muslim/chapters/5"
+    },
+    {
+      "no": "06",
+      "chapterNum": 6,
+      "title": "The Book of Prayer - Travellers",
+      "titleAr": "كتاب صلاة المسافرين وقصرها",
+      "range": "Ahadith 685 to 843",
+      "url": "/muslim/chapters/6"
+    },
+    {
+      "no": "07",
+      "chapterNum": 7,
+      "title": "The Book of Prayer - Friday",
+      "titleAr": "كتاب الجمعة",
+      "range": "Ahadith 844 to 883",
+      "url": "/muslim/chapters/7"
+    },
+    {
+      "no": "08",
+      "chapterNum": 8,
+      "title": "The Book of Prayer - Two Eids",
+      "titleAr": "كتاب صلاة العيدين",
+      "range": "Ahadith 884 to 893",
+      "url": "/muslim/chapters/8"
+    },
+    {
+      "no": "09",
+      "chapterNum": 9,
+      "title": "The Book of Prayer - Rain",
+      "titleAr": "كتاب صلاة الاستسقاء‏",
+      "range": "Ahadith 894 to 900",
+      "url": "/muslim/chapters/9"
+    },
+    {
+      "no": "10",
+      "chapterNum": 10,
+      "title": "The Book of Prayer - Eclipses",
+      "titleAr": "كتاب الكسوف",
+      "range": "Ahadith 901 to 915",
+      "url": "/muslim/chapters/10"
+    },
+    {
+      "no": "11",
+      "chapterNum": 11,
+      "title": "The Book of Prayer - Funerals",
+      "titleAr": "كتاب الجنائز",
+      "range": "Ahadith 916 to 978",
+      "url": "/muslim/chapters/11"
+    },
+    {
+      "no": "12",
+      "chapterNum": 12,
+      "title": "The Book of Zakat",
+      "titleAr": "كتاب الزكاة",
+      "range": "Ahadith 979 to 1078",
+      "url": "/muslim/chapters/12"
+    },
+    {
+      "no": "13",
+      "chapterNum": 13,
+      "title": "The Book of Fasting",
+      "titleAr": "كتاب الصيام",
+      "range": "Ahadith 1079 to 1170",
+      "url": "/muslim/chapters/13"
+    },
+    {
+      "no": "14",
+      "chapterNum": 14,
+      "title": "The Book of I'tikaf",
+      "titleAr": "كتاب الاعتكاف",
+      "range": "Ahadith 1171 to 1176",
+      "url": "/muslim/chapters/14"
+    },
+    {
+      "no": "15",
+      "chapterNum": 15,
+      "title": "The Book of Pilgrimage",
+      "titleAr": "كتاب الحج",
+      "range": "Ahadith 1177 to 1399",
+      "url": "/muslim/chapters/15"
+    },
+    {
+      "no": "16",
+      "chapterNum": 16,
+      "title": "The Book of Marriage",
+      "titleAr": "كتاب النكاح",
+      "range": "Ahadith 1400 to 1443",
+      "url": "/muslim/chapters/16"
+    },
+    {
+      "no": "17",
+      "chapterNum": 17,
+      "title": "The Book of Suckling",
+      "titleAr": "كتاب الرضاع",
+      "range": "Ahadith 1444 to 1470",
+      "url": "/muslim/chapters/17"
+    },
+    {
+      "no": "18",
+      "chapterNum": 18,
+      "title": "The Book of Divorce",
+      "titleAr": "كتاب الطلاق",
+      "range": "Ahadith 1471 to 1491",
+      "url": "/muslim/chapters/18"
+    },
+    {
+      "no": "19",
+      "chapterNum": 19,
+      "title": "The Book of Invoking Curses",
+      "titleAr": "كتاب اللعان",
+      "range": "Ahadith 1492 to 1500",
+      "url": "/muslim/chapters/19"
+    },
+    {
+      "no": "20",
+      "chapterNum": 20,
+      "title": "The Book of Emancipating Slaves",
+      "titleAr": "كتاب العتق",
+      "range": "Ahadith 1501 to 1510",
+      "url": "/muslim/chapters/20"
+    },
+    {
+      "no": "21",
+      "chapterNum": 21,
+      "title": "The Book of Transactions",
+      "titleAr": "كتاب البيوع",
+      "range": "Ahadith 1511 to 1550",
+      "url": "/muslim/chapters/21"
+    },
+    {
+      "no": "22",
+      "chapterNum": 22,
+      "title": "The Book of Musaqah",
+      "titleAr": "كتاب المساقاة",
+      "range": "Ahadith 1551 to 1613",
+      "url": "/muslim/chapters/22"
+    },
+    {
+      "no": "23",
+      "chapterNum": 23,
+      "title": "The Book of the Rules of Inheritance",
+      "titleAr": "كتاب الفرائض",
+      "range": "Ahadith 1614 to 1619",
+      "url": "/muslim/chapters/23"
+    },
+    {
+      "no": "24",
+      "chapterNum": 24,
+      "title": "The Book of Gifts",
+      "titleAr": "كتاب الهبات",
+      "range": "Ahadith 1620 to 1626",
+      "url": "/muslim/chapters/24"
+    },
+    {
+      "no": "25",
+      "chapterNum": 25,
+      "title": "The Book of Wills",
+      "titleAr": "كتاب الوصية",
+      "range": "Ahadith 1627 to 1637",
+      "url": "/muslim/chapters/25"
+    },
+    {
+      "no": "26",
+      "chapterNum": 26,
+      "title": "The Book of Vows",
+      "titleAr": "كتاب النذر",
+      "range": "Ahadith 1638 to 1645",
+      "url": "/muslim/chapters/26"
+    },
+    {
+      "no": "27",
+      "chapterNum": 27,
+      "title": "The Book of Oaths",
+      "titleAr": "كتاب الأيمان",
+      "range": "Ahadith 1646 to 1668",
+      "url": "/muslim/chapters/27"
+    },
+    {
+      "no": "28",
+      "chapterNum": 28,
+      "title": "The Book of Oaths, Muharibin, Qasas (Retaliation), and Diyat (Blood Money)",
+      "titleAr": "كتاب القسامة والمحاربين والقصاص والديات",
+      "range": "Ahadith 1669 to 1683",
+      "url": "/muslim/chapters/28"
+    },
+    {
+      "no": "29",
+      "chapterNum": 29,
+      "title": "The Book of Legal Punishments",
+      "titleAr": "كتاب الحدود",
+      "range": "Ahadith 1684 to 1710",
+      "url": "/muslim/chapters/29"
+    },
+    {
+      "no": "30",
+      "chapterNum": 30,
+      "title": "The Book of Judicial Decisions",
+      "titleAr": "كتاب الأقضية",
+      "range": "Ahadith 1711 to 1721",
+      "url": "/muslim/chapters/30"
+    },
+    {
+      "no": "31",
+      "chapterNum": 31,
+      "title": "The Book of Lost Property",
+      "titleAr": "كتاب اللقطة",
+      "range": "Ahadith 1722 to 1729",
+      "url": "/muslim/chapters/31"
+    },
+    {
+      "no": "32",
+      "chapterNum": 32,
+      "title": "The Book of Jihad and Expeditions",
+      "titleAr": "كتاب الجهاد والسير",
+      "range": "Ahadith 1730 to 1817",
+      "url": "/muslim/chapters/32"
+    },
+    {
+      "no": "33",
+      "chapterNum": 33,
+      "title": "The Book on Government",
+      "titleAr": "كتاب الإمارة",
+      "range": "Ahadith 1818 to 1928",
+      "url": "/muslim/chapters/33"
+    },
+    {
+      "no": "34",
+      "chapterNum": 34,
+      "title": "The Book of Hunting, Slaughter, and what may be Eaten",
+      "titleAr": "كتاب الصيد والذبائح وما يؤكل من الحيوان",
+      "range": "Ahadith 1929 to 1959",
+      "url": "/muslim/chapters/34"
+    },
+    {
+      "no": "35",
+      "chapterNum": 35,
+      "title": "The Book of Sacrifices",
+      "titleAr": "كتاب الأضاحى",
+      "range": "Ahadith 1960 to 1978",
+      "url": "/muslim/chapters/35"
+    },
+    {
+      "no": "36",
+      "chapterNum": 36,
+      "title": "The Book of Drinks",
+      "titleAr": "كتاب الأشربة",
+      "range": "Ahadith 1979 to 2064",
+      "url": "/muslim/chapters/36"
+    },
+    {
+      "no": "37",
+      "chapterNum": 37,
+      "title": "The Book of Clothes and Adornment",
+      "titleAr": "كتاب اللباس والزينة",
+      "range": "Ahadith 2065 to 2130",
+      "url": "/muslim/chapters/37"
+    },
+    {
+      "no": "38",
+      "chapterNum": 38,
+      "title": "The Book of Manners and Etiquette",
+      "titleAr": "كتاب الآداب",
+      "range": "Ahadith 2131 to 2159",
+      "url": "/muslim/chapters/38"
+    },
+    {
+      "no": "39",
+      "chapterNum": 39,
+      "title": "The Book of Greetings",
+      "titleAr": "كتاب السلام",
+      "range": "Ahadith 2160 to 2245",
+      "url": "/muslim/chapters/39"
+    },
+    {
+      "no": "40",
+      "chapterNum": 40,
+      "title": "The Book Concerning the Use of Correct Words",
+      "titleAr": "كتاب الألفاظ من الأدب وغيرها",
+      "range": "Ahadith 2246 to 2254",
+      "url": "/muslim/chapters/40"
+    },
+    {
+      "no": "41",
+      "chapterNum": 41,
+      "title": "The Book of Poetry",
+      "titleAr": "كتاب الشعر",
+      "range": "Ahadith 2255 to 2260",
+      "url": "/muslim/chapters/41"
+    },
+    {
+      "no": "42",
+      "chapterNum": 42,
+      "title": "The Book of Dreams",
+      "titleAr": "كتاب الرؤيا",
+      "range": "Ahadith 2261 to 2275",
+      "url": "/muslim/chapters/42"
+    },
+    {
+      "no": "43",
+      "chapterNum": 43,
+      "title": "The Book of Virtues",
+      "titleAr": "كتاب الفضائل",
+      "range": "Ahadith 2276 to 2380",
+      "url": "/muslim/chapters/43"
+    },
+    {
+      "no": "44",
+      "chapterNum": 44,
+      "title": "The Book of the Merits of the Companions",
+      "titleAr": "كتاب فضائل الصحابة رضى الله تعالى عنهم",
+      "range": "Ahadith 2381 to 2547",
+      "url": "/muslim/chapters/44"
+    },
+    {
+      "no": "45",
+      "chapterNum": 45,
+      "title": "The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship",
+      "titleAr": "كتاب البر والصلة والآداب",
+      "range": "Ahadith 2548 to 2642",
+      "url": "/muslim/chapters/45"
+    },
+    {
+      "no": "46",
+      "chapterNum": 46,
+      "title": "The Book of Destiny",
+      "titleAr": "كتاب القدر",
+      "range": "Ahadith 2643 to 2664",
+      "url": "/muslim/chapters/46"
+    },
+    {
+      "no": "47",
+      "chapterNum": 47,
+      "title": "The Book of Knowledge",
+      "titleAr": "كتاب العلم",
+      "range": "Ahadith 2665 to 2674",
+      "url": "/muslim/chapters/47"
+    },
+    {
+      "no": "48",
+      "chapterNum": 48,
+      "title": "The Book Pertaining to the Remembrance of Allah, Supplication, Repentance and Seeking Forgiveness",
+      "titleAr": "كتاب الذكر والدعاء والتوبة والاستغفار",
+      "range": "Ahadith 2675 to 2735",
+      "url": "/muslim/chapters/48"
+    },
+    {
+      "no": "49",
+      "chapterNum": 49,
+      "title": "The Book of Heart-Melting Traditions",
+      "titleAr": "كتاب الرقاق",
+      "range": "Ahadith 2736 to 2743",
+      "url": "/muslim/chapters/49"
+    },
+    {
+      "no": "50",
+      "chapterNum": 50,
+      "title": "The Book of Repentance",
+      "titleAr": "كتاب التوبة",
+      "range": "Ahadith 2744 to 2771",
+      "url": "/muslim/chapters/50"
+    },
+    {
+      "no": "51",
+      "chapterNum": 51,
+      "title": "Characteristics of The Hypocrites And Rulings Concerning Them",
+      "titleAr": "كتاب صفات المنافقين وأحكامهم",
+      "range": "Ahadith 2772 to 2784",
+      "url": "/muslim/chapters/51"
+    },
+    {
+      "no": "52",
+      "chapterNum": 52,
+      "title": "Characteristics of the Day of Judgment, Paradise, and Hell",
+      "titleAr": "كتاب صفة القيامة والجنة والنار",
+      "range": "Ahadith 2785 to 2821",
+      "url": "/muslim/chapters/52"
+    },
+    {
+      "no": "53",
+      "chapterNum": 53,
+      "title": "The Book of Paradise, its Description, its Bounties and its Inhabitants",
+      "titleAr": "كتاب الجنة وصفة نعيمها وأهلها",
+      "range": "Ahadith 2822 to 2879",
+      "url": "/muslim/chapters/53"
+    },
+    {
+      "no": "54",
+      "chapterNum": 54,
+      "title": "The Book of Tribulations and Portents of the Last Hour",
+      "titleAr": "كتاب الفتن وأشراط الساعة",
+      "range": "Ahadith 2880 to 2955",
+      "url": "/muslim/chapters/54"
+    },
+    {
+      "no": "55",
+      "chapterNum": 55,
+      "title": "The Book of Zuhd and Softening of Hearts",
+      "titleAr": "كتاب الزهد والرقائق",
+      "range": "Ahadith 2956 to 3014",
+      "url": "/muslim/chapters/55"
+    },
+    {
+      "no": "56",
+      "chapterNum": 56,
+      "title": "The Book of Commentary on the Qur'an",
+      "titleAr": "كتاب التفسير",
+      "range": "Ahadith 3015 to 3033",
+      "url": "/muslim/chapters/56"
+    }
+  ]
+}

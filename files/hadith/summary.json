@@ -1,0 +1,521 @@
+{
+  "books": [
+    "abudawud",
+    "adab",
+    "ahmad",
+    "bukhari",
+    "bulugh",
+    "ibnmajah",
+    "malik",
+    "mishkat",
+    "muslim",
+    "nasai",
+    "nawawi40",
+    "qudsi40",
+    "riyadussalihin",
+    "shamail",
+    "targhib",
+    "tirmidhi"
+  ],
+  "perBook": [
+    {
+      "slug": "abudawud",
+      "name": "Sunan Abi Dawud",
+      "nameAr": "سنن أبي داود",
+      "expected": 5232,
+      "scraped": 5232,
+      "chapterCount": 43,
+      "emptyChapters": 0,
+      "complete": true
+    },
+    {
+      "slug": "adab",
+      "name": "Al-Adab Al-Mufrad",
+      "nameAr": "الأدب المفرد",
+      "expected": 1178,
+      "scraped": 1178,
+      "chapterCount": 50,
+      "emptyChapters": 0,
+      "complete": true
+    },
+    {
+      "slug": "ahmad",
+      "name": "Musnad Ahmad",
+      "nameAr": "مسند أحمد",
+      "expected": 853,
+      "scraped": 846,
+      "chapterCount": 7,
+      "emptyChapters": 1,
+      "complete": false
+    },
+    {
+      "slug": "bukhari",
+      "name": "Sahih Al Bukhari",
+      "nameAr": "صحيح البخاري",
+      "expected": 7368,
+      "scraped": 7168,
+      "chapterCount": 97,
+      "emptyChapters": 2,
+      "complete": false
+    },
+    {
+      "slug": "bulugh",
+      "name": "Bulugh al-Maram",
+      "nameAr": "بلوغ المرام",
+      "expected": 378,
+      "scraped": 378,
+      "chapterCount": 5,
+      "emptyChapters": 0,
+      "complete": true
+    },
+    {
+      "slug": "ibnmajah",
+      "name": "Sunan Ibn Majah",
+      "nameAr": "سنن ابن ماجه",
+      "expected": 4345,
+      "scraped": 4079,
+      "chapterCount": 38,
+      "emptyChapters": 0,
+      "complete": false
+    },
+    {
+      "slug": "malik",
+      "name": "Muwatta Imam Malik",
+      "nameAr": "موطأ الإمام مالك",
+      "expected": 1987,
+      "scraped": 0,
+      "chapterCount": 61,
+      "emptyChapters": 0,
+      "complete": false
+    },
+    {
+      "slug": "mishkat",
+      "name": "Mishkat al-Masabih",
+      "nameAr": "مشكاة المصابيح",
+      "expected": 4430,
+      "scraped": 4430,
+      "chapterCount": 24,
+      "emptyChapters": 0,
+      "complete": true
+    },
+    {
+      "slug": "muslim",
+      "name": "Sahih Muslim",
+      "nameAr": "صحيح مسلم",
+      "expected": 7368,
+      "scraped": 7368,
+      "chapterCount": 56,
+      "emptyChapters": 0,
+      "complete": true
+    },
+    {
+      "slug": "nasai",
+      "name": "Sunan an-Nasa'i",
+      "nameAr": "سنن النسائي",
+      "expected": 5685,
+      "scraped": 5685,
+      "chapterCount": 51,
+      "emptyChapters": 0,
+      "complete": true
+    },
+    {
+      "slug": "nawawi40",
+      "name": "40 Hadith Nawawi",
+      "nameAr": "الأربعون النووية",
+      "expected": 56,
+      "scraped": 56,
+      "chapterCount": 1,
+      "emptyChapters": 0,
+      "complete": true
+    },
+    {
+      "slug": "qudsi40",
+      "name": "40 Hadith Qudsi",
+      "nameAr": "الحديث القدسي",
+      "expected": 40,
+      "scraped": 0,
+      "chapterCount": 1,
+      "emptyChapters": 0,
+      "complete": false
+    },
+    {
+      "slug": "riyadussalihin",
+      "name": "Riyad as-Salihin",
+      "nameAr": "رياض الصالحين",
+      "expected": 1217,
+      "scraped": 1217,
+      "chapterCount": 19,
+      "emptyChapters": 0,
+      "complete": true
+    },
+    {
+      "slug": "shamail",
+      "name": "Ash-Shama'il Al-Muhammadiyah",
+      "nameAr": "الشمائل المحمدية",
+      "expected": 400,
+      "scraped": 400,
+      "chapterCount": 56,
+      "emptyChapters": 0,
+      "complete": true
+    },
+    {
+      "slug": "targhib",
+      "name": "Al-Targhib wal-Tarhib",
+      "nameAr": "الترغيب والترهيب",
+      "expected": 821,
+      "scraped": 858,
+      "chapterCount": 14,
+      "emptyChapters": 0,
+      "complete": true
+    },
+    {
+      "slug": "tirmidhi",
+      "name": "Jami` at-Tirmidhi",
+      "nameAr": "جامع الترمذي",
+      "expected": 3975,
+      "scraped": 3975,
+      "chapterCount": 49,
+      "emptyChapters": 1,
+      "complete": true
+    }
+  ],
+  "totalHadithScraped": 42870,
+  "scrapedAt": "2026-08-08T16:01:29.100Z",
+  "unavailable": [
+    {
+      "book": "ahmad",
+      "chapter": 3,
+      "reason": "empty upstream (hadith_container is blank)"
+    },
+    {
+      "book": "bukhari",
+      "chapter": 89,
+      "reason": "empty upstream (hadith_container is blank)"
+    },
+    {
+      "book": "bukhari",
+      "chapter": 96,
+      "reason": "empty upstream (hadith_container is blank)"
+    },
+    {
+      "book": "ibnmajah",
+      "chapter": 1,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 1,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 2,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 3,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 4,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 5,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 6,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 7,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 8,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 9,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 10,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 11,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 12,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 13,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 14,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 15,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 16,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 17,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 18,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 19,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 20,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 21,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 22,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 23,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 24,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 25,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 26,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 27,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 28,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 29,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 30,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 31,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 32,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 33,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 34,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 35,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 36,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 37,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 38,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 39,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 40,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 41,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 42,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 43,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 44,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 45,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 46,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 47,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 48,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 49,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 50,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 51,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 52,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 53,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 54,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 55,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 56,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 57,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 58,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 59,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 60,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "malik",
+      "chapter": 61,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "qudsi40",
+      "chapter": 1,
+      "reason": "HTTP 500"
+    },
+    {
+      "book": "tirmidhi",
+      "chapter": 25,
+      "reason": "empty upstream (hadith_container is blank)"
+    }
+  ]
+}

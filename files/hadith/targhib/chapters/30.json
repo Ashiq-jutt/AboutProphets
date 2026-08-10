@@ -1,0 +1,62 @@
+{
+  "bookSlug": "targhib",
+  "chapterNum": 30,
+  "title": "Al-Targhib wal-Tarhib Book of Judges , Evils of bribery in judgment",
+  "topic": "Book of Judges",
+  "topicAr": "كتاب الحدود",
+  "chapterTitles": [
+    "Al-Targhib wal-Tarhib",
+    "Chapter 30: Evils of bribery in judgment"
+  ],
+  "hadithCount": 2,
+  "hadiths": [
+    {
+      "number": 1,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 30.1",
+      "narration": "Al-Mundhiri recorded the following chapter in his book Al-Targhib wal-Tarhib:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "ترهيب الراشي والمرتشي والساعي بَينهمَا"
+        },
+        {
+          "lang": "en",
+          "text": "Warning against giving and taking bribes, and pursuing either of them."
+        }
+      ],
+      "english": "Warning against giving and taking bribes, and pursuing either of them.",
+      "arabic": "ترهيب الراشي والمرتشي والساعي بَينهمَا",
+      "grade": "",
+      "reference": "Source: al-Targhīb wal-Tarhīb 3/125"
+    },
+    {
+      "number": 2,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 30.2",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لَعَنَ اللهُ الرَّاشِيَ وَالْمُرْتَشِيَ فِي الْحُكْمِ"
+        },
+        {
+          "lang": "en",
+          "text": "Allah has cursed the one who offers a bribe and the one who accepts a bribe to receive a favorable judgment."
+        },
+        {
+          "lang": "ar",
+          "text": "لَعَنَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الرَّاشِي وَالْمُرْتَشِ"
+        },
+        {
+          "lang": "en",
+          "text": "The Messenger of Allah, peace and blessings be upon him, cursed the one who offers bribes and the one who takes bribes."
+        }
+      ],
+      "english": "Allah has cursed the one who offers a bribe and the one who accepts a bribe to receive a favorable judgment. The Messenger of Allah, peace and blessings be upon him, cursed the one who offers bribes and the one who takes bribes.",
+      "arabic": "لَعَنَ اللهُ الرَّاشِيَ وَالْمُرْتَشِيَ فِي الْحُكْمِ لَعَنَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الرَّاشِي وَالْمُرْتَشِ",
+      "grade": "Grade: Sahih li ghayrihi",
+      "reference": "Source: Musnad Aḥmad 9031"
+    }
+  ]
+}

@@ -1,0 +1,614 @@
+{
+  "bookSlug": "targhib",
+  "chapterNum": 40,
+  "title": "Al-Targhib wal-Tarhib Book of Manners, Good character, morals, and manners",
+  "topic": "Book of Manners",
+  "topicAr": "كتاب الأدب",
+  "chapterTitles": [
+    "Al-Targhib wal-Tarhib",
+    "Chapter 40: Good character, morals, and manners"
+  ],
+  "hadithCount": 24,
+  "hadiths": [
+    {
+      "number": 1,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.1",
+      "narration": "Al-Mundhiri recorded the following chapter in his book Al-Targhib wal-Tarhib:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "الترغيب في الخلق الحسن وفضله والترهيب من الخلق السيئ وذمه"
+        },
+        {
+          "lang": "en",
+          "text": "Inspiration to good character and its virtues, and discouragement of bad character and its vices."
+        }
+      ],
+      "english": "Inspiration to good character and its virtues, and discouragement of bad character and its vices.",
+      "arabic": "الترغيب في الخلق الحسن وفضله والترهيب من الخلق السيئ وذمه",
+      "grade": "",
+      "reference": "Source: al-Targhīb wal-Tarhīb 3/402"
+    },
+    {
+      "number": 2,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.2",
+      "narration": "Al-Nawwas ibn Sam’an reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "الْبِرُّ حُسْنُ الْخُلُقِ وَالإِثْمُ مَا حَاكَ فِي صَدْرِكَ وَكَرِهْتَ أَنْ يَطَّلِعَ عَلَيْهِ النَّاسُ &rlm;&rlm;"
+        },
+        {
+          "lang": "en",
+          "text": "Righteousness is good character, and sin is what waivers in your heart and you hate for people to find out about it."
+        }
+      ],
+      "english": "Righteousness is good character, and sin is what waivers in your heart and you hate for people to find out about it.",
+      "arabic": "الْبِرُّ حُسْنُ الْخُلُقِ وَالإِثْمُ مَا حَاكَ فِي صَدْرِكَ وَكَرِهْتَ أَنْ يَطَّلِعَ عَلَيْهِ النَّاسُ &rlm;&rlm;",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Muslim 2553"
+    },
+    {
+      "number": 3,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.3",
+      "narration": "Abdullah ibn Amr reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ مِنْ خِيَارِكُمْ أَحْسَنَكُمْ أَخْلَاقًا"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, among the best of you are those with the best character."
+        }
+      ],
+      "english": "Verily, among the best of you are those with the best character.",
+      "arabic": "إِنَّ مِنْ خِيَارِكُمْ أَحْسَنَكُمْ أَخْلَاقًا",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 3366"
+    },
+    {
+      "number": 4,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.4",
+      "narration": "Abu Darda reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "مَا شَيْءٌ أَثْقَلُ فِي مِيزَانِ الْمُؤْمِنِ يَوْمَ الْقِيَامَةِ مِنْ خُلُقٍ حَسَنٍ وَإِنَّ اللَّهَ لَيُبْغِضُ الْفَاحِشَ الْبَذِيءَ"
+        },
+        {
+          "lang": "en",
+          "text": "Nothing is heavier upon the scale of the believer on the Day of Resurrection than good character. Verily, Allah hates the vulgar, obscene person."
+        }
+      ],
+      "english": "Nothing is heavier upon the scale of the believer on the Day of Resurrection than good character. Verily, Allah hates the vulgar, obscene person.",
+      "arabic": "مَا شَيْءٌ أَثْقَلُ فِي مِيزَانِ الْمُؤْمِنِ يَوْمَ الْقِيَامَةِ مِنْ خُلُقٍ حَسَنٍ وَإِنَّ اللَّهَ لَيُبْغِضُ الْفَاحِشَ الْبَذِيءَ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 2002"
+    },
+    {
+      "number": 5,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.5",
+      "narration": "Aisha reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ الْمُؤْمِنَ لَيُدْرِكُ بِحُسْنِ خُلُقِهِ دَرَجَةَ الصَّائِمِ الْقَائِمِ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, the believer may reach by his good character the rank of one who regularly fasts and stands for prayer at night."
+        }
+      ],
+      "english": "Verily, the believer may reach by his good character the rank of one who regularly fasts and stands for prayer at night.",
+      "arabic": "إِنَّ الْمُؤْمِنَ لَيُدْرِكُ بِحُسْنِ خُلُقِهِ دَرَجَةَ الصَّائِمِ الْقَائِمِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan Abī Dāwūd 4798"
+    },
+    {
+      "number": 6,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.6",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, was asked, “What admits most people into Paradise?” The Prophet said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "تَقْوَى اللَّهِ وَحُسْنُ الْخُلُقِ"
+        },
+        {
+          "lang": "en",
+          "text": "Fear of Allah and good character."
+        },
+        {
+          "lang": "en",
+          "text": "It was asked, “What condemns most people to Hellfire?” The Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "الْفَمُ وَالْفَرْجُ"
+        },
+        {
+          "lang": "en",
+          "text": "The mouth and the genitals."
+        }
+      ],
+      "english": "Fear of Allah and good character. It was asked, “What condemns most people to Hellfire?” The Prophet said: The mouth and the genitals.",
+      "arabic": "تَقْوَى اللَّهِ وَحُسْنُ الْخُلُقِ الْفَمُ وَالْفَرْجُ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 2004"
+    },
+    {
+      "number": 7,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.7",
+      "narration": "Abu Umamah reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ الرَّجُلَ لَيُدْرِكُ بِحُسْنِ خُلُقِهِ دَرَجَةَ الْقَائِمِ بِاللَّيْلِ الظَّامِئِ بِالْهَوَاجِرِ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, a man may reach by his good character the rank of one who stands for prayer at night, thirsty from fasting in the heat of day."
+        }
+      ],
+      "english": "Verily, a man may reach by his good character the rank of one who stands for prayer at night, thirsty from fasting in the heat of day.",
+      "arabic": "إِنَّ الرَّجُلَ لَيُدْرِكُ بِحُسْنِ خُلُقِهِ دَرَجَةَ الْقَائِمِ بِاللَّيْلِ الظَّامِئِ بِالْهَوَاجِرِ",
+      "grade": "Grade: Hasan",
+      "reference": "Source: al-Mu’jam al-Kabīr 7709"
+    },
+    {
+      "number": 8,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.8",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ اللَّهَ لِيُبَلِّغُ الْعَبْدَ بِحُسْنِ الْخُلُقِ دَرَجَةَ الصَّوْمِ وَالصَّلَاةِ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, Allah lets a servant achieve by his good character the rank of one who regularly fasts and prays."
+        }
+      ],
+      "english": "Verily, Allah lets a servant achieve by his good character the rank of one who regularly fasts and prays.",
+      "arabic": "إِنَّ اللَّهَ لِيُبَلِّغُ الْعَبْدَ بِحُسْنِ الْخُلُقِ دَرَجَةَ الصَّوْمِ وَالصَّلَاةِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: al-Mu’jam al-Awsaṭ 3982"
+    },
+    {
+      "number": 9,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.9",
+      "narration": "Abdullah ibn Amr reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ الْمُسْلِمَ الْمُسَدِّدَ لَيُدْرِكُ دَرَجَةَ الصَّوَّامِ الْقَوَّامِ بِآيَاتِ اللَّهِ بِحُسْنِ خُلُقِهِ وَكَرَمِ ضَرِيبَتِهِ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, the Muslim is directed in the right manner. He will rise to the level of one who regularly fasts and stands for prayer with the verses of Allah, due to his good character and his generous nature."
+        }
+      ],
+      "english": "Verily, the Muslim is directed in the right manner. He will rise to the level of one who regularly fasts and stands for prayer with the verses of Allah, due to his good character and his generous nature.",
+      "arabic": "إِنَّ الْمُسْلِمَ الْمُسَدِّدَ لَيُدْرِكُ دَرَجَةَ الصَّوَّامِ الْقَوَّامِ بِآيَاتِ اللَّهِ بِحُسْنِ خُلُقِهِ وَكَرَمِ ضَرِيبَتِهِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Musnad Aḥmad 6610"
+    },
+    {
+      "number": 10,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.10",
+      "narration": "Abu Umamah reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "أَنَا زَعِيمٌ بِبَيْتٍ فِي رَبَضِ الْجَنَّةِ لِمَنْ تَرَكَ الْمِرَاءَ وَإِنْ كَانَ مُحِقًّا وَبِبَيْتٍ فِي وَسَطِ الْجَنَّةِ لِمَنْ تَرَكَ الْكَذِبَ وَإِنْ كَانَ مَازِحًا وَبِبَيْتٍ فِي أَعْلَى الْجَنَّةِ لِمَنْ حَسَّنَ خُلُقَهُ"
+        },
+        {
+          "lang": "en",
+          "text": "I guarantee a house on the outskirts of Paradise for one who leaves arguments even if he is right, and a house in the middle of Paradise for one who abandons lies even when joking, and a house in the highest part of Paradise for one who makes his character excellent."
+        }
+      ],
+      "english": "I guarantee a house on the outskirts of Paradise for one who leaves arguments even if he is right, and a house in the middle of Paradise for one who abandons lies even when joking, and a house in the highest part of Paradise for one who makes his character excellent.",
+      "arabic": "أَنَا زَعِيمٌ بِبَيْتٍ فِي رَبَضِ الْجَنَّةِ لِمَنْ تَرَكَ الْمِرَاءَ وَإِنْ كَانَ مُحِقًّا وَبِبَيْتٍ فِي وَسَطِ الْجَنَّةِ لِمَنْ تَرَكَ الْكَذِبَ وَإِنْ كَانَ مَازِحًا وَبِبَيْتٍ فِي أَعْلَى الْجَنَّةِ لِمَنْ حَسَّنَ خُلُقَهُ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan Abī Dāwūd 4800"
+    },
+    {
+      "number": 11,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.11",
+      "narration": "Jabir ibn Abdullah reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ مِنْ أَحَبِّكُمْ إِلَيَّ وَأَقْرَبِكُمْ مِنِّي مَجْلِسًا يَوْمَ الْقِيَامَةِ أَحَاسِنَكُمْ أَخْلَاقًا وَإِنَّ أَبْغَضَكُمْ إِلَيَّ وَأَبْعَدَكُمْ مِنِّي مَجْلِسًا يَوْمَ الْقِيَامَةِ الثَّرْثَارُونَ وَالْمُتَشَدِّقُونَ وَالْمُتَفَيْهِقُونَ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, the most beloved and nearest to my gathering on the Day of Resurrection are those of you with the best character. Verily, the most reprehensible of you to me and the furthest from my gathering on the Day of Resurrection will be the pompous, the extravagant, and the pretentious."
+        },
+        {
+          "lang": "en",
+          "text": "They said, “O Messenger of Allah, we know the pompous and the extravagant, but who are the pretentious?” The Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "الْمُتَكَبِّرُونَ"
+        },
+        {
+          "lang": "en",
+          "text": "The arrogant."
+        }
+      ],
+      "english": "Verily, the most beloved and nearest to my gathering on the Day of Resurrection are those of you with the best character. Verily, the most reprehensible of you to me and the furthest from my gathering on the Day of Resurrection will be the pompous, the extravagant, and the pretentious. They said, “O Messenger of Allah, we know the pompous and the extravagant, but who are the pretentious?” The Prophet said: The arrogant.",
+      "arabic": "إِنَّ مِنْ أَحَبِّكُمْ إِلَيَّ وَأَقْرَبِكُمْ مِنِّي مَجْلِسًا يَوْمَ الْقِيَامَةِ أَحَاسِنَكُمْ أَخْلَاقًا وَإِنَّ أَبْغَضَكُمْ إِلَيَّ وَأَبْعَدَكُمْ مِنِّي مَجْلِسًا يَوْمَ الْقِيَامَةِ الثَّرْثَارُونَ وَالْمُتَشَدِّقُونَ وَالْمُتَفَيْهِقُونَ الْمُتَكَبِّرُونَ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 2018"
+    },
+    {
+      "number": 12,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.12",
+      "narration": "Abdullah ibn Amr reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "أَلَا أُخْبِرُكُمْ بِأَحَبِّكُمْ إِلَيَّ وَأَقْرَبِكُمْ مِنِّي مَجْلِسًا يَوْمَ الْقِيَامَةِ"
+        },
+        {
+          "lang": "en",
+          "text": "Shall I tell you about the most beloved to me and the closest to my assembly on the Day of Resurrection?"
+        },
+        {
+          "lang": "en",
+          "text": "They were silent, so the Prophet repeated himself two or three times. They said, “Yes, O Messenger of Allah.” The Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "أَحْسَنُكُمْ خُلُقًا"
+        },
+        {
+          "lang": "en",
+          "text": "Those with the best character."
+        }
+      ],
+      "english": "Shall I tell you about the most beloved to me and the closest to my assembly on the Day of Resurrection? They were silent, so the Prophet repeated himself two or three times. They said, “Yes, O Messenger of Allah.” The Prophet said: Those with the best character.",
+      "arabic": "أَلَا أُخْبِرُكُمْ بِأَحَبِّكُمْ إِلَيَّ وَأَقْرَبِكُمْ مِنِّي مَجْلِسًا يَوْمَ الْقِيَامَةِ أَحْسَنُكُمْ خُلُقًا",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Musnad Aḥmad 6696"
+    },
+    {
+      "number": 13,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.13",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "أَلا أُخْبِرُكُمْ بِخِيَارِكُمْ"
+        },
+        {
+          "lang": "en",
+          "text": "Shall I not tell you about the best of you?"
+        },
+        {
+          "lang": "en",
+          "text": "They said, “Of course, O Messenger of Allah.” The Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "أَطْوَلُكُمْ أَعْمَارًا وَأَحْسَنُكُمْ أَخْلاقًا"
+        },
+        {
+          "lang": "en",
+          "text": "Those of you with the longest lives and the best character."
+        }
+      ],
+      "english": "Shall I not tell you about the best of you? They said, “Of course, O Messenger of Allah.” The Prophet said: Those of you with the longest lives and the best character.",
+      "arabic": "أَلا أُخْبِرُكُمْ بِخِيَارِكُمْ أَطْوَلُكُمْ أَعْمَارًا وَأَحْسَنُكُمْ أَخْلاقًا",
+      "grade": "Grade: Sahih li ghayrihi",
+      "reference": "Source: Ṣaḥīḥ Ibn Ḥibbān 489"
+    },
+    {
+      "number": 14,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.14",
+      "narration": "Usamah ibn Sharik reported: I saw bedouins ask the Prophet, saying, “O Messenger of Allah, what is the best thing a servant may be given?” The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "خُلُقٌ حَسَنٌ"
+        },
+        {
+          "lang": "en",
+          "text": "Good character."
+        }
+      ],
+      "english": "Good character.",
+      "arabic": "خُلُقٌ حَسَنٌ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan Ibn Mājah 3436"
+    },
+    {
+      "number": 15,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.15",
+      "narration": "Jabir ibn Samurah reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ الْفُحْشَ وَالتَّفَحُّشَ لَيْسَا مِنْ الْإِسْلَامِ وَإِنَّ أَحْسَنَ النَّاسِ إِسْلَامًا أَحْسَنُهُمْ خُلُقًا"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, obscenity and vulgarity are not part of Islam. Verily, the best people in Islam are those with the best character."
+        }
+      ],
+      "english": "Verily, obscenity and vulgarity are not part of Islam. Verily, the best people in Islam are those with the best character.",
+      "arabic": "إِنَّ الْفُحْشَ وَالتَّفَحُّشَ لَيْسَا مِنْ الْإِسْلَامِ وَإِنَّ أَحْسَنَ النَّاسِ إِسْلَامًا أَحْسَنُهُمْ خُلُقًا",
+      "grade": "Grade: Sahih li ghayrihi",
+      "reference": "Source: Musnad Aḥmad 20320"
+    },
+    {
+      "number": 16,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.16",
+      "narration": "Mu’adh ibn Jabal reported: He said, “O Prophet of Allah, instruct me.” The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "اعْبُدِ اللَّهَ لا تُشْرِكْ بِهِ شَيْئًا"
+        },
+        {
+          "lang": "en",
+          "text": "Worship Allah and associate nothing with him."
+        },
+        {
+          "lang": "en",
+          "text": "Mu’adh said, “O Prophet of Allah, tell me more.” The Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "إِذَا أَسَأْتَ فَأَحْسِنْ"
+        },
+        {
+          "lang": "en",
+          "text": "If you do a bad deed, follow it with a good deed."
+        },
+        {
+          "lang": "en",
+          "text": "Mu’adh said, “O Messenger of Allah, tell me more.” The Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "اسْتَقِمْ وَلْيَحْسُنْ خُلُقُكَ"
+        },
+        {
+          "lang": "en",
+          "text": "Have integrity and make your character excellent."
+        }
+      ],
+      "english": "Worship Allah and associate nothing with him. Mu’adh said, “O Prophet of Allah, tell me more.” The Prophet said: If you do a bad deed, follow it with a good deed. Mu’adh said, “O Messenger of Allah, tell me more.” The Prophet said: Have integrity and make your character excellent.",
+      "arabic": "اعْبُدِ اللَّهَ لا تُشْرِكْ بِهِ شَيْئًا إِذَا أَسَأْتَ فَأَحْسِنْ اسْتَقِمْ وَلْيَحْسُنْ خُلُقُكَ",
+      "grade": "Grade: Hasan",
+      "reference": "Source: Ṣaḥīḥ Ibn Ḥibbān 529"
+    },
+    {
+      "number": 17,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.17",
+      "narration": "Abu Dharr reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "اتَّقِ اللَّهِ حَيْثُمَا كُنْتَ وَأَتْبِعْ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ"
+        },
+        {
+          "lang": "en",
+          "text": "Fear Allah wherever you are, follow a bad deed with a good deed and it will erase it, and behave with good character towards people."
+        }
+      ],
+      "english": "Fear Allah wherever you are, follow a bad deed with a good deed and it will erase it, and behave with good character towards people.",
+      "arabic": "اتَّقِ اللَّهِ حَيْثُمَا كُنْتَ وَأَتْبِعْ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 1987"
+    },
+    {
+      "number": 18,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.18",
+      "narration": "‘Umayr ibn Qatadah reported: A man said, “O Messenger of Allah, which prayer is best?” The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "طُولُ الْقُنُوتِ"
+        },
+        {
+          "lang": "en",
+          "text": "One finished with a long supplication."
+        },
+        {
+          "lang": "en",
+          "text": "The man said, “Which charity is best?” The Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "جُهْدُ الْمُقِلِّ"
+        },
+        {
+          "lang": "en",
+          "text": "Great effort with little means."
+        },
+        {
+          "lang": "en",
+          "text": "The man said, “Which believers are most complete?” The Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "أَحْسَنُهُمْ خُلُقًا"
+        },
+        {
+          "lang": "en",
+          "text": "Those with the best character."
+        }
+      ],
+      "english": "One finished with a long supplication. The man said, “Which charity is best?” The Prophet said: Great effort with little means. The man said, “Which believers are most complete?” The Prophet said: Those with the best character.",
+      "arabic": "طُولُ الْقُنُوتِ جُهْدُ الْمُقِلِّ أَحْسَنُهُمْ خُلُقًا",
+      "grade": "Grade: Sahih li ghayrihi",
+      "reference": "Source: al-Mu’jam al-Kabīr 13589"
+    },
+    {
+      "number": 19,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.19",
+      "narration": "Aisha reported: The Messenger of Allah, peace and blessings be upon him, would say:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "اللَّهُمَّ أَحْسَنْتَ خَلْقِي فَأَحْسِنْ خُلُقِي"
+        },
+        {
+          "lang": "en",
+          "text": "O Allah, as you have made my form excellent, make my character excellent."
+        }
+      ],
+      "english": "O Allah, as you have made my form excellent, make my character excellent.",
+      "arabic": "اللَّهُمَّ أَحْسَنْتَ خَلْقِي فَأَحْسِنْ خُلُقِي",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Musnad Aḥmad 23871"
+    },
+    {
+      "number": 20,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.20",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ أَحَبَّكُمْ إِلَيَّ أَحْسَنُكُمْ أَخْلَاقًا الْمُوَطَّئُونَ أَكْنَافًا الَّذِينَ يَأْلَفُونَ وَيُؤْلَفُونَ وَأَبْغَضَكُمْ إِلَى اللَّهِ الْمَشَّاءُونَ بِالنَّمِيمَةِ الْمُفَرِّقُونَ بَيْنَ الْأَحِبَّةِ الْمُلْتَمِسُونَ لِلْبُرَآءِ الْعَنَتَ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, the most beloved to me are those of you with the best character, soft in nature, friendly and befriended. The most hateful of you to Allah are those who spread talebearing and gossip, who cause discord between loved ones, seeking misery for the innocent."
+        },
+        {
+          "lang": "en",
+          "text": "In another narration, the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "الْمُلْتَمِسُونَ لِلْبُرَآءِ الْعَنَتَ الْعَيْبَ"
+        },
+        {
+          "lang": "en",
+          "text": "Seeking misery and finding faults with the innocent."
+        }
+      ],
+      "english": "Verily, the most beloved to me are those of you with the best character, soft in nature, friendly and befriended. The most hateful of you to Allah are those who spread talebearing and gossip, who cause discord between loved ones, seeking misery for the innocent. In another narration, the Prophet said: Seeking misery and finding faults with the innocent.",
+      "arabic": "إِنَّ أَحَبَّكُمْ إِلَيَّ أَحْسَنُكُمْ أَخْلَاقًا الْمُوَطَّئُونَ أَكْنَافًا الَّذِينَ يَأْلَفُونَ وَيُؤْلَفُونَ وَأَبْغَضَكُمْ إِلَى اللَّهِ الْمَشَّاءُونَ بِالنَّمِيمَةِ الْمُفَرِّقُونَ بَيْنَ الْأَحِبَّةِ الْمُلْتَمِسُونَ لِلْبُرَآءِ الْعَنَتَ الْمُلْتَمِسُونَ لِلْبُرَآءِ الْعَنَتَ الْعَيْبَ",
+      "grade": "Grade: Hasan li ghayrihi",
+      "reference": "Source: al-Mu’jam al-Awsaṭ 7693"
+    },
+    {
+      "number": 21,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.21",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "أَكْمَلُ الْمُؤْمِنِينَ إِيمَانًا أَحْسَنُهُمْ خُلُقًا وَخِيَارُكُمْ خِيَارُكُمْ لِنِسَائِهِمْ خُلُقًا"
+        },
+        {
+          "lang": "en",
+          "text": "The most complete of believers in faith are those with the best character, and the best of you are the best in behavior to their women."
+        },
+        {
+          "lang": "en",
+          "text": "In another narration, the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "خَيْرُكُمْ إِسْلَامًا أَحَاسِنُكُمْ أَخْلَاقًا إِذَا فَقُهُوا"
+        },
+        {
+          "lang": "en",
+          "text": "The best of you in Islam are those with the best character, if they have religious understanding."
+        }
+      ],
+      "english": "The most complete of believers in faith are those with the best character, and the best of you are the best in behavior to their women. In another narration, the Prophet said: The best of you in Islam are those with the best character, if they have religious understanding.",
+      "arabic": "أَكْمَلُ الْمُؤْمِنِينَ إِيمَانًا أَحْسَنُهُمْ خُلُقًا وَخِيَارُكُمْ خِيَارُكُمْ لِنِسَائِهِمْ خُلُقًا خَيْرُكُمْ إِسْلَامًا أَحَاسِنُكُمْ أَخْلَاقًا إِذَا فَقُهُوا",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 1162"
+    },
+    {
+      "number": 22,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.22",
+      "narration": "Aisha reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ مِنْ أَكْمَلِ الْمُؤْمِنِينَ إِيمَانًا أَحْسَنُهُمْ خُلُقًا وَأَلْطَفُهُمْ بِأَهْلِهِ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, the most complete of believers in faith are those with the best character and who are most kind to their families."
+        }
+      ],
+      "english": "Verily, the most complete of believers in faith are those with the best character and who are most kind to their families.",
+      "arabic": "إِنَّ مِنْ أَكْمَلِ الْمُؤْمِنِينَ إِيمَانًا أَحْسَنُهُمْ خُلُقًا وَأَلْطَفُهُمْ بِأَهْلِهِ",
+      "grade": "Grade: Sahih li ghayrihi",
+      "reference": "Source: Sunan al-Tirmidhī 2612"
+    },
+    {
+      "number": 23,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.23",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّكُمْ لا تَسَعُونَ النَّاسَ بِأَمْوَالِكُمْ وَلَكِنْ يَسَعُهُمْ مِنْكُمْ بَسْطُ الْوَجْهِ وَحُسْنُ الْخُلُقِ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, you do not enrich the people with your wealth, but rather you enrich them with your cheerful faces and good character."
+        }
+      ],
+      "english": "Verily, you do not enrich the people with your wealth, but rather you enrich them with your cheerful faces and good character.",
+      "arabic": "إِنَّكُمْ لا تَسَعُونَ النَّاسَ بِأَمْوَالِكُمْ وَلَكِنْ يَسَعُهُمْ مِنْكُمْ بَسْطُ الْوَجْهِ وَحُسْنُ الْخُلُقِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Shu’ab al-Imān 7567"
+    },
+    {
+      "number": 24,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 40.24",
+      "narration": "Abu Tha’labah reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ أَحَبَّكُمْ إِلَيَّ وَأَقْرَبَكُمْ مِنِّي فِي الآخِرَةِ أَحَاسِنُكُمْ أَخْلاقًا وَإِنَّ أَبْغَضَكُمْ إِلَيَّ وَأَبْعَدَكُمْ مِنِّي فِي الآخِرَةِ أَسْوَؤُكُمْ أَخْلاقًا الْمُتَشَدِّقُونَ الْمُتَفَيْهِقُونَ الثَّرْثَارُونَ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, the most beloved of you and closest to me in the Hereafter are those with the best character. Verily, the most hate of you and furthest from me in the Hereafter are those with the worst character: the boastful, the pompous, and the verbose."
+        }
+      ],
+      "english": "Verily, the most beloved of you and closest to me in the Hereafter are those with the best character. Verily, the most hate of you and furthest from me in the Hereafter are those with the worst character: the boastful, the pompous, and the verbose.",
+      "arabic": "إِنَّ أَحَبَّكُمْ إِلَيَّ وَأَقْرَبَكُمْ مِنِّي فِي الآخِرَةِ أَحَاسِنُكُمْ أَخْلاقًا وَإِنَّ أَبْغَضَكُمْ إِلَيَّ وَأَبْعَدَكُمْ مِنِّي فِي الآخِرَةِ أَسْوَؤُكُمْ أَخْلاقًا الْمُتَشَدِّقُونَ الْمُتَفَيْهِقُونَ الثَّرْثَارُونَ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Ibn Ḥibbān 5673"
+    }
+  ]
+}

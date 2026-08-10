@@ -1,0 +1,94 @@
+{
+  "bookSlug": "targhib",
+  "chapterNum": 57,
+  "title": "Al-Targhib wal-Tarhib Book of Manners, Carrying two-faces and hypocrisy",
+  "topic": "Book of Manners",
+  "topicAr": "كتاب الأدب",
+  "chapterTitles": [
+    "Al-Targhib wal-Tarhib",
+    "Chapter 57: Carrying two-faces and hypocrisy"
+  ],
+  "hadithCount": 4,
+  "hadiths": [
+    {
+      "number": 1,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 57.1",
+      "narration": "Al-Mundhiri recorded the following chapter in his book Al-Targhib wal-Tarhib:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "ترهيب ذي الوجهين وذي اللسانين"
+        },
+        {
+          "lang": "en",
+          "text": "Discouragement to carry two-faces and to speak with a forked-tongue."
+        }
+      ],
+      "english": "Discouragement to carry two-faces and to speak with a forked-tongue.",
+      "arabic": "ترهيب ذي الوجهين وذي اللسانين",
+      "grade": "",
+      "reference": "Source: al-Targhīb wal-Tarhīb 3/602"
+    },
+    {
+      "number": 2,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 57.2",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "&rlm;&rlm;إِنَّ مِنْ شَرِّ النَّاسِ ذَا الْوَجْهَيْنِ الَّذِي يَأْتِي هَؤُلاَءِ بِوَجْهٍ وَهَؤُلاَءِ بِوَجْهٍ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, among the worst of people is one with two faces, he who comes with one face to these and another to those."
+        }
+      ],
+      "english": "Verily, among the worst of people is one with two faces, he who comes with one face to these and another to those.",
+      "arabic": "&rlm;&rlm;إِنَّ مِنْ شَرِّ النَّاسِ ذَا الْوَجْهَيْنِ الَّذِي يَأْتِي هَؤُلاَءِ بِوَجْهٍ وَهَؤُلاَءِ بِوَجْهٍ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 6757"
+    },
+    {
+      "number": 3,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 57.3",
+      "narration": "Muhammad ibn Zayd reported: Some people said to Ibn Umar, may Allah be pleased with him, “When we had an audience with a ruler, we would speak to them differently than what we said after we left them.” Ibn Umar said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "كُنَّا نَعُدُّهَا نِفَاقًا"
+        },
+        {
+          "lang": "en",
+          "text": "We used to consider that hypocrisy."
+        }
+      ],
+      "english": "We used to consider that hypocrisy.",
+      "arabic": "كُنَّا نَعُدُّهَا نِفَاقًا",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 6756"
+    },
+    {
+      "number": 4,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 57.4",
+      "narration": "‘Ammar reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "مَنْ كَانَ لَهُ وَجْهَانِ فِي الدُّنْيَا كَانَ لَهُ يَوْمَ الْقِيَامَةِ لِسَانَانِ مِنْ نَارٍ"
+        },
+        {
+          "lang": "en",
+          "text": "Whoever carries two faces in the world, he will have two tongues of fire on the Day of Resurrection."
+        }
+      ],
+      "english": "Whoever carries two faces in the world, he will have two tongues of fire on the Day of Resurrection.",
+      "arabic": "مَنْ كَانَ لَهُ وَجْهَانِ فِي الدُّنْيَا كَانَ لَهُ يَوْمَ الْقِيَامَةِ لِسَانَانِ مِنْ نَارٍ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan Abī Dāwūd 4873"
+    }
+  ]
+}

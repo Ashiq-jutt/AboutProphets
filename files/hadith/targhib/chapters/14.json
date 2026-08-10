@@ -1,0 +1,146 @@
+{
+  "bookSlug": "targhib",
+  "chapterNum": 14,
+  "title": "Al-Targhib wal-Tarhib Book of Prayer, Witr prayer",
+  "topic": "Book of Prayer",
+  "topicAr": "كتاب الصلاة",
+  "chapterTitles": [
+    "Al-Targhib wal-Tarhib",
+    "Chapter 14: Witr prayer"
+  ],
+  "hadithCount": 6,
+  "hadiths": [
+    {
+      "number": 1,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 14.1",
+      "narration": "Al-Mundhiri records in his book al-Targhib wal-Tarhib:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "الترغيب في صلاة الوتر"
+        },
+        {
+          "lang": "en",
+          "text": "Encouragement to perform the Witr prayer."
+        }
+      ],
+      "english": "Encouragement to perform the Witr prayer.",
+      "arabic": "الترغيب في صلاة الوتر",
+      "grade": "",
+      "reference": "Source: al-Targhīb wal-Tarhīb 1/229"
+    },
+    {
+      "number": 2,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 14.2",
+      "narration": "Ali ibn Abi Talib reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ اللَّهَ وِتْرٌ يُحِبُّ الْوِتْرَ فَأَوْتِرُوا يَا أَهْلَ الْقُرْآنِ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, Allah is numerically odd and He loves what is odd. Perform the Witr prayer, O people of the Quran!"
+        },
+        {
+          "lang": "en",
+          "text": "Ali said:"
+        },
+        {
+          "lang": "ar",
+          "text": "الْوِتْرُ لَيْسَ بِحَتْمٍ كَصَلَاتِكُمْ الْمَكْتُوبَةِ وَلَكِنْ سَنَّ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ"
+        },
+        {
+          "lang": "en",
+          "text": "The Witr prayer is not required like your prescribed prayers, but it is the Sunnah of the Messenger of Allah, peace and blessings be upon him."
+        }
+      ],
+      "english": "Verily, Allah is numerically odd and He loves what is odd. Perform the Witr prayer, O people of the Quran! Ali said: The Witr prayer is not required like your prescribed prayers, but it is the Sunnah of the Messenger of Allah, peace and blessings be upon him.",
+      "arabic": "إِنَّ اللَّهَ وِتْرٌ يُحِبُّ الْوِتْرَ فَأَوْتِرُوا يَا أَهْلَ الْقُرْآنِ الْوِتْرُ لَيْسَ بِحَتْمٍ كَصَلَاتِكُمْ الْمَكْتُوبَةِ وَلَكِنْ سَنَّ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 453"
+    },
+    {
+      "number": 3,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 14.3",
+      "narration": "Jabir reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "مَنْ خَافَ أَنْ لَا يَقُومَ مِنْ آخِرِ اللَّيْلِ فَلْيُوتِرْ أَوَّلَهُ وَمَنْ طَمِعَ أَنْ يَقُومَ آخِرَهُ فَلْيُوتِرْ آخِرَ اللَّيْلِ فَإِنَّ صَلَاةَ آخِرِ اللَّيْلِ مَشْهُودَةٌ وَذَلِكَ أَفْضَلُ"
+        },
+        {
+          "lang": "en",
+          "text": "Whoever fears he cannot stand for prayer at the end of the night, let him perform Witr prayer in its beginning. Whoever hopes to stand for prayer at the end of the night, let him perform Witr prayer at its ending. Verily, prayer at the end of the night is witnessed, and that is better."
+        }
+      ],
+      "english": "Whoever fears he cannot stand for prayer at the end of the night, let him perform Witr prayer in its beginning. Whoever hopes to stand for prayer at the end of the night, let him perform Witr prayer at its ending. Verily, prayer at the end of the night is witnessed, and that is better.",
+      "arabic": "مَنْ خَافَ أَنْ لَا يَقُومَ مِنْ آخِرِ اللَّيْلِ فَلْيُوتِرْ أَوَّلَهُ وَمَنْ طَمِعَ أَنْ يَقُومَ آخِرَهُ فَلْيُوتِرْ آخِرَ اللَّيْلِ فَإِنَّ صَلَاةَ آخِرِ اللَّيْلِ مَشْهُودَةٌ وَذَلِكَ أَفْضَلُ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Muslim 755"
+    },
+    {
+      "number": 4,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 14.4",
+      "narration": "Abu Huraira reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ اللهَ وِتْرٌ يُحِبُّ الْوِتْرَ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, Allah is numerically odd and He loves what is odd in number."
+        }
+      ],
+      "english": "Verily, Allah is numerically odd and He loves what is odd in number.",
+      "arabic": "إِنَّ اللهَ وِتْرٌ يُحِبُّ الْوِتْرَ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Muslim 2677"
+    },
+    {
+      "number": 5,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 14.5",
+      "narration": "Abu Basrah reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ اللهَ عَزَّ وَجَلَّ زَادَكُمْ صَلَاةً فَصَلُّوهَا فِيمَا بَيْنَ صَلَاةِ الْعِشَاءِ إِلَى صَلَاةِ الصُّبْحِ الْوَتْرُ الْوَتْرُ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, Allah Almighty has added one to your prayers, so perform it between the evening and dawn prayers: the Witr prayer, the Witr prayer."
+        }
+      ],
+      "english": "Verily, Allah Almighty has added one to your prayers, so perform it between the evening and dawn prayers: the Witr prayer, the Witr prayer.",
+      "arabic": "إِنَّ اللهَ عَزَّ وَجَلَّ زَادَكُمْ صَلَاةً فَصَلُّوهَا فِيمَا بَيْنَ صَلَاةِ الْعِشَاءِ إِلَى صَلَاةِ الصُّبْحِ الْوَتْرُ الْوَتْرُ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Musnad Aḥmad 27229"
+    },
+    {
+      "number": 6,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 14.6",
+      "narration": "Abu Ayyub reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "الْوِتْرُ حَقٌّ عَلَى كُلِّ مُسْلِمٍ فَمَنْ أَحَبَّ أَنْ يُوتِرَ بِخَمْسٍ فَلْيَفْعَلْ وَمَنْ أَحَبَّ أَنْ يُوتِرَ بِثَلَاثٍ فَلْيَفْعَلْ وَمَنْ أَحَبَّ أَنْ يُوتِرَ بِوَاحِدَةٍ فَلْيَفْعَلْ"
+        },
+        {
+          "lang": "en",
+          "text": "The Witr prayer is a duty upon every Muslim. Whoever likes to pray it with five cycles, let him do so. Whoever likes to pray it with three cycles, let him do so. Whoever likes to pray it with one cycle, let him do so."
+        }
+      ],
+      "english": "The Witr prayer is a duty upon every Muslim. Whoever likes to pray it with five cycles, let him do so. Whoever likes to pray it with three cycles, let him do so. Whoever likes to pray it with one cycle, let him do so.",
+      "arabic": "الْوِتْرُ حَقٌّ عَلَى كُلِّ مُسْلِمٍ فَمَنْ أَحَبَّ أَنْ يُوتِرَ بِخَمْسٍ فَلْيَفْعَلْ وَمَنْ أَحَبَّ أَنْ يُوتِرَ بِثَلَاثٍ فَلْيَفْعَلْ وَمَنْ أَحَبَّ أَنْ يُوتِرَ بِوَاحِدَةٍ فَلْيَفْعَلْ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan Abī Dāwūd 1422"
+    }
+  ]
+}

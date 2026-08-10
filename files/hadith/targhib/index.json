@@ -1,0 +1,148 @@
+{
+  "slug": "targhib",
+  "name": "Al-Targhib wal-Tarhib",
+  "nameAr": "الترغيب والترهيب",
+  "count": 821,
+  "chapterCount": 14,
+  "chapters": [
+    "/targhib/chapters/1",
+    "/targhib/chapters/2",
+    "/targhib/chapters/3",
+    "/targhib/chapters/4",
+    "/targhib/chapters/5",
+    "/targhib/chapters/6",
+    "/targhib/chapters/7",
+    "/targhib/chapters/8",
+    "/targhib/chapters/9",
+    "/targhib/chapters/10",
+    "/targhib/chapters/11",
+    "/targhib/chapters/12",
+    "/targhib/chapters/13",
+    "/targhib/chapters/14"
+  ],
+  "heading": "Al-Targhib wal-Tarhib",
+  "headingAr": "الترغيب والترهيب",
+  "topicsHeading": "Al-Targhib wal-Tarhib list of books",
+  "introHtml": "<p><strong>Al-Targhīb wal-Tarhīb</strong> is a book of collected prophetic hadith by <strong>Imam al-Mundhirī.</strong></p>",
+  "introBlocks": [
+    {
+      "type": "p",
+      "text": "Al-Targhīb wal-Tarhīb is a book of collected prophetic hadith by Imam al-Mundhirī.",
+      "html": "<strong>Al-Targhīb wal-Tarhīb</strong> is a book of collected prophetic hadith by <strong>Imam al-Mundhirī.</strong>"
+    }
+  ],
+  "topics": [
+    {
+      "no": "01",
+      "chapterNum": 1,
+      "title": "Book of the Sunnah",
+      "titleAr": "كتاب السنة",
+      "range": "Sincerity, truthfulness, and good intentionsFollowing the Quran and SunnahHeretical innovations, lowly desires",
+      "url": "/targhib/chapters/1"
+    },
+    {
+      "no": "02",
+      "chapterNum": 2,
+      "title": "Book of Knowledge",
+      "titleAr": "كتاب العلم",
+      "range": "Seeking knowledge, teaching, and learningActing upon one’s knowledgeArguing, bickering, and quarreling",
+      "url": "/targhib/chapters/2"
+    },
+    {
+      "no": "03",
+      "chapterNum": 3,
+      "title": "Book of Ritual Purification",
+      "titleAr": "كتاب الطهارة",
+      "range": "Excellent ablutionMaintaining, renewing ablutionSiwak, maintaining oral hygiene",
+      "url": "/targhib/chapters/3"
+    },
+    {
+      "no": "04",
+      "chapterNum": 4,
+      "title": "Book of Prayer",
+      "titleAr": "كتاب الصلاة",
+      "range": "The call to prayerThe five prescribed prayersVoluntary Sunan prayersForenoon prayerWitr prayer",
+      "url": "/targhib/chapters/4"
+    },
+    {
+      "no": "05",
+      "chapterNum": 5,
+      "title": "Book of Charity",
+      "titleAr": "كتاب الصدقات",
+      "range": "Paying obligatory charity (zakat)Giving voluntary charity",
+      "url": "/targhib/chapters/5"
+    },
+    {
+      "no": "06",
+      "chapterNum": 6,
+      "title": "Book of Fasting",
+      "titleAr": "كتاب الصيام",
+      "range": "Virtues of fastingFasting in RamadanFasting from evil words and deeds",
+      "url": "/targhib/chapters/6"
+    },
+    {
+      "no": "07",
+      "chapterNum": 7,
+      "title": "Book of Hajj Pilgrimage",
+      "titleAr": "كتاب الحج",
+      "range": "First ten days of Dhul-Hijjah",
+      "url": "/targhib/chapters/7"
+    },
+    {
+      "no": "08",
+      "chapterNum": 8,
+      "title": "Book of the Recitation of Quran",
+      "titleAr": "كتاب قراءة القرآن",
+      "range": "Reciting the QuranCommitting to the Quran, reciting pleasantlyVirtues of Surat al-FatihahSurat al-Baqarah and Ali ‘Imran",
+      "url": "/targhib/chapters/8"
+    },
+    {
+      "no": "09",
+      "chapterNum": 9,
+      "title": "Book of Remembrance and Supplication",
+      "titleAr": "كتاب القضاء",
+      "range": "Remembrance of AllahSupplication to AllahSeeking forgiveness from Allah",
+      "url": "/targhib/chapters/9"
+    },
+    {
+      "no": "10",
+      "chapterNum": 10,
+      "title": "Book of Judges",
+      "titleAr": "كتاب الحدود",
+      "range": "Seeking positions of powerSupplications when fearing an oppressorEvils of bribery in judgmentSupporting the oppressedWarning against support for evil rulers",
+      "url": "/targhib/chapters/10"
+    },
+    {
+      "no": "11",
+      "chapterNum": 11,
+      "title": "Book of Legal Punishments",
+      "titleAr": "كتاب الحدود",
+      "range": "Forgiveness for criminals and wrongdoers",
+      "url": "/targhib/chapters/11"
+    },
+    {
+      "no": "12",
+      "chapterNum": 12,
+      "title": "Book of Righteousness and Good Relations",
+      "titleAr": "كتاب البر والصلة",
+      "range": "Good relations with familyRights of neighborsGreed and miserlinessFulfilling needs, bringing happinessVisiting Muslims, honoring them",
+      "url": "/targhib/chapters/12"
+    },
+    {
+      "no": "13",
+      "chapterNum": 13,
+      "title": "Book of Manners",
+      "titleAr": "كتاب الأدب",
+      "range": "Modesty, obscenity, and shamelessnessGood character, morals, and mannersKindness, gentleness, and forbearanceSmiling, cheerfulness, and kind wordsSpreading peace, greeting with peaceShaking hands while greetingWithdrawing from trialsControlling anger, suppressing rageMutual-hatred, grudges, and boycottsAccusing believers of unbelief (takfir)Cursing human beings and animalsGossip, rumors, and talebearingBackbiting, mockery, and slanderReconciliation between peopleGuarding the tongue from sinsPurifying the heart from envyHumility, vanity, and arroganceTruthfulness and honestyCarrying two-faces and hypocrisyNone favored but by righteousnessRemoving harmful things from roadLove for the sake of AllahGood company, bad companyPraying for someone behind their back",
+      "url": "/targhib/chapters/13"
+    },
+    {
+      "no": "14",
+      "chapterNum": 14,
+      "title": "Book of Temperance and Repentance",
+      "titleAr": "كتاب التوبة والزهد",
+      "range": "Repentance, following evil with goodWeeping for fear of AllahRemembering death, living for AllahFree time for worship, concern for HereafterConsistent good habits, even if smallHope, good thoughts about Allah",
+      "url": "/targhib/chapters/14"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "prophet-stories-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Stories of the Prophets — explore the lives of the prophets in English, Arabic, Urdu, Hindi and Persian.",
+  "scripts": {
+    "ingest": "node scripts/ingest.mjs",
+    "data": "node scripts/build-data.mjs",
+    "predev": "npm run data",
+    "dev": "vite",
+    "prebuild": "npm run data",
+    "build": "vite build",
+    "preview": "vite preview --port 4174"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.8"
+  }
+}

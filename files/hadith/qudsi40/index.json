@@ -1,0 +1,25 @@
+{
+  "slug": "qudsi40",
+  "name": "40 Hadith Qudsi",
+  "nameAr": "الحديث القدسي",
+  "count": 40,
+  "chapterCount": 1,
+  "chapters": [
+    "/qudsi40/chapters/1"
+  ],
+  "heading": "40 Hadith Qudsi",
+  "headingAr": "الحديث القدسي",
+  "topicsHeading": "40 Hadith Qudsi list of books",
+  "introHtml": "",
+  "introBlocks": [],
+  "topics": [
+    {
+      "no": "01",
+      "chapterNum": 1,
+      "title": "40 Hadith Qudsi",
+      "titleAr": "الحديث القدسي",
+      "range": "Ahadith 1 to 40",
+      "url": "/qudsi40/chapters/1"
+    }
+  ]
+}

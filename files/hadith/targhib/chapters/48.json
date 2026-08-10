@@ -1,0 +1,114 @@
+{
+  "bookSlug": "targhib",
+  "chapterNum": 48,
+  "title": "Al-Targhib wal-Tarhib Book of Manners, Accusing believers of unbelief (takfir)",
+  "topic": "Book of Manners",
+  "topicAr": "كتاب الأدب",
+  "chapterTitles": [
+    "Al-Targhib wal-Tarhib",
+    "Chapter 48: Accusing believers of unbelief (takfir)"
+  ],
+  "hadithCount": 5,
+  "hadiths": [
+    {
+      "number": 1,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 48.1",
+      "narration": "Al-Mundhiri recorded the following chapter in his book Al-Targhib wal-Tarhib:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "الترهيب من قوله لمسلم يا كافر"
+        },
+        {
+          "lang": "en",
+          "text": "Discouragement from declaring a Muslim to be an unbeliever."
+        }
+      ],
+      "english": "Discouragement from declaring a Muslim to be an unbeliever.",
+      "arabic": "الترهيب من قوله لمسلم يا كافر",
+      "grade": "",
+      "reference": "Source: al-Targhīb wal-Tarhīb 3/463"
+    },
+    {
+      "number": 2,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 48.2",
+      "narration": "Ibn Umar reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "أَيُّمَا امْرِئٍ قَالَ لِأَخِيهِ يَا كَافِرُ فَقَدْ بَاءَ بِهَا أَحَدُهُمَا إِنْ كَانَ كَمَا قَالَ وَإِلَّا رَجَعَتْ عَلَيْهِ"
+        },
+        {
+          "lang": "en",
+          "text": "When a man calls his brother an unbeliever, it turns against at least to one of them. Either the accused is as he claimed, or else the charge will turn against him."
+        }
+      ],
+      "english": "When a man calls his brother an unbeliever, it turns against at least to one of them. Either the accused is as he claimed, or else the charge will turn against him.",
+      "arabic": "أَيُّمَا امْرِئٍ قَالَ لِأَخِيهِ يَا كَافِرُ فَقَدْ بَاءَ بِهَا أَحَدُهُمَا إِنْ كَانَ كَمَا قَالَ وَإِلَّا رَجَعَتْ عَلَيْهِ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 5753"
+    },
+    {
+      "number": 3,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 48.3",
+      "narration": "Abu Dharr reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لَا يَرْمِي رَجُلٌ رَجُلًا بِالْفُسُوقِ وَلَا يَرْمِيهِ بِالْكُفْرِ إِلَّا ارْتَدَّتْ عَلَيْهِ إِنْ لَمْ يَكُنْ صَاحِبُهُ كَذَلِكَ"
+        },
+        {
+          "lang": "en",
+          "text": "A man does not accuse another man of wickedness or unbelief except that it will be turned against him, if his companion is innocent."
+        }
+      ],
+      "english": "A man does not accuse another man of wickedness or unbelief except that it will be turned against him, if his companion is innocent.",
+      "arabic": "لَا يَرْمِي رَجُلٌ رَجُلًا بِالْفُسُوقِ وَلَا يَرْمِيهِ بِالْكُفْرِ إِلَّا ارْتَدَّتْ عَلَيْهِ إِنْ لَمْ يَكُنْ صَاحِبُهُ كَذَلِكَ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 5698"
+    },
+    {
+      "number": 4,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 48.4",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِذَا قَالَ الرَّجُلُ لِأَخِيهِ يَا كَافِرُ فَقَدْ بَاءَ بِهِ أَحَدُهُمَا"
+        },
+        {
+          "lang": "en",
+          "text": "When a man accuses his brother of being an unbeliever, then it will be turned against at least one of them."
+        }
+      ],
+      "english": "When a man accuses his brother of being an unbeliever, then it will be turned against at least one of them.",
+      "arabic": "إِذَا قَالَ الرَّجُلُ لِأَخِيهِ يَا كَافِرُ فَقَدْ بَاءَ بِهِ أَحَدُهُمَا",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 5752"
+    },
+    {
+      "number": 5,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 48.5",
+      "narration": "Thabit ibn al-Dahhak reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لَعْنُ الْمُؤْمِنِ كَقَتْلِهِ وَمَنْ رَمَى مُؤْمِنًا بِكُفْرٍ فَهُوَ كَقَتْلِهِ"
+        },
+        {
+          "lang": "en",
+          "text": "Cursing a believer is like killing him, and accusing a believer of unbelief is like killing him."
+        }
+      ],
+      "english": "Cursing a believer is like killing him, and accusing a believer of unbelief is like killing him.",
+      "arabic": "لَعْنُ الْمُؤْمِنِ كَقَتْلِهِ وَمَنْ رَمَى مُؤْمِنًا بِكُفْرٍ فَهُوَ كَقَتْلِهِ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 5754"
+    }
+  ]
+}

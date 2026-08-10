@@ -1,0 +1,496 @@
+{
+  "slug": "nasai",
+  "name": "Sunan an-Nasa'i",
+  "nameAr": "سنن النسائي",
+  "count": 5685,
+  "chapterCount": 51,
+  "chapters": [
+    "/nasai/chapters/1",
+    "/nasai/chapters/2",
+    "/nasai/chapters/3",
+    "/nasai/chapters/4",
+    "/nasai/chapters/5",
+    "/nasai/chapters/6",
+    "/nasai/chapters/7",
+    "/nasai/chapters/8",
+    "/nasai/chapters/9",
+    "/nasai/chapters/10",
+    "/nasai/chapters/11",
+    "/nasai/chapters/12",
+    "/nasai/chapters/13",
+    "/nasai/chapters/14",
+    "/nasai/chapters/15",
+    "/nasai/chapters/16",
+    "/nasai/chapters/17",
+    "/nasai/chapters/18",
+    "/nasai/chapters/19",
+    "/nasai/chapters/20",
+    "/nasai/chapters/21",
+    "/nasai/chapters/22",
+    "/nasai/chapters/23",
+    "/nasai/chapters/24",
+    "/nasai/chapters/25",
+    "/nasai/chapters/26",
+    "/nasai/chapters/27",
+    "/nasai/chapters/28",
+    "/nasai/chapters/29",
+    "/nasai/chapters/30",
+    "/nasai/chapters/31",
+    "/nasai/chapters/32",
+    "/nasai/chapters/33",
+    "/nasai/chapters/34",
+    "/nasai/chapters/35",
+    "/nasai/chapters/36",
+    "/nasai/chapters/37",
+    "/nasai/chapters/38",
+    "/nasai/chapters/39",
+    "/nasai/chapters/40",
+    "/nasai/chapters/41",
+    "/nasai/chapters/42",
+    "/nasai/chapters/43",
+    "/nasai/chapters/44",
+    "/nasai/chapters/45",
+    "/nasai/chapters/46",
+    "/nasai/chapters/47",
+    "/nasai/chapters/48",
+    "/nasai/chapters/49",
+    "/nasai/chapters/50",
+    "/nasai/chapters/51"
+  ],
+  "heading": "Sunnan an-Nasai",
+  "headingAr": "سنن النسائي",
+  "topicsHeading": "Sunnan an-Nasai list of books",
+  "introHtml": "<p><strong>Abu Abd ar-Raḥman Aḥmad ibn Shuayb ibn Ali ibn Sīnan al-Nasai was born in 214 Hijri in Khurasan</strong>. In those days Khurasan was in Persian empire and now it is Turkmenistan. This region was well known for Islamic learning and most of the Muhadith had built a good foundation of learning from this region. In those days there were circles of Islamic learning known as &lsquo;Halaqas&rsquo; and students of Deen used to attend them. One of the teachers of Imam Nasai was Abu Dawood.</p>\r\n<p>Imam Nasai traveled to Hijaz, Kufa, Egypt, Syria, covering most of the centers of Islamic learning. He settled in Egypt as a teacher. <strong>He was titled as Hafizul Hadith</strong> because he was the most knowledgeable teacher in the field of accuracy in Fiqh and narrators of Hadith in Egypt.</p>\r\n<p><strong>He has written fifteen books</strong> and out of them six books are on the Science of Hadith. <strong>Sunan al Sughra was a collection of 5270 Hadith</strong>, including those repeated. These Hadith were carefully chosen from his own collection- Sunan Al Kubra. It is said that when he presented his collection of Sunan al Kubra to the Governor of Ramla, Palestine, the governor asked him if all the Hadith in his collection were authentic. He replied in negative so the governor suggested him to pick the sahih hadith from it and compile another book <strong>and thus Sunan Nasai called Sunan al Sughra</strong>.</p>\r\n<p>Imam Nasai, performed Hajj every year and participated even in Jihad as well. <strong>Among all the six Muhadith, he got the privilege of martyrdom</strong>, he was mob lynched in Ramlah, a town in Palestine by Khwarij who hated Ali ibn Abi Talib and revered Muawiya ibn Sufiyan (Allah be pleased with them both). <strong>Imam Dhahabi said that he was buried between Safaa and Marwa</strong>.</p>",
+  "introBlocks": [
+    {
+      "type": "p",
+      "text": "Abu Abd ar-Raḥman Aḥmad ibn Shuayb ibn Ali ibn Sīnan al-Nasai was born in 214 Hijri in Khurasan. In those days Khurasan was in Persian empire and now it is Turkmenistan. This region was well known for Islamic learning and most of the Muhadith had built a good foundation of learning from this region. In those days there were circles of Islamic learning known as ‘Halaqas’ and students of Deen used to attend them. One of the teachers of Imam Nasai was Abu Dawood.",
+      "html": "<strong>Abu Abd ar-Raḥman Aḥmad ibn Shuayb ibn Ali ibn Sīnan al-Nasai was born in 214 Hijri in Khurasan</strong>. In those days Khurasan was in Persian empire and now it is Turkmenistan. This region was well known for Islamic learning and most of the Muhadith had built a good foundation of learning from this region. In those days there were circles of Islamic learning known as &lsquo;Halaqas&rsquo; and students of Deen used to attend them. One of the teachers of Imam Nasai was Abu Dawood."
+    },
+    {
+      "type": "p",
+      "text": "Imam Nasai traveled to Hijaz, Kufa, Egypt, Syria, covering most of the centers of Islamic learning. He settled in Egypt as a teacher. He was titled as Hafizul Hadith because he was the most knowledgeable teacher in the field of accuracy in Fiqh and narrators of Hadith in Egypt.",
+      "html": "Imam Nasai traveled to Hijaz, Kufa, Egypt, Syria, covering most of the centers of Islamic learning. He settled in Egypt as a teacher. <strong>He was titled as Hafizul Hadith</strong> because he was the most knowledgeable teacher in the field of accuracy in Fiqh and narrators of Hadith in Egypt."
+    },
+    {
+      "type": "p",
+      "text": "He has written fifteen books and out of them six books are on the Science of Hadith. Sunan al Sughra was a collection of 5270 Hadith, including those repeated. These Hadith were carefully chosen from his own collection- Sunan Al Kubra. It is said that when he presented his collection of Sunan al Kubra to the Governor of Ramla, Palestine, the governor asked him if all the Hadith in his collection were authentic. He replied in negative so the governor suggested him to pick the sahih hadith from it and compile another book and thus Sunan Nasai called Sunan al Sughra.",
+      "html": "<strong>He has written fifteen books</strong> and out of them six books are on the Science of Hadith. <strong>Sunan al Sughra was a collection of 5270 Hadith</strong>, including those repeated. These Hadith were carefully chosen from his own collection- Sunan Al Kubra. It is said that when he presented his collection of Sunan al Kubra to the Governor of Ramla, Palestine, the governor asked him if all the Hadith in his collection were authentic. He replied in negative so the governor suggested him to pick the sahih hadith from it and compile another book <strong>and thus Sunan Nasai called Sunan al Sughra</strong>."
+    },
+    {
+      "type": "p",
+      "text": "Imam Nasai, performed Hajj every year and participated even in Jihad as well. Among all the six Muhadith, he got the privilege of martyrdom, he was mob lynched in Ramlah, a town in Palestine by Khwarij who hated Ali ibn Abi Talib and revered Muawiya ibn Sufiyan (Allah be pleased with them both). Imam Dhahabi said that he was buried between Safaa and Marwa.",
+      "html": "Imam Nasai, performed Hajj every year and participated even in Jihad as well. <strong>Among all the six Muhadith, he got the privilege of martyrdom</strong>, he was mob lynched in Ramlah, a town in Palestine by Khwarij who hated Ali ibn Abi Talib and revered Muawiya ibn Sufiyan (Allah be pleased with them both). <strong>Imam Dhahabi said that he was buried between Safaa and Marwa</strong>."
+    }
+  ],
+  "topics": [
+    {
+      "no": "01",
+      "chapterNum": 1,
+      "title": "The Book of Purification",
+      "titleAr": "كتاب الطهارة",
+      "range": "Ahadith 1 to 324",
+      "url": "/nasai/chapters/1"
+    },
+    {
+      "no": "02",
+      "chapterNum": 2,
+      "title": "The Book of Water",
+      "titleAr": "كتاب المياه",
+      "range": "Ahadith 325 to 347",
+      "url": "/nasai/chapters/2"
+    },
+    {
+      "no": "03",
+      "chapterNum": 3,
+      "title": "The Book of Menstruation and Istihadah",
+      "titleAr": "كتاب الحيض والاستحاضة",
+      "range": "Ahadith 348 to 395",
+      "url": "/nasai/chapters/3"
+    },
+    {
+      "no": "04",
+      "chapterNum": 4,
+      "title": "The Book of Ghusl and Tayammum",
+      "titleAr": "كتاب الغسل والتيمم",
+      "range": "Ahadith 396 to 447",
+      "url": "/nasai/chapters/4"
+    },
+    {
+      "no": "05",
+      "chapterNum": 5,
+      "title": "The Book of Salah",
+      "titleAr": "كتاب الصلاة",
+      "range": "Ahadith 448 to 493",
+      "url": "/nasai/chapters/5"
+    },
+    {
+      "no": "06",
+      "chapterNum": 6,
+      "title": "The Book of the Times (of Prayer)",
+      "titleAr": "كتاب المواقيت",
+      "range": "Ahadith 0 to 625",
+      "url": "/nasai/chapters/6"
+    },
+    {
+      "no": "07",
+      "chapterNum": 7,
+      "title": "The Book of the Adhan (The Call to Prayer)",
+      "titleAr": "كتاب الأذان",
+      "range": "Ahadith 626 to 687",
+      "url": "/nasai/chapters/7"
+    },
+    {
+      "no": "08",
+      "chapterNum": 8,
+      "title": "The Book of the Masjids",
+      "titleAr": "كتاب المساجد",
+      "range": "Ahadith 688 to 741",
+      "url": "/nasai/chapters/8"
+    },
+    {
+      "no": "09",
+      "chapterNum": 9,
+      "title": "The Book of the Qiblah",
+      "titleAr": "كتاب القبلة",
+      "range": "Ahadith 742 to 776",
+      "url": "/nasai/chapters/9"
+    },
+    {
+      "no": "10",
+      "chapterNum": 10,
+      "title": "The Book of Leading the Prayer (Al-Imamah)",
+      "titleAr": "كتاب الإمامة",
+      "range": "Ahadith 777 to 875",
+      "url": "/nasai/chapters/10"
+    },
+    {
+      "no": "11",
+      "chapterNum": 11,
+      "title": "The Book of the Commencement of the Prayer",
+      "titleAr": "كتاب الافتتاح",
+      "range": "Ahadith 876 to 1028",
+      "url": "/nasai/chapters/11"
+    },
+    {
+      "no": "12",
+      "chapterNum": 12,
+      "title": "The Book of The At-Tatbiq (Clasping One's Hands Together)",
+      "titleAr": "كتاب التطبيق",
+      "range": "Ahadith 1029 to 1178",
+      "url": "/nasai/chapters/12"
+    },
+    {
+      "no": "13",
+      "chapterNum": 13,
+      "title": "The Book of Forgetfulness (In Prayer)",
+      "titleAr": "كتاب السهو",
+      "range": "Ahadith 1179 to 1366",
+      "url": "/nasai/chapters/13"
+    },
+    {
+      "no": "14",
+      "chapterNum": 14,
+      "title": "The Book of Jumu'ah (Friday Prayer)",
+      "titleAr": "كتاب الجمعة",
+      "range": "Ahadith 1367 to 1432",
+      "url": "/nasai/chapters/14"
+    },
+    {
+      "no": "15",
+      "chapterNum": 15,
+      "title": "The Book of Shortening the Prayer When Traveling",
+      "titleAr": "كتاب تقصير الصلاة فى السفر",
+      "range": "Ahadith 1433 to 1458",
+      "url": "/nasai/chapters/15"
+    },
+    {
+      "no": "16",
+      "chapterNum": 16,
+      "title": "The Book of Eclipses",
+      "titleAr": "كتاب الكسوف",
+      "range": "Ahadith 1459 to 1503",
+      "url": "/nasai/chapters/16"
+    },
+    {
+      "no": "17",
+      "chapterNum": 17,
+      "title": "The Book of Praying for Rain (Al-Istisqa')",
+      "titleAr": "كتاب الاستسقاء",
+      "range": "Ahadith 1504 to 1528",
+      "url": "/nasai/chapters/17"
+    },
+    {
+      "no": "18",
+      "chapterNum": 18,
+      "title": "The Book of the Fear Prayer",
+      "titleAr": "كتاب صلاة الخوف",
+      "range": "Ahadith 1529 to 1555",
+      "url": "/nasai/chapters/18"
+    },
+    {
+      "no": "19",
+      "chapterNum": 19,
+      "title": "The Book of the Prayer for the Two 'Eids",
+      "titleAr": "كتاب صلاة العيدين",
+      "range": "Ahadith 1556 to 1597",
+      "url": "/nasai/chapters/19"
+    },
+    {
+      "no": "20",
+      "chapterNum": 20,
+      "title": "The Book of Qiyam Al-Lail (The Night Prayer) and Voluntary Prayers During the Day",
+      "titleAr": "كتاب قيام الليل وتطوع النهار",
+      "range": "Ahadith 1598 to 1817",
+      "url": "/nasai/chapters/20"
+    },
+    {
+      "no": "21",
+      "chapterNum": 21,
+      "title": "The Book of Funerals",
+      "titleAr": "كتاب الجنائز",
+      "range": "Ahadith 1818 to 2089",
+      "url": "/nasai/chapters/21"
+    },
+    {
+      "no": "22",
+      "chapterNum": 22,
+      "title": "The Book of Fasting",
+      "titleAr": "كتاب الصيام",
+      "range": "Ahadith 2090 to 2434",
+      "url": "/nasai/chapters/22"
+    },
+    {
+      "no": "23",
+      "chapterNum": 23,
+      "title": "The Book of Zakah",
+      "titleAr": "كتاب الزكاة",
+      "range": "Ahadith 2435 to 2618",
+      "url": "/nasai/chapters/23"
+    },
+    {
+      "no": "24",
+      "chapterNum": 24,
+      "title": "The Book of Hajj",
+      "titleAr": "كتاب مناسك الحج",
+      "range": "Ahadith 2619 to 3084",
+      "url": "/nasai/chapters/24"
+    },
+    {
+      "no": "25",
+      "chapterNum": 25,
+      "title": "The Book of Jihad",
+      "titleAr": "كتاب الجهاد",
+      "range": "Ahadith 3085 to 3195",
+      "url": "/nasai/chapters/25"
+    },
+    {
+      "no": "26",
+      "chapterNum": 26,
+      "title": "The Book of Marriage",
+      "titleAr": "كتاب النكاح",
+      "range": "Ahadith 3196 to 3388",
+      "url": "/nasai/chapters/26"
+    },
+    {
+      "no": "27",
+      "chapterNum": 27,
+      "title": "The Book of Divorce",
+      "titleAr": "كتاب الطلاق",
+      "range": "Ahadith 3389 to 3560",
+      "url": "/nasai/chapters/27"
+    },
+    {
+      "no": "28",
+      "chapterNum": 28,
+      "title": "The Book of Horses, Races and Shooting",
+      "titleAr": "كتاب الخيل",
+      "range": "Ahadith 3561 to 3593",
+      "url": "/nasai/chapters/28"
+    },
+    {
+      "no": "29",
+      "chapterNum": 29,
+      "title": "The Book of Endowments",
+      "titleAr": "كتاب الإحباس",
+      "range": "Ahadith 3594 to 3610",
+      "url": "/nasai/chapters/29"
+    },
+    {
+      "no": "30",
+      "chapterNum": 30,
+      "title": "The Book of Wills",
+      "titleAr": "كتاب الوصايا",
+      "range": "Ahadith 3611 to 3671",
+      "url": "/nasai/chapters/30"
+    },
+    {
+      "no": "31",
+      "chapterNum": 31,
+      "title": "The Book of Presents",
+      "titleAr": "كتاب النحل",
+      "range": "Ahadith 3672 to 3687",
+      "url": "/nasai/chapters/31"
+    },
+    {
+      "no": "32",
+      "chapterNum": 32,
+      "title": "The Book of Gifts",
+      "titleAr": "كتاب الهبة",
+      "range": "Ahadith 3688 to 3705",
+      "url": "/nasai/chapters/32"
+    },
+    {
+      "no": "33",
+      "chapterNum": 33,
+      "title": "The Book of ar-Ruqba",
+      "titleAr": "كتاب الرقبى",
+      "range": "Ahadith 3706 to 3719",
+      "url": "/nasai/chapters/33"
+    },
+    {
+      "no": "34",
+      "chapterNum": 34,
+      "title": "The Book of 'Umra",
+      "titleAr": "كتاب العمرى",
+      "range": "Ahadith 3720 to 3760",
+      "url": "/nasai/chapters/34"
+    },
+    {
+      "no": "35",
+      "chapterNum": 35,
+      "title": "The Book of Oaths and Vows",
+      "titleAr": "كتاب الأيمان والنذور",
+      "range": "Ahadith 3761 to 3856",
+      "url": "/nasai/chapters/35"
+    },
+    {
+      "no": "36",
+      "chapterNum": 36,
+      "title": "The Book of the Kind Treatment of Women",
+      "titleAr": "كتاب عشرة النساء",
+      "range": "Ahadith 3939 to 3965",
+      "url": "/nasai/chapters/36"
+    },
+    {
+      "no": "37",
+      "chapterNum": 37,
+      "title": "The Book of Fighting [The Prohibition of Bloodshed]",
+      "titleAr": "كتاب تحريم الدم",
+      "range": "Ahadith 3966 to 4132",
+      "url": "/nasai/chapters/37"
+    },
+    {
+      "no": "38",
+      "chapterNum": 38,
+      "title": "The Book of Distribution of Al-Fay'",
+      "titleAr": "كتاب قسم الفىء",
+      "range": "Ahadith 4133 to 4148",
+      "url": "/nasai/chapters/38"
+    },
+    {
+      "no": "39",
+      "chapterNum": 39,
+      "title": "The Book of al-Bay'ah",
+      "titleAr": "كتاب البيعة",
+      "range": "Ahadith 4149 to 4211",
+      "url": "/nasai/chapters/39"
+    },
+    {
+      "no": "40",
+      "chapterNum": 40,
+      "title": "The Book of al-'Aqiqah",
+      "titleAr": "كتاب العقيقة",
+      "range": "Ahadith 4212 to 4221",
+      "url": "/nasai/chapters/40"
+    },
+    {
+      "no": "41",
+      "chapterNum": 41,
+      "title": "The Book of al-Fara' and al-'Atirah",
+      "titleAr": "كتاب الفرع والعتيرة",
+      "range": "Ahadith 4222 to 4262",
+      "url": "/nasai/chapters/41"
+    },
+    {
+      "no": "42",
+      "chapterNum": 42,
+      "title": "The Book of Hunting and Slaughtering",
+      "titleAr": "كتاب الصيد والذبائح",
+      "range": "Ahadith 4263 to 4360",
+      "url": "/nasai/chapters/42"
+    },
+    {
+      "no": "43",
+      "chapterNum": 43,
+      "title": "The Book of ad-Dahaya (Sacrifices)",
+      "titleAr": "كتاب الضحايا",
+      "range": "Ahadith 4361 to 4448",
+      "url": "/nasai/chapters/43"
+    },
+    {
+      "no": "44",
+      "chapterNum": 44,
+      "title": "The Book of Financial Transactions",
+      "titleAr": "كتاب البيوع",
+      "range": "Ahadith 4449 to 4705",
+      "url": "/nasai/chapters/44"
+    },
+    {
+      "no": "45",
+      "chapterNum": 45,
+      "title": "The Book of Oaths (qasamah), Retaliation and Blood Money",
+      "titleAr": "كتاب القسامة",
+      "range": "Ahadith 4706 to 4869",
+      "url": "/nasai/chapters/45"
+    },
+    {
+      "no": "46",
+      "chapterNum": 46,
+      "title": "The Book of Cutting off the Hand of the Thief",
+      "titleAr": "كتاب قطع السارق",
+      "range": "Ahadith 4870 to 4984",
+      "url": "/nasai/chapters/46"
+    },
+    {
+      "no": "47",
+      "chapterNum": 47,
+      "title": "The Book Of Faith and its Signs",
+      "titleAr": "كتاب الإيمان وشرائعه",
+      "range": "Ahadith 4985 to 5039",
+      "url": "/nasai/chapters/47"
+    },
+    {
+      "no": "48",
+      "chapterNum": 48,
+      "title": "The Book of Adornment",
+      "titleAr": "كتاب الزينة من السنن",
+      "range": "Ahadith 5040 to 5378",
+      "url": "/nasai/chapters/48"
+    },
+    {
+      "no": "49",
+      "chapterNum": 49,
+      "title": "The Book of the Etiquette of Judges",
+      "titleAr": "كتاب آداب القضاة",
+      "range": "Ahadith 5379 to 5427",
+      "url": "/nasai/chapters/49"
+    },
+    {
+      "no": "50",
+      "chapterNum": 50,
+      "title": "The Book of Seeking Refuge with Allah",
+      "titleAr": "كتاب الاستعاذة",
+      "range": "Ahadith 5428 to 5539",
+      "url": "/nasai/chapters/50"
+    },
+    {
+      "no": "51",
+      "chapterNum": 51,
+      "title": "The Book of Drinks",
+      "titleAr": "كتاب الأشربة",
+      "range": "Ahadith 5540 to 5758",
+      "url": "/nasai/chapters/51"
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "slug": "adab",
+  "name": "Al-Adab Al-Mufrad",
+  "nameAr": "الأدب المفرد",
+  "count": 1178,
+  "chapterCount": 50,
+  "chapters": [
+    "/adab/chapters/1",
+    "/adab/chapters/2",
+    "/adab/chapters/3",
+    "/adab/chapters/4",
+    "/adab/chapters/5",
+    "/adab/chapters/6",
+    "/adab/chapters/7",
+    "/adab/chapters/8",
+    "/adab/chapters/9",
+    "/adab/chapters/10",
+    "/adab/chapters/11",
+    "/adab/chapters/12",
+    "/adab/chapters/13",
+    "/adab/chapters/15",
+    "/adab/chapters/16",
+    "/adab/chapters/17",
+    "/adab/chapters/18",
+    "/adab/chapters/19",
+    "/adab/chapters/20",
+    "/adab/chapters/21",
+    "/adab/chapters/22",
+    "/adab/chapters/23",
+    "/adab/chapters/24",
+    "/adab/chapters/25",
+    "/adab/chapters/26",
+    "/adab/chapters/28",
+    "/adab/chapters/29",
+    "/adab/chapters/30",
+    "/adab/chapters/31",
+    "/adab/chapters/32",
+    "/adab/chapters/33",
+    "/adab/chapters/34",
+    "/adab/chapters/35",
+    "/adab/chapters/36",
+    "/adab/chapters/37",
+    "/adab/chapters/38",
+    "/adab/chapters/39",
+    "/adab/chapters/40",
+    "/adab/chapters/41",
+    "/adab/chapters/42",
+    "/adab/chapters/43",
+    "/adab/chapters/44",
+    "/adab/chapters/45",
+    "/adab/chapters/46",
+    "/adab/chapters/47",
+    "/adab/chapters/48",
+    "/adab/chapters/49",
+    "/adab/chapters/52",
+    "/adab/chapters/54",
+    "/adab/chapters/57"
+  ],
+  "heading": "Al-Adab Al-Mufrad",
+  "headingAr": "الأدب المفرد",
+  "topicsHeading": "Al-Adab Al-Mufrad list of books",
+  "introHtml": "",
+  "introBlocks": [],
+  "topics": [
+    {
+      "no": "01",
+      "chapterNum": 1,
+      "title": "Parents",
+      "titleAr": "كتاب الْوَالِدَيْنِ",
+      "range": "Ahadith 1 to 46",
+      "url": "/adab/chapters/1"
+    },
+    {
+      "no": "02",
+      "chapterNum": 2,
+      "title": "Ties of Kinship",
+      "titleAr": "كتاب صِلَةِ الرَّحِمِ",
+      "range": "Ahadith 47 to 73",
+      "url": "/adab/chapters/2"
+    },
+    {
+      "no": "03",
+      "chapterNum": 3,
+      "title": "Mawlas (Clients of Manumission)",
+      "titleAr": "كتاب مَوَالِي",
+      "range": "Ahadith 74 to 75",
+      "url": "/adab/chapters/3"
+    },
+    {
+      "no": "04",
+      "chapterNum": 4,
+      "title": "Looking after girls",
+      "titleAr": "كتاب عول البنات",
+      "range": "Ahadith 76 to 83",
+      "url": "/adab/chapters/4"
+    },
+    {
+      "no": "05",
+      "chapterNum": 5,
+      "title": "Looking after children",
+      "titleAr": "كتاب رعاية الأولاد",
+      "range": "Ahadith 84 to 100",
+      "url": "/adab/chapters/5"
+    },
+    {
+      "no": "06",
+      "chapterNum": 6,
+      "title": "Neighbours",
+      "titleAr": "كتاب الْجَارِ",
+      "range": "Ahadith 101 to 128",
+      "url": "/adab/chapters/6"
+    },
+    {
+      "no": "07",
+      "chapterNum": 7,
+      "title": "Generosity and Orphans",
+      "titleAr": "كتاب الْكَرَمِ وَ يَتِيمٌ",
+      "range": "Ahadith 129 to 142",
+      "url": "/adab/chapters/7"
+    },
+    {
+      "no": "08",
+      "chapterNum": 8,
+      "title": "Children's Death",
+      "titleAr": "كتاب موت الأولاد",
+      "range": "Ahadith 143 to 155",
+      "url": "/adab/chapters/8"
+    },
+    {
+      "no": "09",
+      "chapterNum": 9,
+      "title": "Being a master",
+      "titleAr": "كتاب الملكة",
+      "range": "Ahadith 156 to 211",
+      "url": "/adab/chapters/9"
+    },
+    {
+      "no": "10",
+      "chapterNum": 10,
+      "title": "Supervision",
+      "titleAr": "كتاب الرعاية",
+      "range": "Ahadith 212 to 220",
+      "url": "/adab/chapters/10"
+    },
+    {
+      "no": "11",
+      "chapterNum": 11,
+      "title": "Good Conduct",
+      "titleAr": "كتاب الْمَعْرُوفِ",
+      "range": "Ahadith 221 to 237",
+      "url": "/adab/chapters/11"
+    },
+    {
+      "no": "12",
+      "chapterNum": 12,
+      "title": "Cheerfulness Towards People",
+      "titleAr": "كتاب الِانْبِسَاطِ إِلَى النَّاسِ",
+      "range": "Ahadith 238 to 255",
+      "url": "/adab/chapters/12"
+    },
+    {
+      "no": "13",
+      "chapterNum": 13,
+      "title": "Consultation",
+      "titleAr": "كتاب الْمَشُورَةِ",
+      "range": "Ahadith 256 to 259",
+      "url": "/adab/chapters/13"
+    },
+    {
+      "no": "15",
+      "chapterNum": 15,
+      "title": "Cursing",
+      "titleAr": "كتاب اللعن",
+      "range": "Ahadith 309 to 332",
+      "url": "/adab/chapters/15"
+    },
+    {
+      "no": "16",
+      "chapterNum": 16,
+      "title": "Praise",
+      "titleAr": "كتاب المدح",
+      "range": "Ahadith 333 to 343",
+      "url": "/adab/chapters/16"
+    },
+    {
+      "no": "17",
+      "chapterNum": 17,
+      "title": "Visitation",
+      "titleAr": "كتاب الزِّيَارَةِ",
+      "range": "Ahadith 344 to 352",
+      "url": "/adab/chapters/17"
+    },
+    {
+      "no": "18",
+      "chapterNum": 18,
+      "title": "The Elderly",
+      "titleAr": "كتاب الأكَابِرِ",
+      "range": "Ahadith 353 to 361",
+      "url": "/adab/chapters/18"
+    },
+    {
+      "no": "19",
+      "chapterNum": 19,
+      "title": "Children",
+      "titleAr": "كتاب الصَّغِيرِ",
+      "range": "Ahadith 362 to 371",
+      "url": "/adab/chapters/19"
+    },
+    {
+      "no": "20",
+      "chapterNum": 20,
+      "title": "Mercy",
+      "titleAr": "كتاب رَحْمَةِ",
+      "range": "Ahadith 372 to 384",
+      "url": "/adab/chapters/20"
+    },
+    {
+      "no": "21",
+      "chapterNum": 21,
+      "title": "Social Behaviour",
+      "titleAr": "كتاب ذات البين",
+      "range": "Ahadith 385 to 396",
+      "url": "/adab/chapters/21"
+    },
+    {
+      "no": "22",
+      "chapterNum": 22,
+      "title": "Abandonment",
+      "titleAr": "كتاب الهجر",
+      "range": "Ahadith 397 to 414",
+      "url": "/adab/chapters/22"
+    },
+    {
+      "no": "23",
+      "chapterNum": 23,
+      "title": "Advising",
+      "titleAr": "كتاب الإشارة",
+      "range": "Ahadith 415 to 418",
+      "url": "/adab/chapters/23"
+    },
+    {
+      "no": "24",
+      "chapterNum": 24,
+      "title": "Disparaging",
+      "titleAr": "كتاب السِّبَابِ",
+      "range": "Ahadith 419 to 441",
+      "url": "/adab/chapters/24"
+    },
+    {
+      "no": "25",
+      "chapterNum": 25,
+      "title": "Extravagance in Building",
+      "titleAr": "كتاب السَّرَفِ فِي الْبِنَاءِ",
+      "range": "Ahadith 442 to 461",
+      "url": "/adab/chapters/25"
+    },
+    {
+      "no": "26",
+      "chapterNum": 26,
+      "title": "Compassion",
+      "titleAr": "كتاب الرِّفْقِ",
+      "range": "Ahadith 462 to 474",
+      "url": "/adab/chapters/26"
+    },
+    {
+      "no": "28",
+      "chapterNum": 28,
+      "title": "Injustice",
+      "titleAr": "كتاب الظُّلْم",
+      "range": "Ahadith 483 to 490",
+      "url": "/adab/chapters/28"
+    },
+    {
+      "no": "29",
+      "chapterNum": 29,
+      "title": "Visiting the Ill",
+      "titleAr": "كتاب عيادة المرضى",
+      "range": "Ahadith 491 to 537",
+      "url": "/adab/chapters/29"
+    },
+    {
+      "no": "30",
+      "chapterNum": 30,
+      "title": "General Behavior",
+      "titleAr": "كتاب التصرف العام",
+      "range": "Ahadith 538 to 603",
+      "url": "/adab/chapters/30"
+    },
+    {
+      "no": "31",
+      "chapterNum": 31,
+      "title": "Supplication",
+      "titleAr": "كتاب الدعاء",
+      "range": "Ahadith 604 to 738",
+      "url": "/adab/chapters/31"
+    },
+    {
+      "no": "32",
+      "chapterNum": 32,
+      "title": "Guests and Spending",
+      "titleAr": "كتاب الضيف والنفقة",
+      "range": "Ahadith 739 to 753",
+      "url": "/adab/chapters/32"
+    },
+    {
+      "no": "33",
+      "chapterNum": 33,
+      "title": "Sayings",
+      "titleAr": "كتاب الأقوال",
+      "range": "Ahadith 754 to 810",
+      "url": "/adab/chapters/33"
+    },
+    {
+      "no": "34",
+      "chapterNum": 34,
+      "title": "Names",
+      "titleAr": "كتاب الأسْمَاءِ",
+      "range": "Ahadith 811 to 841",
+      "url": "/adab/chapters/34"
+    },
+    {
+      "no": "35",
+      "chapterNum": 35,
+      "title": "Kunyas",
+      "titleAr": "كتاب الكُنْيَةِ",
+      "range": "Ahadith 842 to 855",
+      "url": "/adab/chapters/35"
+    },
+    {
+      "no": "36",
+      "chapterNum": 36,
+      "title": "Poetry",
+      "titleAr": "كتاب الشِّعْرِ",
+      "range": "Ahadith 856 to 874",
+      "url": "/adab/chapters/36"
+    },
+    {
+      "no": "37",
+      "chapterNum": 37,
+      "title": "Words",
+      "titleAr": "كتاب الْكَلامِ",
+      "range": "Ahadith 875 to 887",
+      "url": "/adab/chapters/37"
+    },
+    {
+      "no": "38",
+      "chapterNum": 38,
+      "title": "Consequences",
+      "titleAr": "كتاب عاقبة الأمور",
+      "range": "Ahadith 888 to 906",
+      "url": "/adab/chapters/38"
+    },
+    {
+      "no": "39",
+      "chapterNum": 39,
+      "title": "Omens",
+      "titleAr": "كتاب الطيرة",
+      "range": "Ahadith 907 to 918",
+      "url": "/adab/chapters/39"
+    },
+    {
+      "no": "40",
+      "chapterNum": 40,
+      "title": "Sneezing and Yawning",
+      "titleAr": "كتاب الْعُطَاسَ والتثاؤب",
+      "range": "Ahadith 919 to 951",
+      "url": "/adab/chapters/40"
+    },
+    {
+      "no": "41",
+      "chapterNum": 41,
+      "title": "Gestures",
+      "titleAr": "كتاب الحركات",
+      "range": "Ahadith 952 to 964",
+      "url": "/adab/chapters/41"
+    },
+    {
+      "no": "42",
+      "chapterNum": 42,
+      "title": "Greetings",
+      "titleAr": "كتاب السَّلامِ",
+      "range": "Ahadith 965 to 1050",
+      "url": "/adab/chapters/42"
+    },
+    {
+      "no": "43",
+      "chapterNum": 43,
+      "title": "Asking Permission",
+      "titleAr": "كتاب الاسْتِئْذَانُ",
+      "range": "Ahadith 1051 to 1100",
+      "url": "/adab/chapters/43"
+    },
+    {
+      "no": "44",
+      "chapterNum": 44,
+      "title": "The People of the Book",
+      "titleAr": "كتاب أَهْلِ الْكِتَابِ",
+      "range": "Ahadith 1101 to 1116",
+      "url": "/adab/chapters/44"
+    },
+    {
+      "no": "45",
+      "chapterNum": 45,
+      "title": "Letters",
+      "titleAr": "كتاب الرَّسَائِلِ‏",
+      "range": "Ahadith 1117 to 1135",
+      "url": "/adab/chapters/45"
+    },
+    {
+      "no": "46",
+      "chapterNum": 46,
+      "title": "Gatherings",
+      "titleAr": "كتاب الْمَجَالِسِ",
+      "range": "Ahadith 1136 to 1152",
+      "url": "/adab/chapters/46"
+    },
+    {
+      "no": "47",
+      "chapterNum": 47,
+      "title": "Behaviour with people",
+      "titleAr": "كتاب تعامل الناس",
+      "range": "Ahadith 1153 to 1174",
+      "url": "/adab/chapters/47"
+    },
+    {
+      "no": "48",
+      "chapterNum": 48,
+      "title": "Sitting and lying down",
+      "titleAr": "باب الجلوس والاستلقاء",
+      "range": "Ahadith 1175 to 1198",
+      "url": "/adab/chapters/48"
+    },
+    {
+      "no": "49",
+      "chapterNum": 49,
+      "title": "Mornings and evenings",
+      "titleAr": "كتاب الصباح والمساء",
+      "range": "Ahadith 1199 to 1204",
+      "url": "/adab/chapters/49"
+    },
+    {
+      "no": "52",
+      "chapterNum": 52,
+      "title": "Midday Naps",
+      "titleAr": "كتاب الْقَائِلَةِ",
+      "range": "Ahadith 1238 to 1243",
+      "url": "/adab/chapters/52"
+    },
+    {
+      "no": "54",
+      "chapterNum": 54,
+      "title": "Betting and similar pastimes",
+      "titleAr": "كتاب القمار ونحوه",
+      "range": "Ahadith 1259 to 1281",
+      "url": "/adab/chapters/54"
+    },
+    {
+      "no": "57",
+      "chapterNum": 57,
+      "title": "Anger",
+      "titleAr": "كتاب الْغَضَبِ",
+      "range": "Ahadith 1317 to 1322",
+      "url": "/adab/chapters/57"
+    }
+  ]
+}

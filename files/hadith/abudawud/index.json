@@ -1,0 +1,439 @@
+{
+  "slug": "abudawud",
+  "name": "Sunan Abi Dawud",
+  "nameAr": "سنن أبي داود",
+  "count": 5232,
+  "chapterCount": 43,
+  "chapters": [
+    "/abudawud/chapters/1",
+    "/abudawud/chapters/2",
+    "/abudawud/chapters/3",
+    "/abudawud/chapters/4",
+    "/abudawud/chapters/5",
+    "/abudawud/chapters/6",
+    "/abudawud/chapters/7",
+    "/abudawud/chapters/8",
+    "/abudawud/chapters/9",
+    "/abudawud/chapters/10",
+    "/abudawud/chapters/11",
+    "/abudawud/chapters/12",
+    "/abudawud/chapters/13",
+    "/abudawud/chapters/14",
+    "/abudawud/chapters/15",
+    "/abudawud/chapters/16",
+    "/abudawud/chapters/17",
+    "/abudawud/chapters/18",
+    "/abudawud/chapters/19",
+    "/abudawud/chapters/20",
+    "/abudawud/chapters/21",
+    "/abudawud/chapters/22",
+    "/abudawud/chapters/23",
+    "/abudawud/chapters/24",
+    "/abudawud/chapters/25",
+    "/abudawud/chapters/26",
+    "/abudawud/chapters/27",
+    "/abudawud/chapters/28",
+    "/abudawud/chapters/29",
+    "/abudawud/chapters/30",
+    "/abudawud/chapters/31",
+    "/abudawud/chapters/32",
+    "/abudawud/chapters/33",
+    "/abudawud/chapters/34",
+    "/abudawud/chapters/35",
+    "/abudawud/chapters/36",
+    "/abudawud/chapters/37",
+    "/abudawud/chapters/38",
+    "/abudawud/chapters/39",
+    "/abudawud/chapters/40",
+    "/abudawud/chapters/41",
+    "/abudawud/chapters/42",
+    "/abudawud/chapters/43"
+  ],
+  "heading": "Sunan Abi Dawud",
+  "headingAr": "سنن أبي داود",
+  "topicsHeading": "Sunan Abi Dawud list of books",
+  "introHtml": "<p><strong>Abu Dawood Sulayman ibn Ash'ath ibn Ishaq al Sijistani was an Arab who compiled Sunan Abu Dawood. He was born in Sijistan ,202 Hijri. He selected 5274 Hadith from 5,00,000.</strong></p>\r\n<p>His quest to study Hadith began at the age of 18. Among his teachers was Imam Ahmed ibn Hanbal. Imam Dhahabi said about him - He resembled Ahmad ibn Hanbal in manners, conduct and habits. Ahmed ibn Hanbal was well-known for his manners in speaking as well.</p>\r\n<p>There's a very interesting story when he hired a small boat to return back to shore just to reply to the person who sneezed and said Alhamdulillah. He explained that the person who sneezed could be the one whose supplications are accepted by Allah.</p>\r\n<p>Among his prominent students, was his own son <strong>Abu Bakr Abdullah ibn Abu Dawood, Imam Tirmidhi and Imam Nasai</strong>. He was glad that his own Ustaad Imam Ahmed ibn Hanbal narrated one Hadith from him in his collection.</p>\r\n<p>Ibrahim al Harabi said about his Sunan Abu Dawood, \"<strong>Hadith was made easy for Abu Dawood the way Hadid (iron) was made supple for Prophet Dawood</strong>\".</p>\r\n<p>Being a Faqih he made a point to pick those hadith which fell in the category of Fiqh and explained the fiqh through only one or two hadith. His outstanding contribution was - <strong>He summarised the long Hadith to save the fiqh lessons getting lost in the long narration</strong>. Whenever he included a weak narration he made a point to mention it.</p>\r\n<p><strong>Abu Dawood died in Basra in 275 Hijri.</strong></p>",
+  "introBlocks": [
+    {
+      "type": "p",
+      "text": "Abu Dawood Sulayman ibn Ash'ath ibn Ishaq al Sijistani was an Arab who compiled Sunan Abu Dawood. He was born in Sijistan ,202 Hijri. He selected 5274 Hadith from 5,00,000.",
+      "html": "<strong>Abu Dawood Sulayman ibn Ash'ath ibn Ishaq al Sijistani was an Arab who compiled Sunan Abu Dawood. He was born in Sijistan ,202 Hijri. He selected 5274 Hadith from 5,00,000.</strong>"
+    },
+    {
+      "type": "p",
+      "text": "His quest to study Hadith began at the age of 18. Among his teachers was Imam Ahmed ibn Hanbal. Imam Dhahabi said about him - He resembled Ahmad ibn Hanbal in manners, conduct and habits. Ahmed ibn Hanbal was well-known for his manners in speaking as well.",
+      "html": "His quest to study Hadith began at the age of 18. Among his teachers was Imam Ahmed ibn Hanbal. Imam Dhahabi said about him - He resembled Ahmad ibn Hanbal in manners, conduct and habits. Ahmed ibn Hanbal was well-known for his manners in speaking as well."
+    },
+    {
+      "type": "p",
+      "text": "There's a very interesting story when he hired a small boat to return back to shore just to reply to the person who sneezed and said Alhamdulillah. He explained that the person who sneezed could be the one whose supplications are accepted by Allah.",
+      "html": "There's a very interesting story when he hired a small boat to return back to shore just to reply to the person who sneezed and said Alhamdulillah. He explained that the person who sneezed could be the one whose supplications are accepted by Allah."
+    },
+    {
+      "type": "p",
+      "text": "Among his prominent students, was his own son Abu Bakr Abdullah ibn Abu Dawood, Imam Tirmidhi and Imam Nasai. He was glad that his own Ustaad Imam Ahmed ibn Hanbal narrated one Hadith from him in his collection.",
+      "html": "Among his prominent students, was his own son <strong>Abu Bakr Abdullah ibn Abu Dawood, Imam Tirmidhi and Imam Nasai</strong>. He was glad that his own Ustaad Imam Ahmed ibn Hanbal narrated one Hadith from him in his collection."
+    },
+    {
+      "type": "p",
+      "text": "Ibrahim al Harabi said about his Sunan Abu Dawood, \"Hadith was made easy for Abu Dawood the way Hadid (iron) was made supple for Prophet Dawood\".",
+      "html": "Ibrahim al Harabi said about his Sunan Abu Dawood, \"<strong>Hadith was made easy for Abu Dawood the way Hadid (iron) was made supple for Prophet Dawood</strong>\"."
+    },
+    {
+      "type": "p",
+      "text": "Being a Faqih he made a point to pick those hadith which fell in the category of Fiqh and explained the fiqh through only one or two hadith. His outstanding contribution was - He summarised the long Hadith to save the fiqh lessons getting lost in the long narration. Whenever he included a weak narration he made a point to mention it.",
+      "html": "Being a Faqih he made a point to pick those hadith which fell in the category of Fiqh and explained the fiqh through only one or two hadith. His outstanding contribution was - <strong>He summarised the long Hadith to save the fiqh lessons getting lost in the long narration</strong>. Whenever he included a weak narration he made a point to mention it."
+    },
+    {
+      "type": "p",
+      "text": "Abu Dawood died in Basra in 275 Hijri.",
+      "html": "<strong>Abu Dawood died in Basra in 275 Hijri.</strong>"
+    }
+  ],
+  "topics": [
+    {
+      "no": "01",
+      "chapterNum": 1,
+      "title": "Purification (Kitab Al-Taharah)",
+      "titleAr": "كتاب الطهارة",
+      "range": "Ahadith 1 to 390",
+      "url": "/abudawud/chapters/1"
+    },
+    {
+      "no": "02",
+      "chapterNum": 2,
+      "title": "Prayer (Kitab Al-Salat)",
+      "titleAr": "كتاب الصلاة",
+      "range": "Ahadith 391 to 1160",
+      "url": "/abudawud/chapters/2"
+    },
+    {
+      "no": "03",
+      "chapterNum": 3,
+      "title": "The Book Of The Prayer For Rain (Kitab al-Istisqa')",
+      "titleAr": "كتاب الاستسقاء",
+      "range": "Ahadith 1161 to 1197",
+      "url": "/abudawud/chapters/3"
+    },
+    {
+      "no": "04",
+      "chapterNum": 4,
+      "title": "Prayer (Kitab Al-Salat): Detailed Rules of Law about the Prayer during Journey",
+      "titleAr": "كتاب صلاة السفر",
+      "range": "Ahadith 1198 to 1249",
+      "url": "/abudawud/chapters/4"
+    },
+    {
+      "no": "05",
+      "chapterNum": 5,
+      "title": "Prayer (Kitab Al-Salat): Voluntary Prayers",
+      "titleAr": "كتاب التطوع",
+      "range": "Ahadith 1250 to 1370",
+      "url": "/abudawud/chapters/5"
+    },
+    {
+      "no": "06",
+      "chapterNum": 6,
+      "title": "Prayer (Kitab Al-Salat): Detailed Injunctions about Ramadan",
+      "titleAr": "كتاب شهر رمضان",
+      "range": "Ahadith 1371 to 1400",
+      "url": "/abudawud/chapters/6"
+    },
+    {
+      "no": "07",
+      "chapterNum": 7,
+      "title": "Prayer (Kitab Al-Salat): Prostration while reciting the Qur'an",
+      "titleAr": "كتاب سجود القرآن",
+      "range": "Ahadith 1401 to 1415",
+      "url": "/abudawud/chapters/7"
+    },
+    {
+      "no": "08",
+      "chapterNum": 8,
+      "title": "Prayer (Kitab Al-Salat): Detailed Injunctions about Witr",
+      "titleAr": "كتاب الوتر",
+      "range": "Ahadith 1416 to 1555",
+      "url": "/abudawud/chapters/8"
+    },
+    {
+      "no": "09",
+      "chapterNum": 9,
+      "title": "Zakat (Kitab Al-Zakat)",
+      "titleAr": "كتاب الزكاة",
+      "range": "Ahadith 1556 to 1700",
+      "url": "/abudawud/chapters/9"
+    },
+    {
+      "no": "10",
+      "chapterNum": 10,
+      "title": "The Book of Lost and Found Items",
+      "titleAr": "كتاب اللقطة",
+      "range": "Ahadith 1701 to 1720",
+      "url": "/abudawud/chapters/10"
+    },
+    {
+      "no": "11",
+      "chapterNum": 11,
+      "title": "The Rites of Hajj (Kitab Al-Manasik Wa'l-Hajj)",
+      "titleAr": "كتاب المناسك",
+      "range": "Ahadith 1721 to 2045",
+      "url": "/abudawud/chapters/11"
+    },
+    {
+      "no": "12",
+      "chapterNum": 12,
+      "title": "Marriage (Kitab Al-Nikah)",
+      "titleAr": "كتاب النكاح",
+      "range": "Ahadith 2046 to 2174",
+      "url": "/abudawud/chapters/12"
+    },
+    {
+      "no": "13",
+      "chapterNum": 13,
+      "title": "Divorce (Kitab Al-Talaq)",
+      "titleAr": "كتاب الطلاق",
+      "range": "Ahadith 2175 to 2312",
+      "url": "/abudawud/chapters/13"
+    },
+    {
+      "no": "14",
+      "chapterNum": 14,
+      "title": "Fasting (Kitab Al-Siyam)",
+      "titleAr": "كتاب الصوم",
+      "range": "Ahadith 2313 to 2476",
+      "url": "/abudawud/chapters/14"
+    },
+    {
+      "no": "15",
+      "chapterNum": 15,
+      "title": "Jihad (Kitab Al-Jihad)",
+      "titleAr": "كتاب الجهاد",
+      "range": "Ahadith 2477 to 2787",
+      "url": "/abudawud/chapters/15"
+    },
+    {
+      "no": "16",
+      "chapterNum": 16,
+      "title": "Sacrifice (Kitab Al-Dahaya)",
+      "titleAr": "كتاب الضحايا",
+      "range": "Ahadith 2788 to 2843",
+      "url": "/abudawud/chapters/16"
+    },
+    {
+      "no": "17",
+      "chapterNum": 17,
+      "title": "Game (Kitab Al-Said)",
+      "titleAr": "كتاب الصيد",
+      "range": "Ahadith 2844 to 2861",
+      "url": "/abudawud/chapters/17"
+    },
+    {
+      "no": "18",
+      "chapterNum": 18,
+      "title": "Wills (Kitab Al-Wasaya)",
+      "titleAr": "كتاب الوصايا",
+      "range": "Ahadith 2862 to 2884",
+      "url": "/abudawud/chapters/18"
+    },
+    {
+      "no": "19",
+      "chapterNum": 19,
+      "title": "Shares of Inheritance (Kitab Al-Fara'id)",
+      "titleAr": "كتاب الفرائض",
+      "range": "Ahadith 2885 to 2927",
+      "url": "/abudawud/chapters/19"
+    },
+    {
+      "no": "20",
+      "chapterNum": 20,
+      "title": "Tribute, Spoils, and Rulership (Kitab Al-Kharaj, Wal-Fai' Wal-Imarah)",
+      "titleAr": "كتاب الخراج والإمارة والفىء",
+      "range": "Ahadith 2928 to 3088",
+      "url": "/abudawud/chapters/20"
+    },
+    {
+      "no": "21",
+      "chapterNum": 21,
+      "title": "Funerals (Kitab Al-Jana'iz)",
+      "titleAr": "كتاب الجنائز",
+      "range": "Ahadith 3089 to 3241",
+      "url": "/abudawud/chapters/21"
+    },
+    {
+      "no": "22",
+      "chapterNum": 22,
+      "title": "Oaths and Vows (Kitab Al-Aiman Wa Al-Nudhur)",
+      "titleAr": "كتاب الأيمان والنذور",
+      "range": "Ahadith 3242 to 3325",
+      "url": "/abudawud/chapters/22"
+    },
+    {
+      "no": "23",
+      "chapterNum": 23,
+      "title": "Commercial Transactions (Kitab Al-Buyu)",
+      "titleAr": "كتاب البيوع",
+      "range": "Ahadith 3326 to 3415",
+      "url": "/abudawud/chapters/23"
+    },
+    {
+      "no": "24",
+      "chapterNum": 24,
+      "title": "Wages (Kitab Al-Ijarah)",
+      "titleAr": "كتاب الإجارة",
+      "range": "Ahadith 3416 to 3570",
+      "url": "/abudawud/chapters/24"
+    },
+    {
+      "no": "25",
+      "chapterNum": 25,
+      "title": "The Office of the Judge (Kitab Al-Aqdiyah)",
+      "titleAr": "كتاب الأقضية",
+      "range": "Ahadith 3571 to 3640",
+      "url": "/abudawud/chapters/25"
+    },
+    {
+      "no": "26",
+      "chapterNum": 26,
+      "title": "Knowledge (Kitab Al-Ilm)",
+      "titleAr": "كتاب العلم",
+      "range": "Ahadith 3641 to 3668",
+      "url": "/abudawud/chapters/26"
+    },
+    {
+      "no": "27",
+      "chapterNum": 27,
+      "title": "Drinks (Kitab Al-Ashribah)",
+      "titleAr": "كتاب الأشربة",
+      "range": "Ahadith 3669 to 3735",
+      "url": "/abudawud/chapters/27"
+    },
+    {
+      "no": "28",
+      "chapterNum": 28,
+      "title": "Foods (Kitab Al-At'imah)",
+      "titleAr": "كتاب الأطعمة",
+      "range": "Ahadith 3736 to 3854",
+      "url": "/abudawud/chapters/28"
+    },
+    {
+      "no": "29",
+      "chapterNum": 29,
+      "title": "Medicine (Kitab Al-Tibb)",
+      "titleAr": "كتاب الطب",
+      "range": "Ahadith 3855 to 3903",
+      "url": "/abudawud/chapters/29"
+    },
+    {
+      "no": "30",
+      "chapterNum": 30,
+      "title": "Divination and Omens (Kitab Al-Kahanah Wa Al-Tatayyur)",
+      "titleAr": "كتاب الكهانة و التطير",
+      "range": "Ahadith 3904 to 3925",
+      "url": "/abudawud/chapters/30"
+    },
+    {
+      "no": "31",
+      "chapterNum": 31,
+      "title": "The Book of Manumission of Slaves",
+      "titleAr": "كتاب العتق",
+      "range": "Ahadith 3926 to 3968",
+      "url": "/abudawud/chapters/31"
+    },
+    {
+      "no": "32",
+      "chapterNum": 32,
+      "title": "Dialects and Readings of the Qur'an (Kitab Al-Huruf Wa Al-Qira'at)",
+      "titleAr": "كتاب الحروف والقراءات",
+      "range": "Ahadith 3969 to 4008",
+      "url": "/abudawud/chapters/32"
+    },
+    {
+      "no": "33",
+      "chapterNum": 33,
+      "title": "Hot Baths (Kitab Al-Hammam)",
+      "titleAr": "كتاب الحمَّام",
+      "range": "Ahadith 4009 to 4019",
+      "url": "/abudawud/chapters/33"
+    },
+    {
+      "no": "34",
+      "chapterNum": 34,
+      "title": "Clothing (Kitab Al-Libas)",
+      "titleAr": "كتاب اللباس",
+      "range": "Ahadith 4020 to 4158",
+      "url": "/abudawud/chapters/34"
+    },
+    {
+      "no": "35",
+      "chapterNum": 35,
+      "title": "Combing the Hair (Kitab Al-Tarajjul)",
+      "titleAr": "كتاب الترجل",
+      "range": "Ahadith 4159 to 4213",
+      "url": "/abudawud/chapters/35"
+    },
+    {
+      "no": "36",
+      "chapterNum": 36,
+      "title": "Signet-Rings (Kitab Al-Khatam)",
+      "titleAr": "كتاب الخاتم",
+      "range": "Ahadith 4214 to 4239",
+      "url": "/abudawud/chapters/36"
+    },
+    {
+      "no": "37",
+      "chapterNum": 37,
+      "title": "Trials and Fierce Battles (Kitab Al-Fitan Wa Al-Malahim)",
+      "titleAr": "كتاب الفتن والملاحم",
+      "range": "Ahadith 4240 to 4278",
+      "url": "/abudawud/chapters/37"
+    },
+    {
+      "no": "38",
+      "chapterNum": 38,
+      "title": "The Promised Deliverer (Kitab Al-Mahdi)",
+      "titleAr": "كتاب المهدى",
+      "range": "Ahadith 4279 to 4290",
+      "url": "/abudawud/chapters/38"
+    },
+    {
+      "no": "39",
+      "chapterNum": 39,
+      "title": "Battles (Kitab Al-Malahim)",
+      "titleAr": "كتاب الملاحم",
+      "range": "Ahadith 4291 to 4350",
+      "url": "/abudawud/chapters/39"
+    },
+    {
+      "no": "40",
+      "chapterNum": 40,
+      "title": "Prescribed Punishments (Kitab Al-Hudud)",
+      "titleAr": "كتاب الحدود",
+      "range": "Ahadith 4351 to 4493",
+      "url": "/abudawud/chapters/40"
+    },
+    {
+      "no": "41",
+      "chapterNum": 41,
+      "title": "Types of Blood-Wit (Kitab Al-Diyat)",
+      "titleAr": "كتاب الديات",
+      "range": "Ahadith 4494 to 4595",
+      "url": "/abudawud/chapters/41"
+    },
+    {
+      "no": "42",
+      "chapterNum": 42,
+      "title": "Model Behavior of the Prophet (Kitab Al-Sunnah)",
+      "titleAr": "كتاب السنة",
+      "range": "Ahadith 4596 to 4772",
+      "url": "/abudawud/chapters/42"
+    },
+    {
+      "no": "43",
+      "chapterNum": 43,
+      "title": "General Behavior (Kitab Al-Adab)",
+      "titleAr": "كتاب الأدب",
+      "range": "Ahadith 4773 to 5274",
+      "url": "/abudawud/chapters/43"
+    }
+  ]
+}

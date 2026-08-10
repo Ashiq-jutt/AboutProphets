@@ -1,0 +1,510 @@
+{
+  "bookSlug": "targhib",
+  "chapterNum": 16,
+  "title": "Al-Targhib wal-Tarhib Book of Charity, Giving voluntary charity",
+  "topic": "Book of Charity",
+  "topicAr": "كتاب الصدقات",
+  "chapterTitles": [
+    "Al-Targhib wal-Tarhib",
+    "Chapter 16: Giving voluntary charity"
+  ],
+  "hadithCount": 23,
+  "hadiths": [
+    {
+      "number": 1,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.1",
+      "narration": "Al-Mundhiri recorded the following chapter in his book Al-Targhib wal-Tarhib:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "الترغيب في الصدقة والحث عليها"
+        },
+        {
+          "lang": "en",
+          "text": "Encouragement to give charity and hastening to it."
+        }
+      ],
+      "english": "Encouragement to give charity and hastening to it.",
+      "arabic": "الترغيب في الصدقة والحث عليها",
+      "grade": "",
+      "reference": "Source: al-Targhīb wal-Tarhīb 2/3"
+    },
+    {
+      "number": 2,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.2",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "مَا تَصَدَّقَ أَحَدٌ بِصَدَقَةٍ مِنْ طَيِّبٍ وَلَا يَقْبَلُ اللَّهُ إِلَّا الطَّيِّبَ إِلَّا أَخَذَهَا الرَّحْمَنُ بِيَمِينِهِ وَإِنْ كَانَتْ تَمْرَةً فَتَرْبُو فِي كَفِّ الرَّحْمَنِ حَتَّى تَكُونَ أَعْظَمَ مِنْ الْجَبَلِ كَمَا يُرَبِّي أَحَدُكُمْ فَلُوَّهُ أَوْ فَصِيلَهُ"
+        },
+        {
+          "lang": "en",
+          "text": "None gives charity from what is good, for Allah only accepts what is good, except that the Merciful takes it with his right hand. Even if it is a date, it is nurtured in the hand of the Merciful until it becomes greater than a mountain, just as one of you nurtures his young horse or camel."
+        }
+      ],
+      "english": "None gives charity from what is good, for Allah only accepts what is good, except that the Merciful takes it with his right hand. Even if it is a date, it is nurtured in the hand of the Merciful until it becomes greater than a mountain, just as one of you nurtures his young horse or camel.",
+      "arabic": "مَا تَصَدَّقَ أَحَدٌ بِصَدَقَةٍ مِنْ طَيِّبٍ وَلَا يَقْبَلُ اللَّهُ إِلَّا الطَّيِّبَ إِلَّا أَخَذَهَا الرَّحْمَنُ بِيَمِينِهِ وَإِنْ كَانَتْ تَمْرَةً فَتَرْبُو فِي كَفِّ الرَّحْمَنِ حَتَّى تَكُونَ أَعْظَمَ مِنْ الْجَبَلِ كَمَا يُرَبِّي أَحَدُكُمْ فَلُوَّهُ أَوْ فَصِيلَهُ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Muslim 1014"
+    },
+    {
+      "number": 3,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.3",
+      "narration": "Aisha reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ اللَّهَ لَيُرَبِّي لِأَحَدِكُمُ التَّمْرَةَ وَاللُّقْمَةَ كَمَا يُرَبِّي أَحَدُكُمْ فَلُوَّهُ أَوْ فَصِيلَهُ حَتَّى يَكُونَ مِثْلَ أُحُدٍ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, Allah will raise up a date or a morsel in charity, just as one of you raises his mare or his young, until it becomes like the mountain of Uhud."
+        }
+      ],
+      "english": "Verily, Allah will raise up a date or a morsel in charity, just as one of you raises his mare or his young, until it becomes like the mountain of Uhud.",
+      "arabic": "إِنَّ اللَّهَ لَيُرَبِّي لِأَحَدِكُمُ التَّمْرَةَ وَاللُّقْمَةَ كَمَا يُرَبِّي أَحَدُكُمْ فَلُوَّهُ أَوْ فَصِيلَهُ حَتَّى يَكُونَ مِثْلَ أُحُدٍ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Ibn Ḥibbān 3317"
+    },
+    {
+      "number": 4,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.4",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ وَمَا زَادَ اللَّهُ عَبْدًا بِعَفْوٍ إِلاَّ عِزًّا وَمَا تَوَاضَعَ أَحَدٌ لِلَّهِ إِلاَّ رَفَعَهُ اللَّهُ"
+        },
+        {
+          "lang": "en",
+          "text": "Charity does not decrease wealth, no one forgives another but that Allah increases his honor, and no one humbles himself for the sake of Allah but that Allah raises his status."
+        }
+      ],
+      "english": "Charity does not decrease wealth, no one forgives another but that Allah increases his honor, and no one humbles himself for the sake of Allah but that Allah raises his status.",
+      "arabic": "مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ وَمَا زَادَ اللَّهُ عَبْدًا بِعَفْوٍ إِلاَّ عِزًّا وَمَا تَوَاضَعَ أَحَدٌ لِلَّهِ إِلاَّ رَفَعَهُ اللَّهُ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Muslim 2588"
+    },
+    {
+      "number": 5,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.5",
+      "narration": "Aisha reported: They slaughtered a sheep and gave in charity from it. The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "مَا بَقِيَ مِنْهَا"
+        },
+        {
+          "lang": "en",
+          "text": "What remains of it?"
+        },
+        {
+          "lang": "en",
+          "text": "Aisha said, “Nothing remains but its shoulder.” The Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "بَقِيَ كُلُّهَا غَيْرَ كَتِفِهَا"
+        },
+        {
+          "lang": "en",
+          "text": "All of it endures but its shoulder."
+        }
+      ],
+      "english": "What remains of it? Aisha said, “Nothing remains but its shoulder.” The Prophet said: All of it endures but its shoulder.",
+      "arabic": "مَا بَقِيَ مِنْهَا بَقِيَ كُلُّهَا غَيْرَ كَتِفِهَا",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 2470"
+    },
+    {
+      "number": 6,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.6",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "يَقُولُ الْعَبْدُ مَالِي مَالِي إِنَّمَا لَهُ مِنْ مَالِهِ ثَلَاثٌ مَا أَكَلَ فَأَفْنَى أَوْ لَبِسَ فَأَبْلَى أَوْ أَعْطَى فَاقْتَنَى وَمَا سِوَى ذَلِكَ فَهُوَ ذَاهِبٌ وَتَارِكُهُ لِلنَّاسِ"
+        },
+        {
+          "lang": "en",
+          "text": "The servant says: My wealth, my wealth! Verily, he only gets three from his wealth: he eats and it perishes, or he wears clothes and they degrade, or he gives in charity and it is stored for him. Whatever is beyond this will depart him and be left behind for people."
+        }
+      ],
+      "english": "The servant says: My wealth, my wealth! Verily, he only gets three from his wealth: he eats and it perishes, or he wears clothes and they degrade, or he gives in charity and it is stored for him. Whatever is beyond this will depart him and be left behind for people.",
+      "arabic": "يَقُولُ الْعَبْدُ مَالِي مَالِي إِنَّمَا لَهُ مِنْ مَالِهِ ثَلَاثٌ مَا أَكَلَ فَأَفْنَى أَوْ لَبِسَ فَأَبْلَى أَوْ أَعْطَى فَاقْتَنَى وَمَا سِوَى ذَلِكَ فَهُوَ ذَاهِبٌ وَتَارِكُهُ لِلنَّاسِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Muslim 2959"
+    },
+    {
+      "number": 7,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.7",
+      "narration": "Ibn Mas’ud reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "أَيُّكُمْ مَالُ وَارِثِهِ أَحَبُّ إِلَيْهِ مِنْ مَالِهِ"
+        },
+        {
+          "lang": "en",
+          "text": "Which of you loves the wealth of his heirs more than his own wealth?"
+        },
+        {
+          "lang": "en",
+          "text": "They said, “O Messenger of Allah, there are none of us but his own wealth is more beloved to him.” The Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "فَإِنَّ مَالَهُ مَا قَدَّمَ وَمَالُ وَارِثِهِ مَا أَخَّرَ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, his true wealth is what he puts forward and the wealth of his heirs is what is left behind."
+        }
+      ],
+      "english": "Which of you loves the wealth of his heirs more than his own wealth? They said, “O Messenger of Allah, there are none of us but his own wealth is more beloved to him.” The Prophet said: Verily, his true wealth is what he puts forward and the wealth of his heirs is what is left behind.",
+      "arabic": "أَيُّكُمْ مَالُ وَارِثِهِ أَحَبُّ إِلَيْهِ مِنْ مَالِهِ فَإِنَّ مَالَهُ مَا قَدَّمَ وَمَالُ وَارِثِهِ مَا أَخَّرَ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 6077"
+    },
+    {
+      "number": 8,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.8",
+      "narration": "‘Adi ibn Hatim reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ فَمَنْ لَمْ يَجِدْ فَبِكَلِمَةٍ طَيِّبَةٍ"
+        },
+        {
+          "lang": "en",
+          "text": "Guard yourself from the Hellfire, even with half of a date in charity. If one cannot find it, then with a kind word."
+        }
+      ],
+      "english": "Guard yourself from the Hellfire, even with half of a date in charity. If one cannot find it, then with a kind word.",
+      "arabic": "اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ فَمَنْ لَمْ يَجِدْ فَبِكَلِمَةٍ طَيِّبَةٍ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 6195"
+    },
+    {
+      "number": 9,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.9",
+      "narration": "Abdullah ibn Mas’ud reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لِيَتَّقِ أَحَدُكُمْ وَجْهَهُ النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ"
+        },
+        {
+          "lang": "en",
+          "text": "Let one of you protect his face from the Hellfire, even with half of a date in charity."
+        }
+      ],
+      "english": "Let one of you protect his face from the Hellfire, even with half of a date in charity.",
+      "arabic": "لِيَتَّقِ أَحَدُكُمْ وَجْهَهُ النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Musnad Aḥmad 3679"
+    },
+    {
+      "number": 10,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.10",
+      "narration": "Aisha reported: The Messenger of Allah, peace and blessings be upon him, said to her:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "يَا عَائِشَةُ اسْتَتِرِي مِنَ النَّارِ وَلَوْ بِشِقِّ تَمْرَةٍ فَإِنَّهَا تَسُدُّ مِنَ الْجَائِعِ مَسَدَّهَا مِنَ الشَّبْعَانِ"
+        },
+        {
+          "lang": "en",
+          "text": "O Aisha, set up a barrier from the Hellfire, even with half of a date in charity, for it settles the hungry in place of the full."
+        }
+      ],
+      "english": "O Aisha, set up a barrier from the Hellfire, even with half of a date in charity, for it settles the hungry in place of the full.",
+      "arabic": "يَا عَائِشَةُ اسْتَتِرِي مِنَ النَّارِ وَلَوْ بِشِقِّ تَمْرَةٍ فَإِنَّهَا تَسُدُّ مِنَ الْجَائِعِ مَسَدَّهَا مِنَ الشَّبْعَانِ",
+      "grade": "Grade: Hasan",
+      "reference": "Source: Musnad Aḥmad 24501"
+    },
+    {
+      "number": 11,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.11",
+      "narration": "Jabir ibn Abdullah reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "يَا كَعْبُ بْنَ عُجْرَةَ الصَّلَاةُ قُرْبَانٌ وَالصَّوْمُ جُنَّةٌ وَالصَّدَقَةُ تُطْفِئُ الْخَطِيَّةَ كَمَا يُطْفِئُ الْمَاءُ النَّارَ"
+        },
+        {
+          "lang": "en",
+          "text": "O Ka’b ibn ‘Urjah, prayer brings one closer to Allah, fasting is a shield, and charity extinguishes sins just as water extinguishes fire."
+        }
+      ],
+      "english": "O Ka’b ibn ‘Urjah, prayer brings one closer to Allah, fasting is a shield, and charity extinguishes sins just as water extinguishes fire.",
+      "arabic": "يَا كَعْبُ بْنَ عُجْرَةَ الصَّلَاةُ قُرْبَانٌ وَالصَّوْمُ جُنَّةٌ وَالصَّدَقَةُ تُطْفِئُ الْخَطِيَّةَ كَمَا يُطْفِئُ الْمَاءُ النَّارَ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Ibn Ḥibbān 1723"
+    },
+    {
+      "number": 12,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.12",
+      "narration": "Mu’adh ibn Jabal reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "أَلَا أَدُلُّكَ عَلَى أَبْوَابِ الْخَيْرِ الصَّوْمُ جُنَّةٌ وَالصَّدَقَةُ تُطْفِئُ الْخَطِيئَةَ كَمَا يُطْفِئُ الْمَاءُ النَّارَ وَصَلَاةُ الرَّجُلِ مِنْ جَوْفِ اللَّيْلِ"
+        },
+        {
+          "lang": "en",
+          "text": "Shall I not tell you about the gates of goodness? Fasting is a shield, charity extinguishes sins as water extinguishes fire, and the prayer of a man in the late night."
+        },
+        {
+          "lang": "en",
+          "text": "And the Prophet recited the verse:"
+        },
+        {
+          "lang": "ar",
+          "text": "تَتَجَافَىٰ جُنُوبُهُمْ عَنِ الْمَضَاجِعِ يَدْعُونَ رَبَّهُمْ خَوْفًا وَطَمَعًا وَمِمَّا رَزَقْنَاهُمْ يُنفِقُونَ فَلَا تَعْلَمُ نَفْسٌ مَّا أُخْفِيَ لَهُم مِّن قُرَّةِ أَعْيُنٍ جَزَاءً بِمَا كَانُوا يَعْمَلُونَ"
+        },
+        {
+          "lang": "en",
+          "text": "They arise from their beds and supplicate to their Lord in fear and hope. They spend from what We have provided them, for no soul knows what has been hidden for them of comfort as reward for what they used to do. (32:16)"
+        }
+      ],
+      "english": "Shall I not tell you about the gates of goodness? Fasting is a shield, charity extinguishes sins as water extinguishes fire, and the prayer of a man in the late night. And the Prophet recited the verse: They arise from their beds and supplicate to their Lord in fear and hope. They spend from what We have provided them, for no soul knows what has been hidden for them of comfort as reward for what they used to do. (32:16)",
+      "arabic": "أَلَا أَدُلُّكَ عَلَى أَبْوَابِ الْخَيْرِ الصَّوْمُ جُنَّةٌ وَالصَّدَقَةُ تُطْفِئُ الْخَطِيئَةَ كَمَا يُطْفِئُ الْمَاءُ النَّارَ وَصَلَاةُ الرَّجُلِ مِنْ جَوْفِ اللَّيْلِ تَتَجَافَىٰ جُنُوبُهُمْ عَنِ الْمَضَاجِعِ يَدْعُونَ رَبَّهُمْ خَوْفًا وَطَمَعًا وَمِمَّا رَزَقْنَاهُمْ يُنفِقُونَ فَلَا تَعْلَمُ نَفْسٌ مَّا أُخْفِيَ لَهُم مِّن قُرَّةِ أَعْيُنٍ جَزَاءً بِمَا كَانُوا يَعْمَلُونَ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 2616"
+    },
+    {
+      "number": 13,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.13",
+      "narration": "Abu Kabshah reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "ثَلَاثَةٌ أُقْسِمُ عَلَيْهِنَّ وَأُحَدِّثُكُمْ حَدِيثًا فَاحْفَظُوهُ مَا نَقَصَ مَالُ عَبْدٍ مِنْ صَدَقَةٍ وَلَا ظُلِمَ عَبْدٌ مَظْلَمَةً فَصَبَرَ عَلَيْهَا إِلَّا زَادَهُ اللَّهُ عِزًّا وَلَا فَتَحَ عَبْدٌ بَابَ مَسْأَلَةٍ إِلَّا فَتَحَ اللَّهُ عَلَيْهِ بَابَ فَقْرٍ"
+        },
+        {
+          "lang": "en",
+          "text": "I swear an oath by Allah on three qualities and I will you about them, so memorize them: the wealth of a servant is not decreased by charity, a servant is not wronged by oppression and he endures it patiently but that Allah increases him in honor, and no servant opens the door of begging but that Allah opens for him the door of poverty."
+        }
+      ],
+      "english": "I swear an oath by Allah on three qualities and I will you about them, so memorize them: the wealth of a servant is not decreased by charity, a servant is not wronged by oppression and he endures it patiently but that Allah increases him in honor, and no servant opens the door of begging but that Allah opens for him the door of poverty.",
+      "arabic": "ثَلَاثَةٌ أُقْسِمُ عَلَيْهِنَّ وَأُحَدِّثُكُمْ حَدِيثًا فَاحْفَظُوهُ مَا نَقَصَ مَالُ عَبْدٍ مِنْ صَدَقَةٍ وَلَا ظُلِمَ عَبْدٌ مَظْلَمَةً فَصَبَرَ عَلَيْهَا إِلَّا زَادَهُ اللَّهُ عِزًّا وَلَا فَتَحَ عَبْدٌ بَابَ مَسْأَلَةٍ إِلَّا فَتَحَ اللَّهُ عَلَيْهِ بَابَ فَقْرٍ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 2325"
+    },
+    {
+      "number": 14,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.14",
+      "narration": "Abu Huraira reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "مَثَلُ الْبَخِيلِ وَالْمُنْفِقِ كَمَثَلِ رَجُلَيْنِ عَلَيْهِمَا جُبَّتَانِ مِنْ حَدِيدٍ مِنْ ثُدِيِّهِمَا إِلَى تَرَاقِيهِمَا فَأَمَّا الْمُنْفِقُ فَلَا يُنْفِقُ إِلَّا سَبَغَتْ أَوْ وَفَرَتْ عَلَى جِلْدِهِ حَتَّى تُخْفِيَ بَنَانَهُ وَتَعْفُوَ أَثَرَهُ وَأَمَّا الْبَخِيلُ فَلَا يُرِيدُ أَنْ يُنْفِقَ شَيْئًا إِلَّا لَزِقَتْ كُلُّ حَلْقَةٍ مَكَانَهَا فَهُوَ يُوَسِّعُهَا وَلَا تَتَّسِعُ"
+        },
+        {
+          "lang": "en",
+          "text": "The parable of the miser and the spender is that of two men clad in armor from their chests to their collars. As for the spender, he does not spend but that it extends or broadens over his skin until it cover the tips of his hands and feet. As for the miser, he does not want to spend anything but that every ring contracts in its place; he tries to loosen it but it will not."
+        }
+      ],
+      "english": "The parable of the miser and the spender is that of two men clad in armor from their chests to their collars. As for the spender, he does not spend but that it extends or broadens over his skin until it cover the tips of his hands and feet. As for the miser, he does not want to spend anything but that every ring contracts in its place; he tries to loosen it but it will not.",
+      "arabic": "مَثَلُ الْبَخِيلِ وَالْمُنْفِقِ كَمَثَلِ رَجُلَيْنِ عَلَيْهِمَا جُبَّتَانِ مِنْ حَدِيدٍ مِنْ ثُدِيِّهِمَا إِلَى تَرَاقِيهِمَا فَأَمَّا الْمُنْفِقُ فَلَا يُنْفِقُ إِلَّا سَبَغَتْ أَوْ وَفَرَتْ عَلَى جِلْدِهِ حَتَّى تُخْفِيَ بَنَانَهُ وَتَعْفُوَ أَثَرَهُ وَأَمَّا الْبَخِيلُ فَلَا يُرِيدُ أَنْ يُنْفِقَ شَيْئًا إِلَّا لَزِقَتْ كُلُّ حَلْقَةٍ مَكَانَهَا فَهُوَ يُوَسِّعُهَا وَلَا تَتَّسِعُ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 1375"
+    },
+    {
+      "number": 15,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.15",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "رَجُلٌ لَأَتَصَدَّقَنَّ بِصَدَقَةٍ فَخَرَجَ بِصَدَقَتِهِ فَوَضَعَهَا فِي يَدِ سَارِقٍ فَأَصْبَحُوا يَتَحَدَّثُونَ تُصُدِّقَ عَلَى سَارِقٍ فَقَالَ اللَّهُمَّ لَكَ الْحَمْدُ لَأَتَصَدَّقَنَّ بِصَدَقَةٍ فَخَرَجَ بِصَدَقَتِهِ فَوَضَعَهَا فِي يَدَيْ زَانِيَةٍ فَأَصْبَحُوا يَتَحَدَّثُونَ تُصُدِّقَ اللَّيْلَةَ عَلَى زَانِيَةٍ فَقَالَ اللَّهُمَّ لَكَ الْحَمْدُ عَلَى زَانِيَةٍ لَأَتَصَدَّقَنَّ بِصَدَقَةٍ فَخَرَجَ بِصَدَقَتِهِ فَوَضَعَهَا فِي يَدَيْ غَنِيٍّ فَأَصْبَحُوا يَتَحَدَّثُونَ تُصُدِّقَ عَلَى غَنِيٍّ فَقَالَ اللَّهُمَّ لَكَ الْحَمْدُ عَلَى سَارِقٍ وَعَلَى زَانِيَةٍ وَعَلَى غَنِيٍّ فَأُتِيَ فَقِيلَ لَهُ أَمَّا صَدَقَتُكَ عَلَى سَارِقٍ فَلَعَلَّهُ أَنْ يَسْتَعِفَّ عَنْ سَرِقَتِهِ وَأَمَّا الزَّانِيَةُ فَلَعَلَّهَا أَنْ تَسْتَعِفَّ عَنْ زِنَاهَا وَأَمَّا الْغَنِيُّ فَلَعَلَّهُ يَعْتَبِرُ فَيُنْفِقُ مِمَّا أَعْطَاهُ اللَّهُ"
+        },
+        {
+          "lang": "en",
+          "text": "A man intended to give charity, so he went out with his charity and placed it in the hands of a thief. In the morning, people were saying: Charity was given to a thief! The man said: O Allah, praise be to you! The man again intended to give charity, so he went out with his charity and placed it in the hands of an adulteress. In the morning, people were saying: Charity was given to an adulteress in the night! The man said: O Allah, praise be to you for the adulteress! The man again intended to give charity, so he went out with his charity and placed it in the hands of a wealthy person. In the morning, people were saying: Charity was given to a wealthy person! The man said: O Allah, praise be to you for the thief, the adulteress, and the wealthy person! Then, it came to him in a dream and it was said: As for your charity to the thief, perhaps it will cause him to give up stealing. As for the adulteress, perhaps it will cause her to give up adultery. As for the wealthy person, perhaps he will learn a lesson and spend in charity from what Allah has given him."
+        }
+      ],
+      "english": "A man intended to give charity, so he went out with his charity and placed it in the hands of a thief. In the morning, people were saying: Charity was given to a thief! The man said: O Allah, praise be to you! The man again intended to give charity, so he went out with his charity and placed it in the hands of an adulteress. In the morning, people were saying: Charity was given to an adulteress in the night! The man said: O Allah, praise be to you for the adulteress! The man again intended to give charity, so he went out with his charity and placed it in the hands of a wealthy person. In the morning, people were saying: Charity was given to a wealthy person! The man said: O Allah, praise be to you for the thief, the adulteress, and the wealthy person! Then, it came to him in a dream and it was said: As for your charity to the thief, perhaps it will cause him to give up stealing. As for the adulteress, perhaps it will cause her to give up adultery. As for the wealthy person, perhaps he will learn a lesson and spend in charity from what Allah has given him.",
+      "arabic": "رَجُلٌ لَأَتَصَدَّقَنَّ بِصَدَقَةٍ فَخَرَجَ بِصَدَقَتِهِ فَوَضَعَهَا فِي يَدِ سَارِقٍ فَأَصْبَحُوا يَتَحَدَّثُونَ تُصُدِّقَ عَلَى سَارِقٍ فَقَالَ اللَّهُمَّ لَكَ الْحَمْدُ لَأَتَصَدَّقَنَّ بِصَدَقَةٍ فَخَرَجَ بِصَدَقَتِهِ فَوَضَعَهَا فِي يَدَيْ زَانِيَةٍ فَأَصْبَحُوا يَتَحَدَّثُونَ تُصُدِّقَ اللَّيْلَةَ عَلَى زَانِيَةٍ فَقَالَ اللَّهُمَّ لَكَ الْحَمْدُ عَلَى زَانِيَةٍ لَأَتَصَدَّقَنَّ بِصَدَقَةٍ فَخَرَجَ بِصَدَقَتِهِ فَوَضَعَهَا فِي يَدَيْ غَنِيٍّ فَأَصْبَحُوا يَتَحَدَّثُونَ تُصُدِّقَ عَلَى غَنِيٍّ فَقَالَ اللَّهُمَّ لَكَ الْحَمْدُ عَلَى سَارِقٍ وَعَلَى زَانِيَةٍ وَعَلَى غَنِيٍّ فَأُتِيَ فَقِيلَ لَهُ أَمَّا صَدَقَتُكَ عَلَى سَارِقٍ فَلَعَلَّهُ أَنْ يَسْتَعِفَّ عَنْ سَرِقَتِهِ وَأَمَّا الزَّانِيَةُ فَلَعَلَّهَا أَنْ تَسْتَعِفَّ عَنْ زِنَاهَا وَأَمَّا الْغَنِيُّ فَلَعَلَّهُ يَعْتَبِرُ فَيُنْفِقُ مِمَّا أَعْطَاهُ اللَّهُ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 1355"
+    },
+    {
+      "number": 16,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.16",
+      "narration": "‘Uqbah ibn ‘Amir reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ الصَّدَقَةَ لَتُطْفِئُ عَنْ أَهْلِهَا حَرَّ الْقُبُورِ وَإِنَّمَا يَسْتَظِلُّ الْمُؤْمِنُ يَوْمَ الْقِيَامَةِ فِي ظِلِّ صَدَقَتِهِ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, charity will protect people from the heat in their graves. Verily, only the believer will be shaded on the Day of Resurrection in the shade of his charity."
+        }
+      ],
+      "english": "Verily, charity will protect people from the heat in their graves. Verily, only the believer will be shaded on the Day of Resurrection in the shade of his charity.",
+      "arabic": "إِنَّ الصَّدَقَةَ لَتُطْفِئُ عَنْ أَهْلِهَا حَرَّ الْقُبُورِ وَإِنَّمَا يَسْتَظِلُّ الْمُؤْمِنُ يَوْمَ الْقِيَامَةِ فِي ظِلِّ صَدَقَتِهِ",
+      "grade": "Grade: Hasan",
+      "reference": "Source: al-Mu’jam al-Kabīr 14223"
+    },
+    {
+      "number": 17,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.17",
+      "narration": "Marthad ibn Abdullah reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "ظِلُّ الْمُؤْمِنِ يَوْمَ الْقِيَامَةِ صَدَقَتُهُ"
+        },
+        {
+          "lang": "en",
+          "text": "The shade of the believer on the Day of Resurrection is his charity."
+        }
+      ],
+      "english": "The shade of the believer on the Day of Resurrection is his charity.",
+      "arabic": "ظِلُّ الْمُؤْمِنِ يَوْمَ الْقِيَامَةِ صَدَقَتُهُ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Musnad Aḥmad 23490"
+    },
+    {
+      "number": 18,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.18",
+      "narration": "‘Awf ibn Malik reported: The Messenger of Allah, peace and blessings be upon him, came to us in the mosque and he had a staff in his hand. A man among us had hung a bundle of brittle dates, so the Prophet started striking that bundle with his staff and he said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لَوْ شَاءَ رَبُّ هَذِهِ الصَّدَقَةِ تَصَدَّقَ بِأَطْيَبَ مِنْهَا إِنَّ رَبَّ هَذِهِ الصَّدَقَةِ يَأْكُلُ الْحَشَفَ يَوْمَ الْقِيَامَةِ"
+        },
+        {
+          "lang": "en",
+          "text": "If he wished he could have given better charity than this. Verily, the one who gave this in charity will eat brittle dates on the Day of Resurrection."
+        }
+      ],
+      "english": "If he wished he could have given better charity than this. Verily, the one who gave this in charity will eat brittle dates on the Day of Resurrection.",
+      "arabic": "لَوْ شَاءَ رَبُّ هَذِهِ الصَّدَقَةِ تَصَدَّقَ بِأَطْيَبَ مِنْهَا إِنَّ رَبَّ هَذِهِ الصَّدَقَةِ يَأْكُلُ الْحَشَفَ يَوْمَ الْقِيَامَةِ",
+      "grade": "Grade: Sahih li ghayrihi",
+      "reference": "Source: Sunan Abī Dāwūd 1608"
+    },
+    {
+      "number": 19,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.19",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "مَنْ جَمَعَ مَالًا حَرَامًا ثُمَّ تَصَدَّقَ بِهِ لَمْ يَكُنْ لَهُ فِيهِ أَجْرٌ وَكَانَ إِصْرُهُ عَلَيْهِ"
+        },
+        {
+          "lang": "en",
+          "text": "Whoever accumulates unlawful wealth and then gives it in charity, he will never be rewarded and the burden of sin will be upon him."
+        }
+      ],
+      "english": "Whoever accumulates unlawful wealth and then gives it in charity, he will never be rewarded and the burden of sin will be upon him.",
+      "arabic": "مَنْ جَمَعَ مَالًا حَرَامًا ثُمَّ تَصَدَّقَ بِهِ لَمْ يَكُنْ لَهُ فِيهِ أَجْرٌ وَكَانَ إِصْرُهُ عَلَيْهِ",
+      "grade": "Grade: Hasan",
+      "reference": "Source: Ṣaḥīḥ Ibn Ḥibbān 3367"
+    },
+    {
+      "number": 20,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.20",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "خَيْرُ الصَّدَقَةِ مَا كَانَ عَنْ ظَهْرِ غِنًى وَابْدَأْ بِمَنْ تَعُولُ"
+        },
+        {
+          "lang": "en",
+          "text": "The best charity is what you give when you are independent. You should start by spending on your dependents."
+        }
+      ],
+      "english": "The best charity is what you give when you are independent. You should start by spending on your dependents.",
+      "arabic": "خَيْرُ الصَّدَقَةِ مَا كَانَ عَنْ ظَهْرِ غِنًى وَابْدَأْ بِمَنْ تَعُولُ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 1360"
+    },
+    {
+      "number": 21,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.21",
+      "narration": "Abdullah ibn Umar reported: The Messenger of Allah, peace and blessings be upon him, said,",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "الْيَدُ الْعُلْيَا خَيْرٌ مِنْ الْيَدِ السُّفْلَى وَالْيَدُ الْعُلْيَا الْمُنْفِقَةُ وَالسُّفْلَى السَّائِلَةُ"
+        },
+        {
+          "lang": "en",
+          "text": "The upper hand is better than the lower hand. The upper hand is one that gives and the lower hand is one that takes."
+        }
+      ],
+      "english": "The upper hand is better than the lower hand. The upper hand is one that gives and the lower hand is one that takes.",
+      "arabic": "الْيَدُ الْعُلْيَا خَيْرٌ مِنْ الْيَدِ السُّفْلَى وَالْيَدُ الْعُلْيَا الْمُنْفِقَةُ وَالسُّفْلَى السَّائِلَةُ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 1362"
+    },
+    {
+      "number": 22,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.22",
+      "narration": "Abu Huraira reported: He said, “O Messenger of Allah, which charity is best?” The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "جُهْدُ الْمُقِلِّ وَابْدَأْ بِمَنْ تَعُولُ"
+        },
+        {
+          "lang": "en",
+          "text": "One with little property to give. Begin with your dependents."
+        }
+      ],
+      "english": "One with little property to give. Begin with your dependents.",
+      "arabic": "جُهْدُ الْمُقِلِّ وَابْدَأْ بِمَنْ تَعُولُ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan Abī Dāwūd 1677"
+    },
+    {
+      "number": 23,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 16.23",
+      "narration": "Umm Bujayd reported: She said, “O Messenger of Allah, the poor come to my door and I cannot find anything to give them.” The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنْ لَمْ تَجِدِي شَيْئًا تُعْطِينَهُ إِيَّاهُ إِلَّا ظِلْفًا مُحْرَقًا فَادْفَعِيهِ إِلَيْهِ فِي يَدِهِ"
+        },
+        {
+          "lang": "en",
+          "text": "If you can find nothing but a burnt trotter, hand it over to them."
+        }
+      ],
+      "english": "If you can find nothing but a burnt trotter, hand it over to them.",
+      "arabic": "إِنْ لَمْ تَجِدِي شَيْئًا تُعْطِينَهُ إِيَّاهُ إِلَّا ظِلْفًا مُحْرَقًا فَادْفَعِيهِ إِلَيْهِ فِي يَدِهِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 665"
+    }
+  ]
+}

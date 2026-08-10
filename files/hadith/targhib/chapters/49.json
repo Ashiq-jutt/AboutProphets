@@ -1,0 +1,558 @@
+{
+  "bookSlug": "targhib",
+  "chapterNum": 49,
+  "title": "Al-Targhib wal-Tarhib Book of Manners, Cursing human beings and animals",
+  "topic": "Book of Manners",
+  "topicAr": "كتاب الأدب",
+  "chapterTitles": [
+    "Al-Targhib wal-Tarhib",
+    "Chapter 49: Cursing human beings and animals"
+  ],
+  "hadithCount": 23,
+  "hadiths": [
+    {
+      "number": 1,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.1",
+      "narration": "Al-Mundhiri recorded the following chapter in his book Al-Targhib wal-Tarhib:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "الترهيب من السباب واللعن لا سيما لمعين آدمياً كان أو دابة وغيرهما والترهيب من سبّ الدهر"
+        },
+        {
+          "lang": "en",
+          "text": "Discouragement from disparaging and cursing, especially if it is a specific human being, an animal, or anything else, and discouragement of cursing time."
+        }
+      ],
+      "english": "Discouragement from disparaging and cursing, especially if it is a specific human being, an animal, or anything else, and discouragement of cursing time.",
+      "arabic": "الترهيب من السباب واللعن لا سيما لمعين آدمياً كان أو دابة وغيرهما والترهيب من سبّ الدهر",
+      "grade": "",
+      "reference": "Source: al-Targhīb wal-Tarhīb 3/466"
+    },
+    {
+      "number": 2,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.2",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "الْمُسْتَبَّانِ مَا قَالَا فَعَلَى الْبَادِئِ مَا لَمْ يَعْتَدِ الْمَظْلُومُ"
+        },
+        {
+          "lang": "en",
+          "text": "If two people exchange harsh words, it is against the instigator as long as the one wronged does not transgress."
+        },
+        {
+          "lang": "en",
+          "text": "In another narration, the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "مِنْ الْكَبَائِرِ السَّبَّتَانِ بِالسَّبَّةِ"
+        },
+        {
+          "lang": "en",
+          "text": "Among major sins is to insult twice in response to one insult."
+        }
+      ],
+      "english": "If two people exchange harsh words, it is against the instigator as long as the one wronged does not transgress. In another narration, the Prophet said: Among major sins is to insult twice in response to one insult.",
+      "arabic": "الْمُسْتَبَّانِ مَا قَالَا فَعَلَى الْبَادِئِ مَا لَمْ يَعْتَدِ الْمَظْلُومُ مِنْ الْكَبَائِرِ السَّبَّتَانِ بِالسَّبَّةِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Muslim 2587"
+    },
+    {
+      "number": 3,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.3",
+      "narration": "Abdullah ibn Mas’ud reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "سِبَابُ الْمُسْلِمِ فُسُوقٌ وَقِتَالُهُ كُفْرٌ"
+        },
+        {
+          "lang": "en",
+          "text": "Disparaging a Muslim is an act of wickedness, and fighting him is an act of unbelief."
+        }
+      ],
+      "english": "Disparaging a Muslim is an act of wickedness, and fighting him is an act of unbelief.",
+      "arabic": "سِبَابُ الْمُسْلِمِ فُسُوقٌ وَقِتَالُهُ كُفْرٌ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 6665"
+    },
+    {
+      "number": 4,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.4",
+      "narration": "Abdullah ibn Amr reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "سِبَابُ الْمُؤْمِنِ كَالْمُشْرِفِ عَلَى الْهَلَكَةِ"
+        },
+        {
+          "lang": "en",
+          "text": "Cursing a believer is like being on the brink of destruction."
+        }
+      ],
+      "english": "Cursing a believer is like being on the brink of destruction.",
+      "arabic": "سِبَابُ الْمُؤْمِنِ كَالْمُشْرِفِ عَلَى الْهَلَكَةِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Kashf al-Astār 1914"
+    },
+    {
+      "number": 5,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.5",
+      "narration": "‘Iyad ibn Himar reported: I said, “O Messenger of Allah, what do you think of a man who insults me in a gathering beneath me and I reciprocate him. Is there any blame on me?” The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "الْمُسْتَبَّانِ شَيْطَانَانِ يَتَهَاتَرَانِ وَيَتَكَاذَبَانِ"
+        },
+        {
+          "lang": "en",
+          "text": "Two people who insult each other are like two devils accusing and denouncing each other."
+        }
+      ],
+      "english": "Two people who insult each other are like two devils accusing and denouncing each other.",
+      "arabic": "الْمُسْتَبَّانِ شَيْطَانَانِ يَتَهَاتَرَانِ وَيَتَكَاذَبَانِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: al-Adab al-Mufrad 428"
+    },
+    {
+      "number": 6,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.6",
+      "narration": "Jabir ibn Sulaym reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنْ امْرُؤٌ شَتَمَكَ وَعَيَّرَكَ بِمَا يَعْلَمُ فِيكَ فَلَا تُعَيِّرْهُ بِمَا تَعْلَمُ فِيهِ فَإِنَّمَا وَبَالُ ذَلِكَ عَلَيْهِ"
+        },
+        {
+          "lang": "en",
+          "text": "If a man insults you and disparages you for what he knows about you, do not disparage him for what you know about him. Verily, the penalty will only be against him."
+        },
+        {
+          "lang": "en",
+          "text": "In another narration, the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "فَيَكُونَ لَكَ أَجْرُهُ وَعَلَيْهِ إِثْمُهُ وَلَا تَشْتُمَنَّ أَحَدًا"
+        },
+        {
+          "lang": "en",
+          "text": "You will have his reward and he will have your sin. Thus, do not insult anyone."
+        }
+      ],
+      "english": "If a man insults you and disparages you for what he knows about you, do not disparage him for what you know about him. Verily, the penalty will only be against him. In another narration, the Prophet said: You will have his reward and he will have your sin. Thus, do not insult anyone.",
+      "arabic": "إِنْ امْرُؤٌ شَتَمَكَ وَعَيَّرَكَ بِمَا يَعْلَمُ فِيكَ فَلَا تُعَيِّرْهُ بِمَا تَعْلَمُ فِيهِ فَإِنَّمَا وَبَالُ ذَلِكَ عَلَيْهِ فَيَكُونَ لَكَ أَجْرُهُ وَعَلَيْهِ إِثْمُهُ وَلَا تَشْتُمَنَّ أَحَدًا",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan Abī Dāwūd 4084"
+    },
+    {
+      "number": 7,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.7",
+      "narration": "Abdullah ibn Amr reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ مِنْ أَكْبَرِ الْكَبَائِرِ أَنْ يَلْعَنَ الرَّجُلُ وَالِدَيْهِ"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, one of the major sins is that a man curses his own parents."
+        },
+        {
+          "lang": "en",
+          "text": "It was said, “O Messenger of Allah, how can a man curse his own parents?” The Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "يَسُبُّ الرَّجُلُ أَبَا الرَّجُلِ فَيَسُبُّ أَبَاهُ وَيَسُبُّ أُمَّهُ"
+        },
+        {
+          "lang": "en",
+          "text": "He insults the father of another man and then that man insults his father and his mother."
+        }
+      ],
+      "english": "Verily, one of the major sins is that a man curses his own parents. It was said, “O Messenger of Allah, how can a man curse his own parents?” The Prophet said: He insults the father of another man and then that man insults his father and his mother.",
+      "arabic": "إِنَّ مِنْ أَكْبَرِ الْكَبَائِرِ أَنْ يَلْعَنَ الرَّجُلُ وَالِدَيْهِ يَسُبُّ الرَّجُلُ أَبَا الرَّجُلِ فَيَسُبُّ أَبَاهُ وَيَسُبُّ أُمَّهُ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 5628"
+    },
+    {
+      "number": 8,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.8",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لَا يَنْبَغِي لِصِدِّيقٍ أَنْ يَكُونَ لَعَّانًا"
+        },
+        {
+          "lang": "en",
+          "text": "It is not befitting the truthful that they are in the habit of cursing others."
+        },
+        {
+          "lang": "en",
+          "text": "In another narration, the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "لا يَجْتَمعُ أنْ تكونوا لعَّانِينَ صِدِّيقينَ"
+        },
+        {
+          "lang": "en",
+          "text": "You cannot be both in the habit of cursing and truthful."
+        }
+      ],
+      "english": "It is not befitting the truthful that they are in the habit of cursing others. In another narration, the Prophet said: You cannot be both in the habit of cursing and truthful.",
+      "arabic": "لَا يَنْبَغِي لِصِدِّيقٍ أَنْ يَكُونَ لَعَّانًا لا يَجْتَمعُ أنْ تكونوا لعَّانِينَ صِدِّيقينَ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Muslim 2597"
+    },
+    {
+      "number": 9,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.9",
+      "narration": "Aisha reported: Abu Bakr once cursed some of his slaves. The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "يَا أَبَا بَكْرٍ اللَّعَّانِينَ وَالصِّدِّيقِينَ&rlm; كَلاَّ وَرَبِّ الْكَعْبَةِ"
+        },
+        {
+          "lang": "en",
+          "text": "O Abu Bakr! Those who curse, or those who are true? No, by the Lord of the Ka’bah!"
+        },
+        {
+          "lang": "en",
+          "text": "The Prophet said it two or three times. On that day, Abu Bakr freed some of his slaves. Then, the Prophet came to him and he said:"
+        },
+        {
+          "lang": "ar",
+          "text": "لا أَعُودُ"
+        },
+        {
+          "lang": "en",
+          "text": "Do not do it again."
+        }
+      ],
+      "english": "O Abu Bakr! Those who curse, or those who are true? No, by the Lord of the Ka’bah! The Prophet said it two or three times. On that day, Abu Bakr freed some of his slaves. Then, the Prophet came to him and he said: Do not do it again.",
+      "arabic": "يَا أَبَا بَكْرٍ اللَّعَّانِينَ وَالصِّدِّيقِينَ&rlm; كَلاَّ وَرَبِّ الْكَعْبَةِ لا أَعُودُ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: al-Adab al-Mufrad 319"
+    },
+    {
+      "number": 10,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.10",
+      "narration": "Abu Darda reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لَا يَكُونُ اللَّعَّانُونَ شُفَعَاءَ وَلَا شُهَدَاءَ يَوْمَ الْقِيَامَةِ"
+        },
+        {
+          "lang": "en",
+          "text": "Those in the habit of cursing others will not be intercessors or witnesses on the Day of Resurrection."
+        }
+      ],
+      "english": "Those in the habit of cursing others will not be intercessors or witnesses on the Day of Resurrection.",
+      "arabic": "لَا يَكُونُ اللَّعَّانُونَ شُفَعَاءَ وَلَا شُهَدَاءَ يَوْمَ الْقِيَامَةِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Muslim 2595"
+    },
+    {
+      "number": 11,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.11",
+      "narration": "Abdullah ibn Mas’ud reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لَيْسَ الْمُؤْمِنُ بِالطَّعَّانِ وَلَا اللَّعَّانِ وَلَا الْفَاحِشِ وَلَا الْبَذِيءِ"
+        },
+        {
+          "lang": "en",
+          "text": "The believer does not insult others, he does not curse others, he is not vulgar, and he is not shameless."
+        }
+      ],
+      "english": "The believer does not insult others, he does not curse others, he is not vulgar, and he is not shameless.",
+      "arabic": "لَيْسَ الْمُؤْمِنُ بِالطَّعَّانِ وَلَا اللَّعَّانِ وَلَا الْفَاحِشِ وَلَا الْبَذِيءِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 1977"
+    },
+    {
+      "number": 12,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.12",
+      "narration": "Ibn Umar reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لَا يَكُونُ الْمُؤْمِنُ لَعَّانًا"
+        },
+        {
+          "lang": "en",
+          "text": "The believer is not in the habit of cursing."
+        },
+        {
+          "lang": "en",
+          "text": "In another narration, the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "لَا يَنْبَغِي لِلْمُؤْمِنِ أَنْ يَكُونَ لَعَّانًا"
+        },
+        {
+          "lang": "en",
+          "text": "It is not befitting a believer to be in the habit of cursing."
+        }
+      ],
+      "english": "The believer is not in the habit of cursing. In another narration, the Prophet said: It is not befitting a believer to be in the habit of cursing.",
+      "arabic": "لَا يَكُونُ الْمُؤْمِنُ لَعَّانًا لَا يَنْبَغِي لِلْمُؤْمِنِ أَنْ يَكُونَ لَعَّانًا",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 2019"
+    },
+    {
+      "number": 13,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.13",
+      "narration": "Jurmuz ibn Aws reported: I said, “O Messenger of Allah, instruct me.” The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "أُوصِيكَ أَنْ لا تَكُونَ لَعَّانًا"
+        },
+        {
+          "lang": "en",
+          "text": "I advise you not to be in the habit cursing."
+        }
+      ],
+      "english": "I advise you not to be in the habit cursing.",
+      "arabic": "أُوصِيكَ أَنْ لا تَكُونَ لَعَّانًا",
+      "grade": "Grade: Sahih",
+      "reference": "Source: al-Mu’jam al-Kabīr 2137"
+    },
+    {
+      "number": 14,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.14",
+      "narration": "Samurah ibn Jundab reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لَا تَلَاعَنُوا بِلَعْنَةِ اللَّهِ وَلَا بِغَضَبِهِ وَلَا بِالنَّارِ"
+        },
+        {
+          "lang": "en",
+          "text": "Do not curse each other with the curse of Allah, nor his wrath, nor the Hellfire."
+        }
+      ],
+      "english": "Do not curse each other with the curse of Allah, nor his wrath, nor the Hellfire.",
+      "arabic": "لَا تَلَاعَنُوا بِلَعْنَةِ اللَّهِ وَلَا بِغَضَبِهِ وَلَا بِالنَّارِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 1976"
+    },
+    {
+      "number": 15,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.15",
+      "narration": "Thabit ibn al-Dahhak reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لَعْنُ الْمُؤْمِنِ كَقَتْلِهِ وَمَنْ رَمَى مُؤْمِنًا بِكُفْرٍ فَهُوَ كَقَتْلِهِ"
+        },
+        {
+          "lang": "en",
+          "text": "Cursing a believer is like killing him, and accusing a believer of unbelief is like killing him."
+        }
+      ],
+      "english": "Cursing a believer is like killing him, and accusing a believer of unbelief is like killing him.",
+      "arabic": "لَعْنُ الْمُؤْمِنِ كَقَتْلِهِ وَمَنْ رَمَى مُؤْمِنًا بِكُفْرٍ فَهُوَ كَقَتْلِهِ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 5754"
+    },
+    {
+      "number": 16,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.16",
+      "narration": "Yazid ibn Abi ‘Ubayd reported: Salamah ibn al-Akwa’, may Allah be pleased with him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "كُنَّا إِذَا رَأَيْنَا الرَّجُلَ يَلْعَنُ أَخَاهُ رَأَيْنَا أَنَّهُ قَدْ أَتَى بَابًا مِنَ الْكَبَائِرِ"
+        },
+        {
+          "lang": "en",
+          "text": "If we saw a man curse his brother, we considered it as if he had come to a door of mortal sin."
+        }
+      ],
+      "english": "If we saw a man curse his brother, we considered it as if he had come to a door of mortal sin.",
+      "arabic": "كُنَّا إِذَا رَأَيْنَا الرَّجُلَ يَلْعَنُ أَخَاهُ رَأَيْنَا أَنَّهُ قَدْ أَتَى بَابًا مِنَ الْكَبَائِرِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: al-Mu’jam al-Awsaṭ 6670"
+    },
+    {
+      "number": 17,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.17",
+      "narration": "إِنَّ الْعَبْدَ إِذَا لَعَنَ شَيْئًا صَعِدَتْ اللَّعْنَةُ إِلَى السَّمَاءِ فَتُغْلَقُ أَبْوَابُ السَّمَاءِ دُونَهَا ثُمَّ تَهْبِطُ إِلَى الْأَرْضِ فَتُغْلَقُ أَبْوَابُهَا دُونَهَا ثُمَّ تَأْخُذُ يَمِينًا وَشِمَالًا فَإِذَا لَمْ تَجِدْ مَسَاغًا رَجَعَتْ إِلَى الَّذِي لُعِنَ فَإِنْ كَانَ لِذَلِكَ أَهْلًا وَإِلَّا رَجَعَتْ إِلَى قَائِلِهَا",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِنَّ الْعَبْدَ إِذَا لَعَنَ شَيْئًا صَعِدَتْ اللَّعْنَةُ إِلَى السَّمَاءِ فَتُغْلَقُ أَبْوَابُ السَّمَاءِ دُونَهَا ثُمَّ تَهْبِطُ إِلَى الْأَرْضِ فَتُغْلَقُ أَبْوَابُهَا دُونَهَا ثُمَّ تَأْخُذُ يَمِينًا وَشِمَالًا فَإِذَا لَمْ تَجِدْ مَسَاغًا رَجَعَتْ إِلَى الَّذِي لُعِنَ فَإِنْ كَانَ لِذَلِكَ أَهْلًا وَإِلَّا رَجَعَتْ إِلَى قَائِلِهَا"
+        },
+        {
+          "lang": "en",
+          "text": "Verily, when a servant curses something, the curse rises to the heaven and the gates of heaven close upon it. It turns right and left and if it does not find a place to go, it will return to that which was cursed, only if it deserved to be curse; otherwise the curse will return upon the one who made it."
+        }
+      ],
+      "english": "Verily, when a servant curses something, the curse rises to the heaven and the gates of heaven close upon it. It turns right and left and if it does not find a place to go, it will return to that which was cursed, only if it deserved to be curse; otherwise the curse will return upon the one who made it.",
+      "arabic": "إِنَّ الْعَبْدَ إِذَا لَعَنَ شَيْئًا صَعِدَتْ اللَّعْنَةُ إِلَى السَّمَاءِ فَتُغْلَقُ أَبْوَابُ السَّمَاءِ دُونَهَا ثُمَّ تَهْبِطُ إِلَى الْأَرْضِ فَتُغْلَقُ أَبْوَابُهَا دُونَهَا ثُمَّ تَأْخُذُ يَمِينًا وَشِمَالًا فَإِذَا لَمْ تَجِدْ مَسَاغًا رَجَعَتْ إِلَى الَّذِي لُعِنَ فَإِنْ كَانَ لِذَلِكَ أَهْلًا وَإِلَّا رَجَعَتْ إِلَى قَائِلِهَا",
+      "grade": "Grade: Hasan",
+      "reference": "Source: Sunan Abī Dāwūd 4905"
+    },
+    {
+      "number": 18,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.18",
+      "narration": "Abdullah ibn Mas’ud reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِذَا وُجِّهَتْ اللَّعْنَةُ تَوَجَّهَتْ إِلَى مَنْ وُجِّهَتْ إِلَيْهِ فَإِنْ وَجَدَتْ فِيهِ مَسْلَكًا وَوَجَدَتْ سَبِيلًا حَلَّتْ بِهِ وَإِلَّا جَاءَتْ إِلَى رَبِّهَا فَقَالَتْ يَا رَبِّ إِنَّ فُلَانًا وَجَّهَنِي إِلَى فُلَانٍ وَإِنِّي لَمْ أَجِدْ عَلَيْهِ سَبِيلًا وَلَمْ أَجِدْ فِيهِ مَسْلَكًا فَمَا تَأْمُرُنِي فَقَالَ ارْجِعِي مِنْ حَيْثُ جِئْتِ"
+        },
+        {
+          "lang": "en",
+          "text": "When a curse is uttered, it is directed to the one for whom it was uttered. If it finds a path and a way, it is allowed to proceed. Otherwise, it returns to its Lord and it says: O Lord, such a person directed me to another but I did not find a way and a path, so what do you command? Allah will say: Return from where you came."
+        }
+      ],
+      "english": "When a curse is uttered, it is directed to the one for whom it was uttered. If it finds a path and a way, it is allowed to proceed. Otherwise, it returns to its Lord and it says: O Lord, such a person directed me to another but I did not find a way and a path, so what do you command? Allah will say: Return from where you came.",
+      "arabic": "إِذَا وُجِّهَتْ اللَّعْنَةُ تَوَجَّهَتْ إِلَى مَنْ وُجِّهَتْ إِلَيْهِ فَإِنْ وَجَدَتْ فِيهِ مَسْلَكًا وَوَجَدَتْ سَبِيلًا حَلَّتْ بِهِ وَإِلَّا جَاءَتْ إِلَى رَبِّهَا فَقَالَتْ يَا رَبِّ إِنَّ فُلَانًا وَجَّهَنِي إِلَى فُلَانٍ وَإِنِّي لَمْ أَجِدْ عَلَيْهِ سَبِيلًا وَلَمْ أَجِدْ فِيهِ مَسْلَكًا فَمَا تَأْمُرُنِي فَقَالَ ارْجِعِي مِنْ حَيْثُ جِئْتِ",
+      "grade": "Grade: Jayyid",
+      "reference": "Source: Musnad Aḥmad 4026"
+    },
+    {
+      "number": 19,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.19",
+      "narration": "‘Imran ibn Husayn reported: We were with the Messenger of Allah, peace and blessings be upon him, during one of his journeys and a woman from the Ansar was on a camel. She disparaged it and cursed it. When the Prophet heard it, he said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "خُذُوا مَا عَلَيْهَا وَدَعُوهَا فَإِنَّهَا مَلْعُونَةٌ"
+        },
+        {
+          "lang": "en",
+          "text": "Unload the camel and set it free, for it has been cursed."
+        }
+      ],
+      "english": "Unload the camel and set it free, for it has been cursed.",
+      "arabic": "خُذُوا مَا عَلَيْهَا وَدَعُوهَا فَإِنَّهَا مَلْعُونَةٌ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Muslim 2595"
+    },
+    {
+      "number": 20,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.20",
+      "narration": "Anas reported: A man was riding with the Prophet, peace and blessings be upon him, and he cursed his camel. The Prophet said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "يَا عَبْدَ اللَّهِ لا تَسِرْ مَعَنَا عَلَى بَعِيرٍ مَلْعُونٍ"
+        },
+        {
+          "lang": "en",
+          "text": "O servant of Allah, do not ride with us upon a cursed camel."
+        }
+      ],
+      "english": "O servant of Allah, do not ride with us upon a cursed camel.",
+      "arabic": "يَا عَبْدَ اللَّهِ لا تَسِرْ مَعَنَا عَلَى بَعِيرٍ مَلْعُونٍ",
+      "grade": "Grade: Jayyid",
+      "reference": "Source: Musnad Abī Ya’lá 3565"
+    },
+    {
+      "number": 21,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.21",
+      "narration": "Abu Huraira reported: The Prophet, peace and blessings be upon him, was riding on a journey and a man cursed his she-camel. The Prophet said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "أَيْنَ صَاحِبُ النَّاقَةِ"
+        },
+        {
+          "lang": "en",
+          "text": "Where is the owner of the she-camel?"
+        },
+        {
+          "lang": "en",
+          "text": "The man said, “It is me.” The Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "أَخِّرْهَا فَقَدْ أُجِبْتَ فِيهَا"
+        },
+        {
+          "lang": "en",
+          "text": "Leave her behind, for your curse has been answered."
+        }
+      ],
+      "english": "Where is the owner of the she-camel? The man said, “It is me.” The Prophet said: Leave her behind, for your curse has been answered.",
+      "arabic": "أَيْنَ صَاحِبُ النَّاقَةِ أَخِّرْهَا فَقَدْ أُجِبْتَ فِيهَا",
+      "grade": "Grade: Sahih li ghayrihi",
+      "reference": "Source: Musnad Aḥmad 9238"
+    },
+    {
+      "number": 22,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.22",
+      "narration": "Zayd ibn Khalid reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لَا تَسُبُّوا الدِّيكَ فَإِنَّهُ يُوقِظُ لِلصَّلَاةِ"
+        },
+        {
+          "lang": "en",
+          "text": "Do not disparage the rooster, as it wakes you up for prayer."
+        }
+      ],
+      "english": "Do not disparage the rooster, as it wakes you up for prayer.",
+      "arabic": "لَا تَسُبُّوا الدِّيكَ فَإِنَّهُ يُوقِظُ لِلصَّلَاةِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan Abī Dāwūd 5101"
+    },
+    {
+      "number": 23,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 49.23",
+      "narration": "Ibn Abbas reported: A man cursed the wind in front of the Prophet, peace and blessings be upon him. The Prophet said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لَا تَلْعَنْ الرِّيحَ فَإِنَّهَا مَأْمُورَةٌ وَإِنَّهُ مَنْ لَعَنَ شَيْئًا لَيْسَ لَهُ بِأَهْلٍ رَجَعَتْ اللَّعْنَةُ عَلَيْهِ"
+        },
+        {
+          "lang": "en",
+          "text": "Do not curse the wind, for it only acts as it was commanded. Verily, whoever curses anything that does not deserve it, the curse will backfire against him."
+        }
+      ],
+      "english": "Do not curse the wind, for it only acts as it was commanded. Verily, whoever curses anything that does not deserve it, the curse will backfire against him.",
+      "arabic": "لَا تَلْعَنْ الرِّيحَ فَإِنَّهَا مَأْمُورَةٌ وَإِنَّهُ مَنْ لَعَنَ شَيْئًا لَيْسَ لَهُ بِأَهْلٍ رَجَعَتْ اللَّعْنَةُ عَلَيْهِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 1978"
+    }
+  ]
+}

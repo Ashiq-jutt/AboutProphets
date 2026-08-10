@@ -1,0 +1,338 @@
+{
+  "bookSlug": "targhib",
+  "chapterNum": 15,
+  "title": "Al-Targhib wal-Tarhib Book of Charity, Paying obligatory charity (zakat)",
+  "topic": "Book of Charity",
+  "topicAr": "كتاب الصدقات",
+  "chapterTitles": [
+    "Al-Targhib wal-Tarhib",
+    "Chapter 15: Paying obligatory charity (zakat)"
+  ],
+  "hadithCount": 15,
+  "hadiths": [
+    {
+      "number": 1,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 15.1",
+      "narration": "Al-Mundhiri recorded the following chapter in his book Al-Targhib wal-Tarhib:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "الترغيب في أداء الزكاة وتأكيد وجوبها"
+        },
+        {
+          "lang": "en",
+          "text": "Encouragement to pay alms (zakat) and emphasizing its obligation."
+        }
+      ],
+      "english": "Encouragement to pay alms (zakat) and emphasizing its obligation.",
+      "arabic": "الترغيب في أداء الزكاة وتأكيد وجوبها",
+      "grade": "",
+      "reference": "Source: al-Targhīb wal-Tarhīb 1/514"
+    },
+    {
+      "number": 2,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 15.2",
+      "narration": "Ibn Umar reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ عَلَى أَنْ يُعْبَدَ اللَّهُ وَيُكْفَرَ بِمَا دُونَهُ وَإِقَامِ الصَّلَاةِ وَإِيتَاءِ الزَّكَاةِ وَحَجِّ الْبَيْتِ وَصَوْمِ رَمَضَانَ"
+        },
+        {
+          "lang": "en",
+          "text": "Islam is built upon five: to worship Allah and to disbelieve in what is worshiped besides him, to establish prayer, to give charity, to perform Hajj pilgrimage to the house, and to fast the month of Ramadan."
+        }
+      ],
+      "english": "Islam is built upon five: to worship Allah and to disbelieve in what is worshiped besides him, to establish prayer, to give charity, to perform Hajj pilgrimage to the house, and to fast the month of Ramadan.",
+      "arabic": "بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ عَلَى أَنْ يُعْبَدَ اللَّهُ وَيُكْفَرَ بِمَا دُونَهُ وَإِقَامِ الصَّلَاةِ وَإِيتَاءِ الزَّكَاةِ وَحَجِّ الْبَيْتِ وَصَوْمِ رَمَضَانَ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 8"
+    },
+    {
+      "number": 3,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 15.3",
+      "narration": "Abu Ayyub reported: A man came to the Prophet, peace and blessings be upon him, and he said, “Tell me what I can do to enter Paradise and avoid Hellfire.” The Prophet said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "تَعْبُدُ اللَّهَ لَا تُشْرِكُ بِهِ شَيْئًا وَتُقِيمُ الصَّلَاةَ وَتُؤْتِي الزَّكَاةَ وَتَصِلُ ذَا رَحِمِكَ"
+        },
+        {
+          "lang": "en",
+          "text": "Worship Allah and do not associate anything with him, establish prayer, give in charity, and keep good relations with your family."
+        },
+        {
+          "lang": "en",
+          "text": "When the man turned away, the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "إِنْ تَمَسَّكَ بِمَا أُمِرَ بِهِ دَخَلَ الْجَنَّةَ"
+        },
+        {
+          "lang": "en",
+          "text": "If he adheres to what he has been commanded, then he will enter Paradise."
+        }
+      ],
+      "english": "Worship Allah and do not associate anything with him, establish prayer, give in charity, and keep good relations with your family. When the man turned away, the Prophet said: If he adheres to what he has been commanded, then he will enter Paradise.",
+      "arabic": "تَعْبُدُ اللَّهَ لَا تُشْرِكُ بِهِ شَيْئًا وَتُقِيمُ الصَّلَاةَ وَتُؤْتِي الزَّكَاةَ وَتَصِلُ ذَا رَحِمِكَ إِنْ تَمَسَّكَ بِمَا أُمِرَ بِهِ دَخَلَ الْجَنَّةَ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 1332"
+    },
+    {
+      "number": 4,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 15.4",
+      "narration": "Abu Huraira reported: A bedouin came to the Messenger of Allah, peace and blessings be upon him, and he said, “O Messenger of Allah, show me a deed by which I may enter Paradise.” The Prophet said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "تَعْبُدُ اللَّهَ لَا تُشْرِكُ بِهِ شَيْئًا وَتُقِيمُ الصَّلَاةَ الْمَكْتُوبَةَ وَتُؤَدِّي الزَّكَاةَ الْمَفْرُوضَةَ وَتَصُومُ رَمَضَانَ"
+        },
+        {
+          "lang": "en",
+          "text": "Worship Allah and never associate anything with Him, establish the prescribed prayers, give the obligatory charity, and fast of the month of Ramadan."
+        },
+        {
+          "lang": "en",
+          "text": "The man said, “By Him in whose hand is my soul, I will never add anything to it, nor will I lessen anything from it.” When the man turned his back, the Prophet said, “"
+        },
+        {
+          "lang": "ar",
+          "text": "مَنْ سَرَّهُ أَنْ يَنْظُرَ إِلَى رَجُلٍ مِنْ أَهْلِ الْجَنَّةِ فَلْيَنْظُرْ إِلَى هَذَا"
+        },
+        {
+          "lang": "en",
+          "text": "Whoever is pleased to see a man from the people of Paradise should look to him."
+        }
+      ],
+      "english": "Worship Allah and never associate anything with Him, establish the prescribed prayers, give the obligatory charity, and fast of the month of Ramadan. The man said, “By Him in whose hand is my soul, I will never add anything to it, nor will I lessen anything from it.” When the man turned his back, the Prophet said, “ Whoever is pleased to see a man from the people of Paradise should look to him.",
+      "arabic": "تَعْبُدُ اللَّهَ لَا تُشْرِكُ بِهِ شَيْئًا وَتُقِيمُ الصَّلَاةَ الْمَكْتُوبَةَ وَتُؤَدِّي الزَّكَاةَ الْمَفْرُوضَةَ وَتَصُومُ رَمَضَانَ مَنْ سَرَّهُ أَنْ يَنْظُرَ إِلَى رَجُلٍ مِنْ أَهْلِ الْجَنَّةِ فَلْيَنْظُرْ إِلَى هَذَا",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 1333"
+    },
+    {
+      "number": 5,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 15.5",
+      "narration": "Jarir ibn Abdullah reported:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "بَايَعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَلَى إِقَامِ الصَّلَاةِ وَإِيتَاءِ الزَّكَاةِ وَالنُّصْحِ لِكُلِّ مُسْلِمٍ"
+        },
+        {
+          "lang": "en",
+          "text": "I pledged allegiance to the Messenger of Allah, peace and blessings be upon him, to establish prayer, to give charity, and to be sincere to every Muslim."
+        }
+      ],
+      "english": "I pledged allegiance to the Messenger of Allah, peace and blessings be upon him, to establish prayer, to give charity, and to be sincere to every Muslim.",
+      "arabic": "بَايَعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَلَى إِقَامِ الصَّلَاةِ وَإِيتَاءِ الزَّكَاةِ وَالنُّصْحِ لِكُلِّ مُسْلِمٍ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 57"
+    },
+    {
+      "number": 6,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 15.6",
+      "narration": "‘Amr ibn Murrah reported: A man came to the Prophet, peace and blessings be upon him, and he said, “O Messenger of Allah, what do you think if I testify there is no God but Allah and you are the Messenger of Allah, I perform the five prayers, I pay the obligatory alms, I fast the month of Ramadan and stand for prayer in it. Among whom will I be?” The Prophet said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "مِنَ الصِّدِّيقِينَ وَالشُّهَدَاءِ"
+        },
+        {
+          "lang": "en",
+          "text": "Among the truthful and the martyrs."
+        }
+      ],
+      "english": "Among the truthful and the martyrs.",
+      "arabic": "مِنَ الصِّدِّيقِينَ وَالشُّهَدَاءِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Ibn Ḥibbān 3492"
+    },
+    {
+      "number": 7,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 15.7",
+      "narration": "Abu Darda reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "خَمْسٌ مَنْ جَاءَ بِهِنَّ مَعَ إِيمَانٍ دَخَلَ الْجَنَّةَ مَنْ حَافَظَ عَلَى الصَّلَوَاتِ الْخَمْسِ عَلَى وُضُوئِهِنَّ وَرُكُوعِهِنَّ وَسُجُودِهِنَّ وَمَوَاقِيتِهِنَّ وَصَامَ رَمَضَانَ وَحَجَّ الْبَيْتَ إِنْ اسْتَطَاعَ إِلَيْهِ سَبِيلًا وَأَعْطَى الزَّكَاةَ طَيِّبَةً بِهَا نَفْسُهُ وَأَدَّى الْأَمَانَةَ"
+        },
+        {
+          "lang": "en",
+          "text": "Whoever comes with five deeds, along with faith, will enter Paradise: one who preserves the five prayers, their ablution, their bowings, their prostrations, and their timings, who fasts the month of Ramadan, who performs Hajj pilgrimage to the House if he can find a way, who gives charity with a cheerful soul, and one who fulfills the trust."
+        }
+      ],
+      "english": "Whoever comes with five deeds, along with faith, will enter Paradise: one who preserves the five prayers, their ablution, their bowings, their prostrations, and their timings, who fasts the month of Ramadan, who performs Hajj pilgrimage to the House if he can find a way, who gives charity with a cheerful soul, and one who fulfills the trust.",
+      "arabic": "خَمْسٌ مَنْ جَاءَ بِهِنَّ مَعَ إِيمَانٍ دَخَلَ الْجَنَّةَ مَنْ حَافَظَ عَلَى الصَّلَوَاتِ الْخَمْسِ عَلَى وُضُوئِهِنَّ وَرُكُوعِهِنَّ وَسُجُودِهِنَّ وَمَوَاقِيتِهِنَّ وَصَامَ رَمَضَانَ وَحَجَّ الْبَيْتَ إِنْ اسْتَطَاعَ إِلَيْهِ سَبِيلًا وَأَعْطَى الزَّكَاةَ طَيِّبَةً بِهَا نَفْسُهُ وَأَدَّى الْأَمَانَةَ",
+      "grade": "Grade: Hasan",
+      "reference": "Source: Sunan Abī Dāwūd 42"
+    },
+    {
+      "number": 8,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 15.8",
+      "narration": "Mu’adh ibn Jabal reported: I said, “O Messenger of Allah, tell me of a deed that will admit me into Paradise and keep me away from the Hellfire.” The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لَقَدْ سَأَلْتَنِي عَنْ عَظِيمٍ وَإِنَّهُ لَيَسِيرٌ عَلَى مَنْ يَسَّرَهُ اللَّهُ عَلَيْهِ تَعْبُدُ اللَّهَ وَلَا تُشْرِكْ بِهِ شَيْئًا وَتُقِيمُ الصَّلَاةَ وَتُؤْتِي الزَّكَاةَ وَتَصُومُ رَمَضَانَ وَتَحُجُّ الْبَيْتَ"
+        },
+        {
+          "lang": "en",
+          "text": "You have asked about an enormous matter, yet it is easy upon those for whom Allah makes it easy. Worship Allah and do not associate anything with him, establish the prayer, give the charity, fast the month of Ramadan, and perform pilgrimage to the House."
+        }
+      ],
+      "english": "You have asked about an enormous matter, yet it is easy upon those for whom Allah makes it easy. Worship Allah and do not associate anything with him, establish the prayer, give the charity, fast the month of Ramadan, and perform pilgrimage to the House.",
+      "arabic": "لَقَدْ سَأَلْتَنِي عَنْ عَظِيمٍ وَإِنَّهُ لَيَسِيرٌ عَلَى مَنْ يَسَّرَهُ اللَّهُ عَلَيْهِ تَعْبُدُ اللَّهَ وَلَا تُشْرِكْ بِهِ شَيْئًا وَتُقِيمُ الصَّلَاةَ وَتُؤْتِي الزَّكَاةَ وَتَصُومُ رَمَضَانَ وَتَحُجُّ الْبَيْتَ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Tirmidhī 2616"
+    },
+    {
+      "number": 9,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 15.9",
+      "narration": "Aisha reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "ثَلَاثٌ أَحْلِفُ عَلَيْهِنَّ لَا يَجْعَلُ اللهُ عَزَّ وَجَلَّ مَنْ لَهُ سَهْمٌ فِي الْإِسْلَامِ كَمَنْ لَا سَهْمَ لَهُ وَأَسْهُمُ الْإِسْلَامِ ثَلَاثَةٌ الصَّلَاةُ وَالصَّوْمُ وَالزَّكَاةُ وَلَا يَتَوَلَّى الله عَزَّ وَجَلَّ عَبْدًا فِي الدُّنْيَا فَيُوَلِّيهِ غَيْرَهُ يَوْمَ الْقِيَامَةِ"
+        },
+        {
+          "lang": "en",
+          "text": "I swear upon three of which Allah does not make one with a share in Islam like one without. The shares of Islam are three: prayer, fasting, and charity. Allah Almighty does not take a servant as an ally in this world and entrust him to another on the Day of Resurrection."
+        }
+      ],
+      "english": "I swear upon three of which Allah does not make one with a share in Islam like one without. The shares of Islam are three: prayer, fasting, and charity. Allah Almighty does not take a servant as an ally in this world and entrust him to another on the Day of Resurrection.",
+      "arabic": "ثَلَاثٌ أَحْلِفُ عَلَيْهِنَّ لَا يَجْعَلُ اللهُ عَزَّ وَجَلَّ مَنْ لَهُ سَهْمٌ فِي الْإِسْلَامِ كَمَنْ لَا سَهْمَ لَهُ وَأَسْهُمُ الْإِسْلَامِ ثَلَاثَةٌ الصَّلَاةُ وَالصَّوْمُ وَالزَّكَاةُ وَلَا يَتَوَلَّى الله عَزَّ وَجَلَّ عَبْدًا فِي الدُّنْيَا فَيُوَلِّيهِ غَيْرَهُ يَوْمَ الْقِيَامَةِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Musnad Aḥmad 25121"
+    },
+    {
+      "number": 10,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 15.10",
+      "narration": "Hudhayfah reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "الْإِسْلَامُ ثَمَانِيَةُ أَسْهُمٍ الْإِسْلَامُ سَهْمٌ وَالصَّلَاةُ سَهْمٌ وَالزَّكَاةُ سَهْمٌ وَحَجُّ الْبَيْتِ سَهْمٌ وَالصِّيَامُ سَهْمٌ وَالْأَمْرُ بِالْمَعْرُوفِ سَهْمٌ وَالنَّهْيُ عَنِ الْمُنْكَرِ سَهْمٌ وَالْجِهَادُ فِي سَبِيلِ اللَّهِ سَهْمٌ وَقَدْ خَابَ مَنْ لَا سَهْمَ لَهُ"
+        },
+        {
+          "lang": "en",
+          "text": "Islam has eight shares: Islam is a share, prayer is a share, charity is a share, Hajj pilgrimage to the House is a share, fasting is a share, enjoining good is a share, forbidding evil is a share, and jihad in the way of Allah is a share. He has failed who has a share of none."
+        }
+      ],
+      "english": "Islam has eight shares: Islam is a share, prayer is a share, charity is a share, Hajj pilgrimage to the House is a share, fasting is a share, enjoining good is a share, forbidding evil is a share, and jihad in the way of Allah is a share. He has failed who has a share of none.",
+      "arabic": "الْإِسْلَامُ ثَمَانِيَةُ أَسْهُمٍ الْإِسْلَامُ سَهْمٌ وَالصَّلَاةُ سَهْمٌ وَالزَّكَاةُ سَهْمٌ وَحَجُّ الْبَيْتِ سَهْمٌ وَالصِّيَامُ سَهْمٌ وَالْأَمْرُ بِالْمَعْرُوفِ سَهْمٌ وَالنَّهْيُ عَنِ الْمُنْكَرِ سَهْمٌ وَالْجِهَادُ فِي سَبِيلِ اللَّهِ سَهْمٌ وَقَدْ خَابَ مَنْ لَا سَهْمَ لَهُ",
+      "grade": "Grade: Hasan li ghayrihi",
+      "reference": "Source: Musnad al-Bazzār 2928"
+    },
+    {
+      "number": 11,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 15.11",
+      "narration": "Jabir reported: A man among his people said, “O Messenger of Allah, what do you think if a man pays alms on his wealth?” The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "مَنْ أَدَّى زَكَاةَ مَالِهِ فَقَدْ ذَهَبَ عَنْهُ شَرُّهُ"
+        },
+        {
+          "lang": "en",
+          "text": "Whoever pays alms on his wealth, his evil will depart from him."
+        }
+      ],
+      "english": "Whoever pays alms on his wealth, his evil will depart from him.",
+      "arabic": "مَنْ أَدَّى زَكَاةَ مَالِهِ فَقَدْ ذَهَبَ عَنْهُ شَرُّهُ",
+      "grade": "Grade: Hasan li ghayrihi",
+      "reference": "Source: al-Mu’jam al-Awsaṭ 1579"
+    },
+    {
+      "number": 12,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 15.12",
+      "narration": "Samurah reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "أَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ وَحُجُّوا واعْتَمِرُوا واسْتَقِيمُوا يُسْتَقَمْ بِكُمْ"
+        },
+        {
+          "lang": "en",
+          "text": "Establish prayer, give charity, perform the Hajj and Umrah pilgrimages, and be upright; your affairs will be made upright."
+        }
+      ],
+      "english": "Establish prayer, give charity, perform the Hajj and Umrah pilgrimages, and be upright; your affairs will be made upright.",
+      "arabic": "أَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ وَحُجُّوا واعْتَمِرُوا واسْتَقِيمُوا يُسْتَقَمْ بِكُمْ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: al-Mu’jam al-Kabīr 6897"
+    },
+    {
+      "number": 13,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 15.13",
+      "narration": "Abdullah ibn Mu’awiyyah reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "ثَلَاثٌ مَنْ فَعَلَهُنَّ فَقَدْ طَعِمَ طَعْمَ الْإِيمَانِ مَنْ عَبَدَ اللَّهَ وَحْدَهُ وَأَنَّهُ لَا إِلَهَ إِلَّا اللَّهُ وَأَعْطَى زَكَاةَ مَالِهِ طَيِّبَةً بِهَا نَفْسُهُ رَافِدَةً عَلَيْهِ كُلَّ عَامٍ"
+        },
+        {
+          "lang": "en",
+          "text": "Whoever does three deeds will taste the sweetness of faith: one who worships Allah alone, who declares there is no God but Allah, and who gives charity from his wealth each year with a cheerful and earnest soul."
+        }
+      ],
+      "english": "Whoever does three deeds will taste the sweetness of faith: one who worships Allah alone, who declares there is no God but Allah, and who gives charity from his wealth each year with a cheerful and earnest soul.",
+      "arabic": "ثَلَاثٌ مَنْ فَعَلَهُنَّ فَقَدْ طَعِمَ طَعْمَ الْإِيمَانِ مَنْ عَبَدَ اللَّهَ وَحْدَهُ وَأَنَّهُ لَا إِلَهَ إِلَّا اللَّهُ وَأَعْطَى زَكَاةَ مَالِهِ طَيِّبَةً بِهَا نَفْسُهُ رَافِدَةً عَلَيْهِ كُلَّ عَامٍ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan Abī Dāwūd 1582"
+    },
+    {
+      "number": 14,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 15.14",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "إِذَا أَدَّيْتَ زَكَاةَ مَالِكَ فَقَدْ قَضَيْتَ مَا عَلَيْكَ فِيهِ وَمَنْ جَمَعَ مَالًا حَرَامًا ثُمَّ تَصَدَّقَ بِهِ لَمْ يَكُنْ لَهُ فِيهِ أَجْرٌ وَكَانَ إِصْرُهُ"
+        },
+        {
+          "lang": "en",
+          "text": "If you pay alms on your property, you have fulfilled your obligation. Whoever accumulates wealth unlawfully and then spends it in charity, he will not have a reward and its burden of sin is upon him."
+        }
+      ],
+      "english": "If you pay alms on your property, you have fulfilled your obligation. Whoever accumulates wealth unlawfully and then spends it in charity, he will not have a reward and its burden of sin is upon him.",
+      "arabic": "إِذَا أَدَّيْتَ زَكَاةَ مَالِكَ فَقَدْ قَضَيْتَ مَا عَلَيْكَ فِيهِ وَمَنْ جَمَعَ مَالًا حَرَامًا ثُمَّ تَصَدَّقَ بِهِ لَمْ يَكُنْ لَهُ فِيهِ أَجْرٌ وَكَانَ إِصْرُهُ",
+      "grade": "Grade: Hasan",
+      "reference": "Source: Ṣaḥīḥ Ibn Ḥibbān 3216"
+    },
+    {
+      "number": 15,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 15.15",
+      "narration": "Nafi’ reported: Ibn Umar, may Allah be pleased with him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "كُلُّ مَالٍ أَدَّيْتَ زَكَاتَهُ وَإِنْ كَانَ تَحْتَ سَبْعِ أَرَضِينَ فَلَيْسَ بِكَنْزٍ وَكُلُّ مَالٍ لَا تُؤَدِّي زَكَاتَهُ فَهُوَ كَنْزٌ وَإِنْ كَانَ ظَاهِرًا عَلَى وَجْهِ الْأَرْضِ"
+        },
+        {
+          "lang": "en",
+          "text": "Every piece of property on which alms is paid, even if it were beneath the seven earths, it will never be buried. Every piece of property on which alms is not paid is buried, even if it were to lie openly on the face of the earth."
+        }
+      ],
+      "english": "Every piece of property on which alms is paid, even if it were beneath the seven earths, it will never be buried. Every piece of property on which alms is not paid is buried, even if it were to lie openly on the face of the earth.",
+      "arabic": "كُلُّ مَالٍ أَدَّيْتَ زَكَاتَهُ وَإِنْ كَانَ تَحْتَ سَبْعِ أَرَضِينَ فَلَيْسَ بِكَنْزٍ وَكُلُّ مَالٍ لَا تُؤَدِّي زَكَاتَهُ فَهُوَ كَنْزٌ وَإِنْ كَانَ ظَاهِرًا عَلَى وَجْهِ الْأَرْضِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: al-Sunan al-Kubrá lil-Bayhaqī 7230"
+    }
+  ]
+}

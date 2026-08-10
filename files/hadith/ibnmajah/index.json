@@ -1,0 +1,403 @@
+{
+  "slug": "ibnmajah",
+  "name": "Sunan Ibn Majah",
+  "nameAr": "سنن ابن ماجه",
+  "count": 4345,
+  "chapterCount": 38,
+  "chapters": [
+    "/ibnmajah/chapters/1",
+    "/ibnmajah/chapters/2",
+    "/ibnmajah/chapters/3",
+    "/ibnmajah/chapters/4",
+    "/ibnmajah/chapters/5",
+    "/ibnmajah/chapters/6",
+    "/ibnmajah/chapters/7",
+    "/ibnmajah/chapters/8",
+    "/ibnmajah/chapters/9",
+    "/ibnmajah/chapters/10",
+    "/ibnmajah/chapters/11",
+    "/ibnmajah/chapters/12",
+    "/ibnmajah/chapters/13",
+    "/ibnmajah/chapters/14",
+    "/ibnmajah/chapters/15",
+    "/ibnmajah/chapters/16",
+    "/ibnmajah/chapters/17",
+    "/ibnmajah/chapters/18",
+    "/ibnmajah/chapters/19",
+    "/ibnmajah/chapters/20",
+    "/ibnmajah/chapters/21",
+    "/ibnmajah/chapters/22",
+    "/ibnmajah/chapters/23",
+    "/ibnmajah/chapters/24",
+    "/ibnmajah/chapters/25",
+    "/ibnmajah/chapters/26",
+    "/ibnmajah/chapters/27",
+    "/ibnmajah/chapters/28",
+    "/ibnmajah/chapters/29",
+    "/ibnmajah/chapters/30",
+    "/ibnmajah/chapters/31",
+    "/ibnmajah/chapters/32",
+    "/ibnmajah/chapters/33",
+    "/ibnmajah/chapters/34",
+    "/ibnmajah/chapters/35",
+    "/ibnmajah/chapters/36",
+    "/ibnmajah/chapters/37",
+    "/ibnmajah/chapters/38"
+  ],
+  "heading": "Sunan Ibn Majah",
+  "headingAr": "سنن ابن ماجه",
+  "topicsHeading": "Sunan Ibn Majah list of books",
+  "introHtml": "<p><strong>The full name of the compiling author is Abu Abdullah Mohammad Ibn Yazid ibn Majah al Rabial Qazwini, Persia. He was born in Hijri 209. Majah was the nickname of his father.</strong></p>\r\n<p><strong>The full name of the compiling author is Abu Abdullah Mohammad Ibn Yazid ibn Majah al Rabial Qazwini, Persia. He was born in Hijri 209. Majah was the nickname of his father.</strong></p>\r\n<p>His prominent Ustaad were Ibn Abi Shaybah, another prominent Muhadith of the time. <strong>He was popular for his memory and reliability.</strong></p>\r\n<p>According to Imam Dhahabi, ibn Majah had three structural contributions in Islamic literature.</p>\r\n<ol>\r\n<li><strong>Sunan Ibn Majah - a compilation of 4341 Hadith categorised under 1560 chapters.</strong></li>\r\n<li><strong>Kitabul Tafseer - a commentary on the Quran.</strong></li>\r\n<li><strong>Kitabul Tareekh - Historical biographies of the narrators of Hadith.</strong></li>\r\n</ol>\r\n<p>In those days, Baghdad was the center of memorising and chain of narrations known as Darul Isnad al wali wal Hifz. It was under the patronage of Caliphate. Ibn Majah went to Baghdad after learning from Makkah and Madina.</p>\r\n<p><strong>Sunan includes 3002 Hadith that are common in other five books of Hadith but he presented with a different chain of narrations</strong>. This is the distinguished quality of Ibn Majah which is not found in other books of Hadith. Sunan Ibn Majah has 1339 Ahadith that are not found in the other five books of Kutube Sitta.</p>\r\n<p><strong>Imam Ibn Majah died in 273 Hijri.</strong></p>",
+  "introBlocks": [
+    {
+      "type": "p",
+      "text": "The full name of the compiling author is Abu Abdullah Mohammad Ibn Yazid ibn Majah al Rabial Qazwini, Persia. He was born in Hijri 209. Majah was the nickname of his father.",
+      "html": "<strong>The full name of the compiling author is Abu Abdullah Mohammad Ibn Yazid ibn Majah al Rabial Qazwini, Persia. He was born in Hijri 209. Majah was the nickname of his father.</strong>"
+    },
+    {
+      "type": "p",
+      "text": "The full name of the compiling author is Abu Abdullah Mohammad Ibn Yazid ibn Majah al Rabial Qazwini, Persia. He was born in Hijri 209. Majah was the nickname of his father.",
+      "html": "<strong>The full name of the compiling author is Abu Abdullah Mohammad Ibn Yazid ibn Majah al Rabial Qazwini, Persia. He was born in Hijri 209. Majah was the nickname of his father.</strong>"
+    },
+    {
+      "type": "p",
+      "text": "His prominent Ustaad were Ibn Abi Shaybah, another prominent Muhadith of the time. He was popular for his memory and reliability.",
+      "html": "His prominent Ustaad were Ibn Abi Shaybah, another prominent Muhadith of the time. <strong>He was popular for his memory and reliability.</strong>"
+    },
+    {
+      "type": "p",
+      "text": "According to Imam Dhahabi, ibn Majah had three structural contributions in Islamic literature.",
+      "html": "According to Imam Dhahabi, ibn Majah had three structural contributions in Islamic literature."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Sunan Ibn Majah - a compilation of 4341 Hadith categorised under 1560 chapters.",
+        "Kitabul Tafseer - a commentary on the Quran.",
+        "Kitabul Tareekh - Historical biographies of the narrators of Hadith."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "In those days, Baghdad was the center of memorising and chain of narrations known as Darul Isnad al wali wal Hifz. It was under the patronage of Caliphate. Ibn Majah went to Baghdad after learning from Makkah and Madina.",
+      "html": "In those days, Baghdad was the center of memorising and chain of narrations known as Darul Isnad al wali wal Hifz. It was under the patronage of Caliphate. Ibn Majah went to Baghdad after learning from Makkah and Madina."
+    },
+    {
+      "type": "p",
+      "text": "Sunan includes 3002 Hadith that are common in other five books of Hadith but he presented with a different chain of narrations. This is the distinguished quality of Ibn Majah which is not found in other books of Hadith. Sunan Ibn Majah has 1339 Ahadith that are not found in the other five books of Kutube Sitta.",
+      "html": "<strong>Sunan includes 3002 Hadith that are common in other five books of Hadith but he presented with a different chain of narrations</strong>. This is the distinguished quality of Ibn Majah which is not found in other books of Hadith. Sunan Ibn Majah has 1339 Ahadith that are not found in the other five books of Kutube Sitta."
+    },
+    {
+      "type": "p",
+      "text": "Imam Ibn Majah died in 273 Hijri.",
+      "html": "<strong>Imam Ibn Majah died in 273 Hijri.</strong>"
+    }
+  ],
+  "topics": [
+    {
+      "no": "01",
+      "chapterNum": 1,
+      "title": "The Book of the Sunnah",
+      "titleAr": "كتاب المقدمة",
+      "range": "Ahadith 1 to 266",
+      "url": "/ibnmajah/chapters/1"
+    },
+    {
+      "no": "02",
+      "chapterNum": 2,
+      "title": "The Book of Purification and its Sunnah",
+      "titleAr": "كتاب الطهارة وسننها",
+      "range": "Ahadith 267 to 666",
+      "url": "/ibnmajah/chapters/2"
+    },
+    {
+      "no": "03",
+      "chapterNum": 3,
+      "title": "The Book of the Prayer",
+      "titleAr": "كتاب الصلاة",
+      "range": "Ahadith 667 to 705",
+      "url": "/ibnmajah/chapters/3"
+    },
+    {
+      "no": "04",
+      "chapterNum": 4,
+      "title": "The Book of the Adhan and the Sunnah Regarding It",
+      "titleAr": "كتاب الأذان والسنة فيها",
+      "range": "Ahadith 706 to 734",
+      "url": "/ibnmajah/chapters/4"
+    },
+    {
+      "no": "05",
+      "chapterNum": 5,
+      "title": "The Book On The Mosques And The Congregations",
+      "titleAr": "كتاب المساجد والجماعات",
+      "range": "Ahadith 735 to 802",
+      "url": "/ibnmajah/chapters/5"
+    },
+    {
+      "no": "06",
+      "chapterNum": 6,
+      "title": "Establishing the Prayer and the Sunnah Regarding Them",
+      "titleAr": "كتاب إقامة الصلاة والسنة فيها",
+      "range": "Ahadith 803 to 1432",
+      "url": "/ibnmajah/chapters/6"
+    },
+    {
+      "no": "07",
+      "chapterNum": 7,
+      "title": "Chapters Regarding Funerals",
+      "titleAr": "كتاب الجنائز",
+      "range": "Ahadith 1433 to 1637",
+      "url": "/ibnmajah/chapters/7"
+    },
+    {
+      "no": "08",
+      "chapterNum": 8,
+      "title": "Fasting",
+      "titleAr": "كتاب الصيام",
+      "range": "Ahadith 1638 to 1782",
+      "url": "/ibnmajah/chapters/8"
+    },
+    {
+      "no": "09",
+      "chapterNum": 9,
+      "title": "The Chapters Regarding Zakat",
+      "titleAr": "كتاب الزكاة",
+      "range": "Ahadith 1783 to 1844",
+      "url": "/ibnmajah/chapters/9"
+    },
+    {
+      "no": "10",
+      "chapterNum": 10,
+      "title": "The Chapters on Marriage",
+      "titleAr": "كتاب النكاح",
+      "range": "Ahadith 1845 to 2015",
+      "url": "/ibnmajah/chapters/10"
+    },
+    {
+      "no": "11",
+      "chapterNum": 11,
+      "title": "The Chapters on Divorce",
+      "titleAr": "كتاب الطلاق",
+      "range": "Ahadith 2016 to 2477",
+      "url": "/ibnmajah/chapters/11"
+    },
+    {
+      "no": "12",
+      "chapterNum": 12,
+      "title": "The Chapters on Expiation",
+      "titleAr": "كتاب الكفارات",
+      "range": "Ahadith 2090 to 2136",
+      "url": "/ibnmajah/chapters/12"
+    },
+    {
+      "no": "13",
+      "chapterNum": 13,
+      "title": "The Chapters on Business Transactions",
+      "titleAr": "كتاب التجارات",
+      "range": "Ahadith 2137 to 2307",
+      "url": "/ibnmajah/chapters/13"
+    },
+    {
+      "no": "14",
+      "chapterNum": 14,
+      "title": "The Chapters on Rulings",
+      "titleAr": "كتاب الأحكام",
+      "range": "Ahadith 2308 to 2374",
+      "url": "/ibnmajah/chapters/14"
+    },
+    {
+      "no": "15",
+      "chapterNum": 15,
+      "title": "The Chapters on Gifts",
+      "titleAr": "كتاب الهبات",
+      "range": "Ahadith 2375 to 2389",
+      "url": "/ibnmajah/chapters/15"
+    },
+    {
+      "no": "16",
+      "chapterNum": 16,
+      "title": "The Chapters on Charity",
+      "titleAr": "كتاب الصدقات",
+      "range": "Ahadith 2390 to 2528",
+      "url": "/ibnmajah/chapters/16"
+    },
+    {
+      "no": "17",
+      "chapterNum": 17,
+      "title": "The Chapters on Pawning",
+      "titleAr": "كتاب الرهون",
+      "range": "Ahadith 2436 to 2491",
+      "url": "/ibnmajah/chapters/17"
+    },
+    {
+      "no": "18",
+      "chapterNum": 18,
+      "title": "The Chapters on Pre-emption",
+      "titleAr": "كتاب الشفعة",
+      "range": "Ahadith 2492 to 2501",
+      "url": "/ibnmajah/chapters/18"
+    },
+    {
+      "no": "19",
+      "chapterNum": 19,
+      "title": "The Chapters on Lost Property",
+      "titleAr": "كتاب اللقطة",
+      "range": "Ahadith 2502 to 2511",
+      "url": "/ibnmajah/chapters/19"
+    },
+    {
+      "no": "20",
+      "chapterNum": 20,
+      "title": "The Chapters on Manumission (of Slaves)",
+      "titleAr": "كتاب العتق",
+      "range": "Ahadith 2512 to 2532",
+      "url": "/ibnmajah/chapters/20"
+    },
+    {
+      "no": "21",
+      "chapterNum": 21,
+      "title": "The Chapters on Legal Punishments",
+      "titleAr": "كتاب الحدود",
+      "range": "Ahadith 2533 to 2614",
+      "url": "/ibnmajah/chapters/21"
+    },
+    {
+      "no": "22",
+      "chapterNum": 22,
+      "title": "The Chapters on Blood Money",
+      "titleAr": "كتاب الديات",
+      "range": "Ahadith 2615 to 2694",
+      "url": "/ibnmajah/chapters/22"
+    },
+    {
+      "no": "23",
+      "chapterNum": 23,
+      "title": "The Chapters on Wills",
+      "titleAr": "كتاب الوصايا",
+      "range": "Ahadith 2695 to 2718",
+      "url": "/ibnmajah/chapters/23"
+    },
+    {
+      "no": "24",
+      "chapterNum": 24,
+      "title": "Chapters on Shares of Inheritance",
+      "titleAr": "كتاب الفرائض",
+      "range": "Ahadith 2719 to 2752",
+      "url": "/ibnmajah/chapters/24"
+    },
+    {
+      "no": "25",
+      "chapterNum": 25,
+      "title": "The Chapters on Jihad",
+      "titleAr": "كتاب الجهاد",
+      "range": "Ahadith 2753 to 2881",
+      "url": "/ibnmajah/chapters/25"
+    },
+    {
+      "no": "26",
+      "chapterNum": 26,
+      "title": "Chapters on Hajj Rituals",
+      "titleAr": "كتاب المناسك",
+      "range": "Ahadith 2882 to 3119",
+      "url": "/ibnmajah/chapters/26"
+    },
+    {
+      "no": "27",
+      "chapterNum": 27,
+      "title": "Chapters on Sacrifices",
+      "titleAr": "كتاب الأضاحي",
+      "range": "Ahadith 3120 to 3161",
+      "url": "/ibnmajah/chapters/27"
+    },
+    {
+      "no": "28",
+      "chapterNum": 28,
+      "title": "Chapters on Slaughtering",
+      "titleAr": "كتاب الذبائح",
+      "range": "Ahadith 3162 to 3199",
+      "url": "/ibnmajah/chapters/28"
+    },
+    {
+      "no": "29",
+      "chapterNum": 29,
+      "title": "Chapters on Hunting",
+      "titleAr": "كتاب الصيد",
+      "range": "Ahadith 3200 to 3250",
+      "url": "/ibnmajah/chapters/29"
+    },
+    {
+      "no": "30",
+      "chapterNum": 30,
+      "title": "Chapters on Food",
+      "titleAr": "كتاب الأطعمة",
+      "range": "Ahadith 3251 to 3370",
+      "url": "/ibnmajah/chapters/30"
+    },
+    {
+      "no": "31",
+      "chapterNum": 31,
+      "title": "Chapters on Drinks",
+      "titleAr": "كتاب الأشربة",
+      "range": "Ahadith 3371 to 3435",
+      "url": "/ibnmajah/chapters/31"
+    },
+    {
+      "no": "32",
+      "chapterNum": 32,
+      "title": "Chapters on Medicine",
+      "titleAr": "كتاب الطب",
+      "range": "Ahadith 3436 to 3549",
+      "url": "/ibnmajah/chapters/32"
+    },
+    {
+      "no": "33",
+      "chapterNum": 33,
+      "title": "Chapters on Dress",
+      "titleAr": "كتاب اللباس",
+      "range": "Ahadith 3550 to 3656",
+      "url": "/ibnmajah/chapters/33"
+    },
+    {
+      "no": "34",
+      "chapterNum": 34,
+      "title": "Etiquette",
+      "titleAr": "كتاب الأدب",
+      "range": "Ahadith 3657 to 3826",
+      "url": "/ibnmajah/chapters/34"
+    },
+    {
+      "no": "35",
+      "chapterNum": 35,
+      "title": "Supplication",
+      "titleAr": "كتاب الدعاء",
+      "range": "Ahadith 3827 to 3892",
+      "url": "/ibnmajah/chapters/35"
+    },
+    {
+      "no": "36",
+      "chapterNum": 36,
+      "title": "Interpretation of Dreams",
+      "titleAr": "كتاب تعبير الرؤيا",
+      "range": "Ahadith 3893 to 3926",
+      "url": "/ibnmajah/chapters/36"
+    },
+    {
+      "no": "37",
+      "chapterNum": 37,
+      "title": "Tribulations",
+      "titleAr": "كتاب الفتن",
+      "range": "Ahadith 3927 to 4099",
+      "url": "/ibnmajah/chapters/37"
+    },
+    {
+      "no": "38",
+      "chapterNum": 38,
+      "title": "Zuhd",
+      "titleAr": "كتاب الزهد",
+      "range": "Ahadith 4100 to 4341",
+      "url": "/ibnmajah/chapters/38"
+    }
+  ]
+}

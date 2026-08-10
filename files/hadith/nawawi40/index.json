@@ -1,0 +1,25 @@
+{
+  "slug": "nawawi40",
+  "name": "40 Hadith Nawawi",
+  "nameAr": "الأربعون النووية",
+  "count": 56,
+  "chapterCount": 1,
+  "chapters": [
+    "/nawawi40/chapters/1"
+  ],
+  "heading": "40 Hadith Nawawi",
+  "headingAr": "الأربعون النووية",
+  "topicsHeading": "40 Hadith Nawawi list of books",
+  "introHtml": "",
+  "introBlocks": [],
+  "topics": [
+    {
+      "no": "01",
+      "chapterNum": 1,
+      "title": "Imam an-Nawawi's 40 Hadith",
+      "titleAr": "الأربعين النووية",
+      "range": "Ahadith 1 to 42",
+      "url": "/nawawi40/chapters/1"
+    }
+  ]
+}

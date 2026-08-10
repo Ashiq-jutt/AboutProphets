@@ -1,0 +1,507 @@
+{
+  "slug": "tirmidhi",
+  "name": "Jami` at-Tirmidhi",
+  "nameAr": "جامع الترمذي",
+  "count": 3975,
+  "chapterCount": 49,
+  "chapters": [
+    "/tirmidhi/chapters/1",
+    "/tirmidhi/chapters/2",
+    "/tirmidhi/chapters/3",
+    "/tirmidhi/chapters/4",
+    "/tirmidhi/chapters/5",
+    "/tirmidhi/chapters/6",
+    "/tirmidhi/chapters/7",
+    "/tirmidhi/chapters/8",
+    "/tirmidhi/chapters/9",
+    "/tirmidhi/chapters/10",
+    "/tirmidhi/chapters/11",
+    "/tirmidhi/chapters/12",
+    "/tirmidhi/chapters/13",
+    "/tirmidhi/chapters/14",
+    "/tirmidhi/chapters/15",
+    "/tirmidhi/chapters/16",
+    "/tirmidhi/chapters/17",
+    "/tirmidhi/chapters/18",
+    "/tirmidhi/chapters/19",
+    "/tirmidhi/chapters/20",
+    "/tirmidhi/chapters/21",
+    "/tirmidhi/chapters/22",
+    "/tirmidhi/chapters/23",
+    "/tirmidhi/chapters/24",
+    "/tirmidhi/chapters/25",
+    "/tirmidhi/chapters/26",
+    "/tirmidhi/chapters/27",
+    "/tirmidhi/chapters/28",
+    "/tirmidhi/chapters/29",
+    "/tirmidhi/chapters/30",
+    "/tirmidhi/chapters/31",
+    "/tirmidhi/chapters/32",
+    "/tirmidhi/chapters/33",
+    "/tirmidhi/chapters/34",
+    "/tirmidhi/chapters/35",
+    "/tirmidhi/chapters/36",
+    "/tirmidhi/chapters/37",
+    "/tirmidhi/chapters/38",
+    "/tirmidhi/chapters/39",
+    "/tirmidhi/chapters/40",
+    "/tirmidhi/chapters/41",
+    "/tirmidhi/chapters/42",
+    "/tirmidhi/chapters/43",
+    "/tirmidhi/chapters/44",
+    "/tirmidhi/chapters/45",
+    "/tirmidhi/chapters/46",
+    "/tirmidhi/chapters/47",
+    "/tirmidhi/chapters/48",
+    "/tirmidhi/chapters/49"
+  ],
+  "heading": "Jami at-Tirmidhi",
+  "headingAr": "جامع الترمذي",
+  "topicsHeading": "Jami at-Tirmidhi list of books",
+  "introHtml": "<p><strong>Abu Eisa Muhammad ibn Eisa ibn Sawra/Sura ibn Musa ibn al-Ḍaḥḥak al-Sulami al-Bughi al-Tirmidhi was born in Hijri 209 inTirmidh, a place in Uzbekistan, close to the borders of Afghanistan.</strong></p>\r\n<p>Just like his teacher, Imam Bukhari, Imam Tirmidhi too had a very sharp memory which treasured thousands of hadith in it. From that compilation <strong>Imam Tirmidhi chose 4400 Hadith for his Jami al Sunan.</strong></p>\r\n<p>He had a fortune to study under popular Muhaddith of his time and his teachers include, Imam Bukhari, Imam Muslim as well as Abu Dawud. Imam Bukhari was very fond of his intelligent questioning skills and claimed that he had learned more from Tirmidhi than he taught him. <strong>According to Imam Tirmidhi, his honourable joy comes from the two Hadith that Imam Bukhari narrated from him and Imam Tirmidhi mentions it in his book of Hadith- &ldquo;Mohammed Ismail ibn Bukhari has heard this Hadith from me&rdquo;.</strong></p>\r\n<p>Umar ibn Alak once said, &ldquo;When Imam Bukhari died he left no one in Khurasan who compared with Abu Eisa al-Tirmidhi in knowledge, piety and abstinence (zuhd). He would weep excessively out of the fear of Allah, such that towards the end of his life he lost his sight!&rdquo;</p>\r\n<p><strong>He has three popular books as a contribution in promotion of Deen. </strong></p>\r\n<ol>\r\n<li>Al Jami al Sunan - A compilation of Hadith. Jami means a comprehensive collection</li>\r\n<li>Shamail al Muhammadiya - A collection of noble manners and characters of the Prophet,<br>sallallahu alaihi wassalam.</li>\r\n<li>Kitab al-Ilal al-Kabir and Al-Ilal al-Saghir- A science of critical analysis of narrators of Hadith.</li>\r\n</ol>\r\n<p>Imam Tirmidhi&rsquo;s compilation was a basis for the jurist and he combined the styles of Abu Dawud and Nasa&rsquo;i by mentioning the discrepancies in the chains. This is his unique approach and contribution to the science of Hadith. <strong>Unlike Bukhari, Al Jami al Sunan has less repetitive Hadith and scholars have said it to be more reader friendly</strong>.</p>\r\n<p>Imam Dhahabi places Jami ul Sunan, in the fifth category of &lsquo;Kutub as-Sittah&rsquo; while Ibn Hajr places it in the fourth category after Sunan Abu Dawood.</p>\r\n<p><strong>Imam Tirmidhi passed away at the age of 70 in Hijri 270</strong>. Imam Dhahabi says that Imam Tirmidhi was blind during the last two years of his life because of his excessive weeping out of Taqwa and over the death of his Ustaad Imam Bukhari. </p>",
+  "introBlocks": [
+    {
+      "type": "p",
+      "text": "Abu Eisa Muhammad ibn Eisa ibn Sawra/Sura ibn Musa ibn al-Ḍaḥḥak al-Sulami al-Bughi al-Tirmidhi was born in Hijri 209 inTirmidh, a place in Uzbekistan, close to the borders of Afghanistan.",
+      "html": "<strong>Abu Eisa Muhammad ibn Eisa ibn Sawra/Sura ibn Musa ibn al-Ḍaḥḥak al-Sulami al-Bughi al-Tirmidhi was born in Hijri 209 inTirmidh, a place in Uzbekistan, close to the borders of Afghanistan.</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Just like his teacher, Imam Bukhari, Imam Tirmidhi too had a very sharp memory which treasured thousands of hadith in it. From that compilation Imam Tirmidhi chose 4400 Hadith for his Jami al Sunan.",
+      "html": "Just like his teacher, Imam Bukhari, Imam Tirmidhi too had a very sharp memory which treasured thousands of hadith in it. From that compilation <strong>Imam Tirmidhi chose 4400 Hadith for his Jami al Sunan.</strong>"
+    },
+    {
+      "type": "p",
+      "text": "He had a fortune to study under popular Muhaddith of his time and his teachers include, Imam Bukhari, Imam Muslim as well as Abu Dawud. Imam Bukhari was very fond of his intelligent questioning skills and claimed that he had learned more from Tirmidhi than he taught him. According to Imam Tirmidhi, his honourable joy comes from the two Hadith that Imam Bukhari narrated from him and Imam Tirmidhi mentions it in his book of Hadith- “Mohammed Ismail ibn Bukhari has heard this Hadith from me”.",
+      "html": "He had a fortune to study under popular Muhaddith of his time and his teachers include, Imam Bukhari, Imam Muslim as well as Abu Dawud. Imam Bukhari was very fond of his intelligent questioning skills and claimed that he had learned more from Tirmidhi than he taught him. <strong>According to Imam Tirmidhi, his honourable joy comes from the two Hadith that Imam Bukhari narrated from him and Imam Tirmidhi mentions it in his book of Hadith- &ldquo;Mohammed Ismail ibn Bukhari has heard this Hadith from me&rdquo;.</strong>"
+    },
+    {
+      "type": "p",
+      "text": "Umar ibn Alak once said, “When Imam Bukhari died he left no one in Khurasan who compared with Abu Eisa al-Tirmidhi in knowledge, piety and abstinence (zuhd). He would weep excessively out of the fear of Allah, such that towards the end of his life he lost his sight!”",
+      "html": "Umar ibn Alak once said, &ldquo;When Imam Bukhari died he left no one in Khurasan who compared with Abu Eisa al-Tirmidhi in knowledge, piety and abstinence (zuhd). He would weep excessively out of the fear of Allah, such that towards the end of his life he lost his sight!&rdquo;"
+    },
+    {
+      "type": "p",
+      "text": "He has three popular books as a contribution in promotion of Deen.",
+      "html": "<strong>He has three popular books as a contribution in promotion of Deen. </strong>"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Al Jami al Sunan - A compilation of Hadith. Jami means a comprehensive collection",
+        "Shamail al Muhammadiya - A collection of noble manners and characters of the Prophet, sallallahu alaihi wassalam.",
+        "Kitab al-Ilal al-Kabir and Al-Ilal al-Saghir- A science of critical analysis of narrators of Hadith."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Imam Tirmidhi’s compilation was a basis for the jurist and he combined the styles of Abu Dawud and Nasa’i by mentioning the discrepancies in the chains. This is his unique approach and contribution to the science of Hadith. Unlike Bukhari, Al Jami al Sunan has less repetitive Hadith and scholars have said it to be more reader friendly.",
+      "html": "Imam Tirmidhi&rsquo;s compilation was a basis for the jurist and he combined the styles of Abu Dawud and Nasa&rsquo;i by mentioning the discrepancies in the chains. This is his unique approach and contribution to the science of Hadith. <strong>Unlike Bukhari, Al Jami al Sunan has less repetitive Hadith and scholars have said it to be more reader friendly</strong>."
+    },
+    {
+      "type": "p",
+      "text": "Imam Dhahabi places Jami ul Sunan, in the fifth category of ‘Kutub as-Sittah’ while Ibn Hajr places it in the fourth category after Sunan Abu Dawood.",
+      "html": "Imam Dhahabi places Jami ul Sunan, in the fifth category of &lsquo;Kutub as-Sittah&rsquo; while Ibn Hajr places it in the fourth category after Sunan Abu Dawood."
+    },
+    {
+      "type": "p",
+      "text": "Imam Tirmidhi passed away at the age of 70 in Hijri 270. Imam Dhahabi says that Imam Tirmidhi was blind during the last two years of his life because of his excessive weeping out of Taqwa and over the death of his Ustaad Imam Bukhari.",
+      "html": "<strong>Imam Tirmidhi passed away at the age of 70 in Hijri 270</strong>. Imam Dhahabi says that Imam Tirmidhi was blind during the last two years of his life because of his excessive weeping out of Taqwa and over the death of his Ustaad Imam Bukhari."
+    }
+  ],
+  "topics": [
+    {
+      "no": "01",
+      "chapterNum": 1,
+      "title": "The Book on Purification",
+      "titleAr": "كتاب الطهارة عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 1 to 148",
+      "url": "/tirmidhi/chapters/1"
+    },
+    {
+      "no": "02",
+      "chapterNum": 2,
+      "title": "The Book on Salat (Prayer)",
+      "titleAr": "كتاب الصلاة",
+      "range": "Ahadith 149 to 451",
+      "url": "/tirmidhi/chapters/2"
+    },
+    {
+      "no": "03",
+      "chapterNum": 3,
+      "title": "The Book on Al-Witr",
+      "titleAr": "أَبْوَابُ الْوِتْرِ",
+      "range": "Ahadith 452 to 487",
+      "url": "/tirmidhi/chapters/3"
+    },
+    {
+      "no": "04",
+      "chapterNum": 4,
+      "title": "The Book on the Day of Friday",
+      "titleAr": "كِتَاب الْجُمُعَةِ عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+      "range": "Ahadith 488 to 529",
+      "url": "/tirmidhi/chapters/4"
+    },
+    {
+      "no": "05",
+      "chapterNum": 5,
+      "title": "The Book on the Two Eids",
+      "titleAr": "أَبْوَابُ الْعِيدَيْنِ عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+      "range": "Ahadith 530 to 543",
+      "url": "/tirmidhi/chapters/5"
+    },
+    {
+      "no": "06",
+      "chapterNum": 6,
+      "title": "The Book on Traveling",
+      "titleAr": "أَبْوَابُ السَّفَرِ",
+      "range": "Ahadith 544 to 616",
+      "url": "/tirmidhi/chapters/6"
+    },
+    {
+      "no": "07",
+      "chapterNum": 7,
+      "title": "The Book on Zakat",
+      "titleAr": "كتاب الزكاة عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 617 to 681",
+      "url": "/tirmidhi/chapters/7"
+    },
+    {
+      "no": "08",
+      "chapterNum": 8,
+      "title": "The Book on Fasting",
+      "titleAr": "كتاب الصوم عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 682 to 808",
+      "url": "/tirmidhi/chapters/8"
+    },
+    {
+      "no": "09",
+      "chapterNum": 9,
+      "title": "The Book on Hajj",
+      "titleAr": "كتاب الحج عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 809 to 964",
+      "url": "/tirmidhi/chapters/9"
+    },
+    {
+      "no": "10",
+      "chapterNum": 10,
+      "title": "The Book on Jana''iz (Funerals)",
+      "titleAr": "كتاب الجنائز عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 965 to 1079",
+      "url": "/tirmidhi/chapters/10"
+    },
+    {
+      "no": "11",
+      "chapterNum": 11,
+      "title": "The Book on Marriage",
+      "titleAr": "كتاب النكاح عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 1080 to 1145",
+      "url": "/tirmidhi/chapters/11"
+    },
+    {
+      "no": "12",
+      "chapterNum": 12,
+      "title": "The Book on Suckling",
+      "titleAr": "كتاب الرضاع",
+      "range": "Ahadith 1146 to 1174",
+      "url": "/tirmidhi/chapters/12"
+    },
+    {
+      "no": "13",
+      "chapterNum": 13,
+      "title": "The Book on Divorce and Li'an",
+      "titleAr": "كتاب الطلاق واللعان عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 1175 to 1204",
+      "url": "/tirmidhi/chapters/13"
+    },
+    {
+      "no": "14",
+      "chapterNum": 14,
+      "title": "The Book on Business",
+      "titleAr": "كتاب البيوع عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 1205 to 1321",
+      "url": "/tirmidhi/chapters/14"
+    },
+    {
+      "no": "15",
+      "chapterNum": 15,
+      "title": "The Chapters On Judgements From The Messenger of Allah",
+      "titleAr": "كتاب الأحكام عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 1322 to 1385",
+      "url": "/tirmidhi/chapters/15"
+    },
+    {
+      "no": "16",
+      "chapterNum": 16,
+      "title": "The Book on Blood Money",
+      "titleAr": "كتاب الديات عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 1386 to 1422",
+      "url": "/tirmidhi/chapters/16"
+    },
+    {
+      "no": "17",
+      "chapterNum": 17,
+      "title": "The Book on Legal Punishments (Al-Hudud)",
+      "titleAr": "كتاب الحدود عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 1423 to 1463",
+      "url": "/tirmidhi/chapters/17"
+    },
+    {
+      "no": "18",
+      "chapterNum": 18,
+      "title": "The Book on Hunting",
+      "titleAr": "كتاب الصيد والذبائح عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 1464 to 1492",
+      "url": "/tirmidhi/chapters/18"
+    },
+    {
+      "no": "19",
+      "chapterNum": 19,
+      "title": "The Book on Sacrifices",
+      "titleAr": "كتاب الأضاحى عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 1493 to 1523",
+      "url": "/tirmidhi/chapters/19"
+    },
+    {
+      "no": "20",
+      "chapterNum": 20,
+      "title": "The Book on Vows and Oaths",
+      "titleAr": "كتاب النذور والأيمان عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 1524 to 1547",
+      "url": "/tirmidhi/chapters/20"
+    },
+    {
+      "no": "21",
+      "chapterNum": 21,
+      "title": "The Book on Military Expeditions",
+      "titleAr": "كتاب السير عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 1548 to 1618",
+      "url": "/tirmidhi/chapters/21"
+    },
+    {
+      "no": "22",
+      "chapterNum": 22,
+      "title": "The Book on Virtues of Jihad",
+      "titleAr": "كتاب فضائل الجهاد عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 1619 to 1669",
+      "url": "/tirmidhi/chapters/22"
+    },
+    {
+      "no": "23",
+      "chapterNum": 23,
+      "title": "The Book on Jihad",
+      "titleAr": "كتاب الجهاد عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 1670 to 1719",
+      "url": "/tirmidhi/chapters/23"
+    },
+    {
+      "no": "24",
+      "chapterNum": 24,
+      "title": "The Book on Clothing",
+      "titleAr": "كتاب اللباس",
+      "range": "Ahadith 1720 to 1787",
+      "url": "/tirmidhi/chapters/24"
+    },
+    {
+      "no": "25",
+      "chapterNum": 25,
+      "title": "The Book on Food",
+      "titleAr": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 1788 to 1860",
+      "url": "/tirmidhi/chapters/25"
+    },
+    {
+      "no": "26",
+      "chapterNum": 26,
+      "title": "The Book on Drinks",
+      "titleAr": "كتاب الأشربة عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 1861 to 1896",
+      "url": "/tirmidhi/chapters/26"
+    },
+    {
+      "no": "27",
+      "chapterNum": 27,
+      "title": "Chapters on Righteousness And Maintaining Good Relations With Relatives",
+      "titleAr": "كتاب البر والصلة عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 1897 to 2035",
+      "url": "/tirmidhi/chapters/27"
+    },
+    {
+      "no": "28",
+      "chapterNum": 28,
+      "title": "Chapters on Medicine",
+      "titleAr": "كتاب الطب عن رسول اللَّهِ صلى الله عليه وسلم",
+      "range": "Ahadith 2036 to 2088",
+      "url": "/tirmidhi/chapters/28"
+    },
+    {
+      "no": "29",
+      "chapterNum": 29,
+      "title": "Chapters On Inheritance",
+      "titleAr": "كتاب الفرائض عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 2090 to 2115",
+      "url": "/tirmidhi/chapters/29"
+    },
+    {
+      "no": "30",
+      "chapterNum": 30,
+      "title": "Chapters On Wasaya (Wills and Testament)",
+      "titleAr": "كتاب الوصايا عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 2116 to 2124",
+      "url": "/tirmidhi/chapters/30"
+    },
+    {
+      "no": "31",
+      "chapterNum": 31,
+      "title": "Chapters On Wala' And Gifts",
+      "titleAr": "كتاب الولاء والهبة عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 2125 to 2132",
+      "url": "/tirmidhi/chapters/31"
+    },
+    {
+      "no": "32",
+      "chapterNum": 32,
+      "title": "Chapters On Al-Qadar",
+      "titleAr": "كتاب القدر عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 2133 to 2157",
+      "url": "/tirmidhi/chapters/32"
+    },
+    {
+      "no": "33",
+      "chapterNum": 33,
+      "title": "Chapters On Al-Fitan",
+      "titleAr": "كتاب الفتن عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 2158 to 2269",
+      "url": "/tirmidhi/chapters/33"
+    },
+    {
+      "no": "34",
+      "chapterNum": 34,
+      "title": "Chapters On Dreams",
+      "titleAr": "كتاب الرؤيا عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 2270 to 2294",
+      "url": "/tirmidhi/chapters/34"
+    },
+    {
+      "no": "35",
+      "chapterNum": 35,
+      "title": "Chapters On Witnesses",
+      "titleAr": "كتاب الشهادات عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 2295 to 2303",
+      "url": "/tirmidhi/chapters/35"
+    },
+    {
+      "no": "36",
+      "chapterNum": 36,
+      "title": "Chapters On Zuhd",
+      "titleAr": "كتاب الزهد عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 2304 to 2414",
+      "url": "/tirmidhi/chapters/36"
+    },
+    {
+      "no": "37",
+      "chapterNum": 37,
+      "title": "Chapters on the description of the Day of Judgement, Ar-Riqaq, and Al-Wara'",
+      "titleAr": "كتاب صفة القيامة والرقائق والورع عن رسول الله صلى الله",
+      "range": "Ahadith 2415 to 2522",
+      "url": "/tirmidhi/chapters/37"
+    },
+    {
+      "no": "38",
+      "chapterNum": 38,
+      "title": "Chapters on the description of Paradise",
+      "titleAr": "كتاب صفة الجنة عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 2523 to 2735",
+      "url": "/tirmidhi/chapters/38"
+    },
+    {
+      "no": "39",
+      "chapterNum": 39,
+      "title": "The Book on the Description of Hellfire",
+      "titleAr": "كتاب صفة جهنم عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 2573 to 2605",
+      "url": "/tirmidhi/chapters/39"
+    },
+    {
+      "no": "40",
+      "chapterNum": 40,
+      "title": "The Book on Faith",
+      "titleAr": "كتاب الإيمان عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 2606 to 2644",
+      "url": "/tirmidhi/chapters/40"
+    },
+    {
+      "no": "41",
+      "chapterNum": 41,
+      "title": "Chapters on Knowledge",
+      "titleAr": "كتاب العلم عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 2645 to 2687",
+      "url": "/tirmidhi/chapters/41"
+    },
+    {
+      "no": "42",
+      "chapterNum": 42,
+      "title": "Chapters on Seeking Permission",
+      "titleAr": "كتاب الاستئذان والآداب عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 2688 to 2735",
+      "url": "/tirmidhi/chapters/42"
+    },
+    {
+      "no": "43",
+      "chapterNum": 43,
+      "title": "Chapters on Manners",
+      "titleAr": "كتاب الأدب عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 2736 to 3093",
+      "url": "/tirmidhi/chapters/43"
+    },
+    {
+      "no": "44",
+      "chapterNum": 44,
+      "title": "Chapters on Parables",
+      "titleAr": "كتاب الأمثال عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 2859 to 2874",
+      "url": "/tirmidhi/chapters/44"
+    },
+    {
+      "no": "45",
+      "chapterNum": 45,
+      "title": "Chapters on The Virtues of the Qur'an",
+      "titleAr": "كتاب ثواب القرآن عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 2875 to 2926",
+      "url": "/tirmidhi/chapters/45"
+    },
+    {
+      "no": "46",
+      "chapterNum": 46,
+      "title": "Chapters on Recitation",
+      "titleAr": "كتاب القراءات عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 2927 to 2949",
+      "url": "/tirmidhi/chapters/46"
+    },
+    {
+      "no": "47",
+      "chapterNum": 47,
+      "title": "Chapters on Tafsir",
+      "titleAr": "كتاب تفسير القرآن عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 2950 to 3723",
+      "url": "/tirmidhi/chapters/47"
+    },
+    {
+      "no": "48",
+      "chapterNum": 48,
+      "title": "Chapters on Supplication",
+      "titleAr": "كتاب الدعوات عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 3370 to 3604",
+      "url": "/tirmidhi/chapters/48"
+    },
+    {
+      "no": "49",
+      "chapterNum": 49,
+      "title": "Chapters on Virtues",
+      "titleAr": "كتاب المناقب عن رسول الله صلى الله عليه وسلم",
+      "range": "Ahadith 3605 to 3956",
+      "url": "/tirmidhi/chapters/49"
+    }
+  ]
+}

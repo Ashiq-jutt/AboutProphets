@@ -1,0 +1,246 @@
+{
+  "bookSlug": "targhib",
+  "chapterNum": 9,
+  "title": "Al-Targhib wal-Tarhib Book of Ritual Purification, Siwak, maintaining oral hygiene",
+  "topic": "Book of Ritual Purification",
+  "topicAr": "كتاب الطهارة",
+  "chapterTitles": [
+    "Al-Targhib wal-Tarhib",
+    "Chapter 9: Siwak, maintaining oral hygiene"
+  ],
+  "hadithCount": 11,
+  "hadiths": [
+    {
+      "number": 1,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 9.1",
+      "narration": "Al-Mundhiri recorded the following chapter in his book Al-Targhib wal-Tarhib:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "الترغيب في السواك وما جاء في فضله"
+        },
+        {
+          "lang": "en",
+          "text": "Encouragement to use the toothstick and what has been related of its virtues."
+        }
+      ],
+      "english": "Encouragement to use the toothstick and what has been related of its virtues.",
+      "arabic": "الترغيب في السواك وما جاء في فضله",
+      "grade": "",
+      "reference": "Source: al-Targhīb wal-Tarhīb 1/164"
+    },
+    {
+      "number": 2,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 9.2",
+      "narration": "Abu Huraira reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لَوْلَا أَنْ أَشُقَّ عَلَى أُمَّتِي أَوْ عَلَى النَّاسِ لَأَمَرْتُهُمْ بِالسِّوَاكِ مَعَ كُلِّ صَلَاة"
+        },
+        {
+          "lang": "en",
+          "text": "Were it not a burden upon my nation, I would have ordered them to use the toothstick before every prayer."
+        },
+        {
+          "lang": "en",
+          "text": "In another narration, the Prophet said:"
+        },
+        {
+          "lang": "ar",
+          "text": "لَأَمَرْتُهُمْ بِالسِّوَاكِ مَعَ كُلِّ وُضُوءٍ"
+        },
+        {
+          "lang": "en",
+          "text": "I would have ordered them to use the toothstick with every ablution."
+        }
+      ],
+      "english": "Were it not a burden upon my nation, I would have ordered them to use the toothstick before every prayer. In another narration, the Prophet said: I would have ordered them to use the toothstick with every ablution.",
+      "arabic": "لَوْلَا أَنْ أَشُقَّ عَلَى أُمَّتِي أَوْ عَلَى النَّاسِ لَأَمَرْتُهُمْ بِالسِّوَاكِ مَعَ كُلِّ صَلَاة لَأَمَرْتُهُمْ بِالسِّوَاكِ مَعَ كُلِّ وُضُوءٍ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 847"
+    },
+    {
+      "number": 3,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 9.3",
+      "narration": "Ali reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لَوْلَا أَنْ أَشُقَّ عَلَى أُمَّتِي لَأَمَرْتُهُمْ بِالسِّوَاكِ مَعَ كُلِّ وُضُوءٍ"
+        },
+        {
+          "lang": "en",
+          "text": "Were it not hardship for my nation, I would have commanded them to use the toothstick with every ablution."
+        }
+      ],
+      "english": "Were it not hardship for my nation, I would have commanded them to use the toothstick with every ablution.",
+      "arabic": "لَوْلَا أَنْ أَشُقَّ عَلَى أُمَّتِي لَأَمَرْتُهُمْ بِالسِّوَاكِ مَعَ كُلِّ وُضُوءٍ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: al-Mu’jam al-Awsaṭ 1260"
+    },
+    {
+      "number": 4,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 9.4",
+      "narration": "Al-‘Abbas reported: They entered upon the Messenger of Allah, peace and blessings be upon him, without having brushed their teeth. The Prophet said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "تَدْخُلُونَ عَلَيَّ قُلْحًا اسْتَاكُوا فَلَوْلَا أَنْ أَشُقَّ عَلَى أُمَّتِي لَفَرَضْتُ السِّوَاكَ عِنْدَ كُلِّ صَلَاةٍ كَمَا فَرَضْتُ عَلَيْهِمُ الْوُضُوءَ"
+        },
+        {
+          "lang": "en",
+          "text": "You enter upon me with unclean teeth? Go use the toothstick. Were it not hardship for my nation, I would have obligated them to use the toothstick at every prayer, just as I obligated them to perform ablution."
+        }
+      ],
+      "english": "You enter upon me with unclean teeth? Go use the toothstick. Were it not hardship for my nation, I would have obligated them to use the toothstick at every prayer, just as I obligated them to perform ablution.",
+      "arabic": "تَدْخُلُونَ عَلَيَّ قُلْحًا اسْتَاكُوا فَلَوْلَا أَنْ أَشُقَّ عَلَى أُمَّتِي لَفَرَضْتُ السِّوَاكَ عِنْدَ كُلِّ صَلَاةٍ كَمَا فَرَضْتُ عَلَيْهِمُ الْوُضُوءَ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Musnad al-Bazzār 1303"
+    },
+    {
+      "number": 5,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 9.5",
+      "narration": "Aisha reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "السِّوَاكُ مَطْهَرَةٌ لِلْفَمِ مَرْضَاةٌ لِلرَّبِّ"
+        },
+        {
+          "lang": "en",
+          "text": "The toothstick is cleansing for the mouth and pleasing to the Lord."
+        }
+      ],
+      "english": "The toothstick is cleansing for the mouth and pleasing to the Lord.",
+      "arabic": "السِّوَاكُ مَطْهَرَةٌ لِلْفَمِ مَرْضَاةٌ لِلرَّبِّ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan al-Nasā’ī 5"
+    },
+    {
+      "number": 6,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 9.6",
+      "narration": "Ibn Umar reported: The Prophet, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "عَلَيْكُمْ بِالسِّوَاكِ فَإِنَّهُ مَطْيَبَةٌ لِلْفَمِ وَمَرْضَاةٌ لِلرَّبِّ"
+        },
+        {
+          "lang": "en",
+          "text": "You must use the toothstick, as it is pleasant for the mouth and pleasing to the Lord."
+        }
+      ],
+      "english": "You must use the toothstick, as it is pleasant for the mouth and pleasing to the Lord.",
+      "arabic": "عَلَيْكُمْ بِالسِّوَاكِ فَإِنَّهُ مَطْيَبَةٌ لِلْفَمِ وَمَرْضَاةٌ لِلرَّبِّ",
+      "grade": "",
+      "reference": "Source: Musnad Aḥmad 5831, Source: Sahih"
+    },
+    {
+      "number": 7,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 9.7",
+      "narration": "Shurayh reported: I asked Aisha, saying, “What was the first thing the Prophet, peace and blessings be upon him, did when he entered his house?” Aisha said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "بِالسِّوَاكِ"
+        },
+        {
+          "lang": "en",
+          "text": "Use the toothstick."
+        }
+      ],
+      "english": "Use the toothstick.",
+      "arabic": "بِالسِّوَاكِ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Ṣaḥīḥ Muslim 253"
+    },
+    {
+      "number": 8,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 9.8",
+      "narration": "Hudhayfah reported:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا قَامَ مِنْ اللَّيْلِ يَشُوصُ فَاهُ بِالسِّوَاكِ"
+        },
+        {
+          "lang": "en",
+          "text": "When the Prophet, peace and blessings be upon him, arose at night, he would clean his mouth with the toothstick."
+        }
+      ],
+      "english": "When the Prophet, peace and blessings be upon him, arose at night, he would clean his mouth with the toothstick.",
+      "arabic": "كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا قَامَ مِنْ اللَّيْلِ يَشُوصُ فَاهُ بِالسِّوَاكِ",
+      "grade": "Grade: Muttafaqun Alayhi",
+      "reference": "Source: Ṣaḥīḥ al-Bukhārī 243"
+    },
+    {
+      "number": 9,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 9.9",
+      "narration": "Ibn Abbas reported:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي بِاللَّيْلِ رَكْعَتَيْنِ رَكْعَتَيْنِ ثُمَّ يَنْصَرِفُ فَيَسْتَاكُ"
+        },
+        {
+          "lang": "en",
+          "text": "The Messenger of Allah, peace and blessings be upon him, would pray at night in cycles two by two, then he used the toothstick after he finished."
+        }
+      ],
+      "english": "The Messenger of Allah, peace and blessings be upon him, would pray at night in cycles two by two, then he used the toothstick after he finished.",
+      "arabic": "كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي بِاللَّيْلِ رَكْعَتَيْنِ رَكْعَتَيْنِ ثُمَّ يَنْصَرِفُ فَيَسْتَاكُ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Sunan Ibn Mājah 288"
+    },
+    {
+      "number": 10,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 9.10",
+      "narration": "Ibn Abbas reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "لَقَدْ أُمِرْتُ بِالسِّوَاكِ حَتَّى ظَنَنْتُ أَنَّهُ سَيَنْزِلُ بِهِ عَلَيَّ قُرْآنٌ أَوْ وَحْيٌ"
+        },
+        {
+          "lang": "en",
+          "text": "I have ordered use of the toothstick so often that I thought something of it would be sent down to me in the Quran or revealed to me."
+        }
+      ],
+      "english": "I have ordered use of the toothstick so often that I thought something of it would be sent down to me in the Quran or revealed to me.",
+      "arabic": "لَقَدْ أُمِرْتُ بِالسِّوَاكِ حَتَّى ظَنَنْتُ أَنَّهُ سَيَنْزِلُ بِهِ عَلَيَّ قُرْآنٌ أَوْ وَحْيٌ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Musnad Aḥmad 2998"
+    },
+    {
+      "number": 11,
+      "id": null,
+      "title": "Al-Targhib wal-Tarhib 9.11",
+      "narration": "Anas reported: The Messenger of Allah, peace and blessings be upon him, said:",
+      "segments": [
+        {
+          "lang": "ar",
+          "text": "أُمِرْتُ بِالسِّوَاكِ حَتَّى خَشِيتُ أَنْ أَدْرَدَ"
+        },
+        {
+          "lang": "en",
+          "text": "I was ordered to use the toothstick so often that I was afraid my teeth might fall out."
+        }
+      ],
+      "english": "I was ordered to use the toothstick so often that I was afraid my teeth might fall out.",
+      "arabic": "أُمِرْتُ بِالسِّوَاكِ حَتَّى خَشِيتُ أَنْ أَدْرَدَ",
+      "grade": "Grade: Sahih",
+      "reference": "Source: Musnad al-Bazzār 2455"
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "slug": "mishkat",
+  "name": "Mishkat al-Masabih",
+  "nameAr": "مشكاة المصابيح",
+  "count": 4430,
+  "chapterCount": 24,
+  "chapters": [
+    "/mishkat/chapters/1",
+    "/mishkat/chapters/2",
+    "/mishkat/chapters/3",
+    "/mishkat/chapters/4",
+    "/mishkat/chapters/5",
+    "/mishkat/chapters/6",
+    "/mishkat/chapters/7",
+    "/mishkat/chapters/8",
+    "/mishkat/chapters/9",
+    "/mishkat/chapters/10",
+    "/mishkat/chapters/11",
+    "/mishkat/chapters/12",
+    "/mishkat/chapters/13",
+    "/mishkat/chapters/14",
+    "/mishkat/chapters/15",
+    "/mishkat/chapters/16",
+    "/mishkat/chapters/17",
+    "/mishkat/chapters/18",
+    "/mishkat/chapters/19",
+    "/mishkat/chapters/20",
+    "/mishkat/chapters/21",
+    "/mishkat/chapters/22",
+    "/mishkat/chapters/23",
+    "/mishkat/chapters/24"
+  ],
+  "heading": "Mishkat al-Masabih",
+  "headingAr": "مشكاة المصابيح",
+  "topicsHeading": "Mishkat al-Masabih list of books",
+  "introHtml": "",
+  "introBlocks": [],
+  "topics": [
+    {
+      "no": "01",
+      "chapterNum": 1,
+      "title": "Faith",
+      "titleAr": "كتاب الإيمان",
+      "range": "Ahadith 2 to 197",
+      "url": "/mishkat/chapters/1"
+    },
+    {
+      "no": "02",
+      "chapterNum": 2,
+      "title": "Knowledge",
+      "titleAr": "كتاب العلم",
+      "range": "Ahadith 198 to 280",
+      "url": "/mishkat/chapters/2"
+    },
+    {
+      "no": "03",
+      "chapterNum": 3,
+      "title": "Purification",
+      "titleAr": "كتاب الطهارة",
+      "range": "Ahadith 281 to 562",
+      "url": "/mishkat/chapters/3"
+    },
+    {
+      "no": "04",
+      "chapterNum": 4,
+      "title": "Prayer",
+      "titleAr": "كتاب الصلاة",
+      "range": "Ahadith 564 to 1522",
+      "url": "/mishkat/chapters/4"
+    },
+    {
+      "no": "05",
+      "chapterNum": 5,
+      "title": "Funerals",
+      "titleAr": "كتاب الجنائز",
+      "range": "Ahadith 1523 to 1771",
+      "url": "/mishkat/chapters/5"
+    },
+    {
+      "no": "06",
+      "chapterNum": 6,
+      "title": "Zakat",
+      "titleAr": "كتاب الزكاة",
+      "range": "Ahadith 1772 to 1955",
+      "url": "/mishkat/chapters/6"
+    },
+    {
+      "no": "07",
+      "chapterNum": 7,
+      "title": "Fasting",
+      "titleAr": "كتاب الصوم",
+      "range": "Ahadith 1956 to 2108",
+      "url": "/mishkat/chapters/7"
+    },
+    {
+      "no": "08",
+      "chapterNum": 8,
+      "title": "The Excellent Qualities of the Qur'an",
+      "titleAr": "كتاب فضائل القرآن",
+      "range": "Ahadith 2109 to 2222",
+      "url": "/mishkat/chapters/8"
+    },
+    {
+      "no": "09",
+      "chapterNum": 9,
+      "title": "Supplications",
+      "titleAr": "كتاب الدعوات",
+      "range": "Ahadith 2223 to 2504",
+      "url": "/mishkat/chapters/9"
+    },
+    {
+      "no": "10",
+      "chapterNum": 10,
+      "title": "The Rites of Pilgrimage",
+      "titleAr": "كتاب المناسك",
+      "range": "Ahadith 2505 to 2758",
+      "url": "/mishkat/chapters/10"
+    },
+    {
+      "no": "11",
+      "chapterNum": 11,
+      "title": "Business Transactions",
+      "titleAr": "كتاب البيوع",
+      "range": "Ahadith 2759 to 3040",
+      "url": "/mishkat/chapters/11"
+    },
+    {
+      "no": "12",
+      "chapterNum": 12,
+      "title": "Inheritance and Wills",
+      "titleAr": "كتاب الفرائض والوصايا",
+      "range": "Ahadith 3041 to 3078",
+      "url": "/mishkat/chapters/12"
+    },
+    {
+      "no": "13",
+      "chapterNum": 13,
+      "title": "Marriage",
+      "titleAr": "كتاب النكاح",
+      "range": "Ahadith 3080 to 3381",
+      "url": "/mishkat/chapters/13"
+    },
+    {
+      "no": "14",
+      "chapterNum": 14,
+      "title": "Emancipation",
+      "titleAr": "كتاب العتق",
+      "range": "Ahadith 3382 to 3405",
+      "url": "/mishkat/chapters/14"
+    },
+    {
+      "no": "15",
+      "chapterNum": 15,
+      "title": "Oaths and Vows",
+      "titleAr": "كتاب الإيمان والنذور",
+      "range": "Ahadith 3406 to 3445",
+      "url": "/mishkat/chapters/15"
+    },
+    {
+      "no": "16",
+      "chapterNum": 16,
+      "title": "Retaliation",
+      "titleAr": "كتاب القصاص",
+      "range": "Ahadith 3446 to 3554",
+      "url": "/mishkat/chapters/16"
+    },
+    {
+      "no": "17",
+      "chapterNum": 17,
+      "title": "Prescribed Punishments",
+      "titleAr": "كتاب الحدود",
+      "range": "Ahadith 3555 to 3660",
+      "url": "/mishkat/chapters/17"
+    },
+    {
+      "no": "18",
+      "chapterNum": 18,
+      "title": "The Offices of Commander and Qadi",
+      "titleAr": "كتاب الإمارة والقضاء",
+      "range": "Ahadith 3661 to 3786",
+      "url": "/mishkat/chapters/18"
+    },
+    {
+      "no": "19",
+      "chapterNum": 19,
+      "title": "Jihad",
+      "titleAr": "كتاب الجهاد",
+      "range": "Ahadith 3787 to 4063",
+      "url": "/mishkat/chapters/19"
+    },
+    {
+      "no": "20",
+      "chapterNum": 20,
+      "title": "Game and Animals Which May Be Slaughtered",
+      "titleAr": "كتاب الصيد والذبائح",
+      "range": "Ahadith 4064 to 4158",
+      "url": "/mishkat/chapters/20"
+    },
+    {
+      "no": "21",
+      "chapterNum": 21,
+      "title": "Foods",
+      "titleAr": "كتاب الأطعمة",
+      "range": "Ahadith 4159 to 4303",
+      "url": "/mishkat/chapters/21"
+    },
+    {
+      "no": "22",
+      "chapterNum": 22,
+      "title": "Clothing",
+      "titleAr": "كتاب اللباس",
+      "range": "Ahadith 4304 to 4513",
+      "url": "/mishkat/chapters/22"
+    },
+    {
+      "no": "23",
+      "chapterNum": 23,
+      "title": "Medicine and Spells",
+      "titleAr": "كتاب الطب والرقى",
+      "range": "Ahadith 4514 to 4605",
+      "url": "/mishkat/chapters/23"
+    },
+    {
+      "no": "24",
+      "chapterNum": 24,
+      "title": "Visions",
+      "titleAr": "كتاب الرؤيا",
+      "range": "Ahadith 4606 to 4627",
+      "url": "/mishkat/chapters/24"
+    }
+  ]
+}
